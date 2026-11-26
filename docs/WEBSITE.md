@@ -92,7 +92,7 @@ New articles come from `content/queue-de.csv` (Mon/Wed/Fri, auto-checked, auto-p
 - **PWA:** manifest + service worker, works offline.
 - **SEO:** canonical, hreflang (ready for more languages), JSON-LD (WebApplication, FAQPage, Article, BreadcrumbList, Person), OG images per page, `llms.txt`, IndexNow.
 - **Analytics:** Cloudflare Web Analytics (cookie-free) + GA4 only after consent.
-- **Dark mode**, mobile-first, fast static HTML.
+- Mobile-first, fast static HTML.
 
 ## 7. Languages
 
