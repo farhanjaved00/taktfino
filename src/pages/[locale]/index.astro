@@ -31,7 +31,7 @@ const heroTools = (['worktime', 'hours', 'workdays', 'timesheet', 'days'] as con
     <div class="cat-grid">
       {[...money, ...support].map((x) => (
         <a class="cat-card tool-card" href={toolPath(x.id, locale)}>
-          <span class="cat-card__icon"><Icon name={x.icon} size={22} color="#4338CA" /></span>
+          <span class="cat-card__icon"><Icon name={x.icon} size={22} color="var(--brand)" /></span>
           <div><h3 class="tool-card__h">{t(locale, `tools.${x.id}.name`)}</h3><p class="small muted" style="margin:4px 0 0">{t(locale, `tools.${x.id}.short`)}</p></div>
         </a>
       ))}
@@ -44,9 +44,9 @@ const heroTools = (['worktime', 'hours', 'workdays', 'timesheet', 'days'] as con
     <div class="card">
       <h2 id="trust-h" style="margin-bottom:12px">{t(locale, 'home.trustTitle')}</h2>
       <ul class="trust-list">
-        <li><Icon name="check" size={20} color="#047857" />{t(locale, 'home.trust1')}</li>
-        <li><Icon name="check" size={20} color="#047857" />{t(locale, 'home.trust2')}</li>
-        <li><Icon name="check" size={20} color="#047857" />{t(locale, 'home.trust3')}</li>
+        <li><Icon name="check" size={20} color="var(--success)" />{t(locale, 'home.trust1')}</li>
+        <li><Icon name="check" size={20} color="var(--success)" />{t(locale, 'home.trust2')}</li>
+        <li><Icon name="check" size={20} color="var(--success)" />{t(locale, 'home.trust3')}</li>
       </ul>
     </div>
   </section>

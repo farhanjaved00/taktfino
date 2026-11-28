@@ -21,7 +21,7 @@ const articles = (await articleEntries()).filter((a) => entryLocale(a.id) === lo
     <div class="cat-grid">
       {toolsFor(locale).filter((x) => x.category === category).map((x) => (
         <a class="cat-card tool-card" href={toolPath(x.id, locale)}>
-          <span class="cat-card__icon"><Icon name={x.icon} size={22} color="#4338CA" /></span>
+          <span class="cat-card__icon"><Icon name={x.icon} size={22} color="var(--brand)" /></span>
           <div><h2 class="tool-card__h">{t(locale, `tools.${x.id}.name`)}</h2><p class="small muted" style="margin:4px 0 0">{t(locale, `tools.${x.id}.short`)}</p></div>
         </a>
       ))}

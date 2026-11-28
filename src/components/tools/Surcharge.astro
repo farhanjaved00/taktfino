@@ -37,7 +37,7 @@ const cats = ['night', 'nightEarly', 'sunday', 'holiday', 'special'];
     <div class="answer-label">{u('total')}</div>
     <div class="answer" data-out="paid">–</div>
     <div class="answer-sub"><b data-out="free">–</b> {u('taxFree')} · <span data-out="taxable">–</span> {u('taxable')}</div>
-    <div class="table-wrap" style="margin-top:12px"><table class="data-table" style="background:#fff">
+    <div class="table-wrap" style="margin-top:12px"><table class="data-table">
       <thead><tr><th scope="col">{u('category')}</th><th scope="col">{u('hours')}</th><th scope="col">{u('paid')}</th><th scope="col">{u('free')}</th></tr></thead>
       <tbody data-out="table">{cats.map((k) => <tr><td>{t(locale, `ui.surcharge.rows.${k}`)}</td><td>–</td><td>–</td><td>–</td></tr>)}</tbody>
     </table></div>

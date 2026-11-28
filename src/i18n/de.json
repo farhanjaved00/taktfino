@@ -15,7 +15,10 @@
     "language": "Sprache",
     "breadcrumb": "Brotkrumen",
     "main": "Hauptmenü",
-    "bottom": "Schnellnavigation"
+    "bottom": "Schnellnavigation",
+    "theme": "Hell/Dunkel umschalten",
+    "searchAll": "Alle Ergebnisse für „{q}“",
+    "searchEmpty": "Kein Rechner gefunden – Enter durchsucht alle Seiten."
   },
   "categories": {
     "work": {
