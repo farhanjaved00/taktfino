@@ -1,6 +1,7 @@
 import { defineCollection } from 'astro:content';
 import { glob } from 'astro/loaders';
 import { z } from 'astro/zod';
+import { TOOL_IDS } from './config/tool-map';
 
 const faq = z.array(z.object({ q: z.string(), a: z.string() })).default([]);
 const sources = z.array(z.object({ label: z.string(), url: z.url() })).default([]);
@@ -23,12 +24,12 @@ const seo = {
 const tools = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/tools' }),
   schema: z.object({
-    tool: z.enum(['worktime', 'hours', 'workdays', 'wage', 'overtime', 'days', 'age', 'week', 'minutes', 'timesheet', 'notice', 'surcharge', 'maternity', 'parental', 'vacation']),
+    tool: z.enum(TOOL_IDS),
     ...seo,
     h1: z.string(),
     /** 40–60 word direct answer shown above the tool (AI citation) */
     answer: z.string(),
-    related: z.array(z.enum(['worktime', 'hours', 'workdays', 'wage', 'overtime', 'days', 'age', 'week', 'minutes', 'timesheet', 'notice', 'surcharge', 'maternity', 'parental', 'vacation'])).max(6).default([]),
+    related: z.array(z.enum(TOOL_IDS)).max(6).default([]),
     faq, sources, ...review,
   }),
 });
@@ -40,7 +41,7 @@ const articles = defineCollection({
     ...seo,
     category: z.enum(['work', 'pay', 'dates']),
     /** The hub tool this spoke supports — linked in the first 100 words */
-    tool: z.enum(['worktime', 'hours', 'workdays', 'wage', 'overtime', 'days', 'age', 'week', 'minutes', 'timesheet', 'notice', 'surcharge', 'maternity', 'parental', 'vacation']),
+    tool: z.enum(TOOL_IDS),
     date: z.coerce.date(),
     /** Same value across languages → hreflang between translations */
     translationKey: z.string(),

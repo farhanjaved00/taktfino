@@ -1,3 +1,17 @@
 {
-  "$comment": "Not live yet. Copy every key from de.json and translate (native speaker) before setting live: true in src/config/locales.ts — the build fails for a live language with missing keys."
+  "$comment": "Not live yet. Copy every key from de.json and translate (native speaker) before setting live: true in src/config/locales.ts — the build fails for a live language with missing keys.",
+  "tools": {
+    "rescisao": {
+      "name": "Calculadora de rescisão",
+      "short": "Verbas rescisórias CLT: aviso prévio, 13º, férias e multa do FGTS"
+    },
+    "decimo": {
+      "name": "Calculadora de 13º salário",
+      "short": "13º integral ou proporcional, com primeira e segunda parcela"
+    },
+    "ferias": {
+      "name": "Calculadora de férias",
+      "short": "Valor das férias com 1/3, abono pecuniário e dias por faltas"
+    }
+  }
 }

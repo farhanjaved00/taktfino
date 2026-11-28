@@ -173,7 +173,7 @@ Die Rechen-Logik ist sprachfrei. Pro Land ändern sich nur **Regeln/Daten**:
 | Urlaubsrechner | BUrlG | LFT Art. 76 (12+ Tage) | férias + 1/3 | 4× Wochenstunden | 2,5 Tage/Monat | 20/26 Tage | 4 Wochen |
 | Mutterschutz | MuSchG | MX 84 T. / ES 16 Wo. | 120 Tage | 16 Wochen | 16 Wochen | 20 Wochen | 5 Monate |
 | Kündigungsfrist | § 622 BGB | — | aviso prévio (30 + 3/Jahr) | opzegtermijn | préavis | okres wypowiedzenia | preavviso (CCNL) |
-| **Neue Länder-Tools** | — | Aguinaldo, Finiquito, Prima vacacional | Rescisão, 13º, Férias | Vakantiegeld | Indemnité licenciement | Wymiar czasu pracy | TFR |
+| **Neue Länder-Tools** | — | ✅ Aguinaldo, Finiquito, Prima vacacional | ✅ Rescisão, 13º, Férias | Vakantiegeld | Indemnité licenciement | Wymiar czasu pracy | TFR |
 
 **Wichtig:** Jede Länder-Regel (Zahlen, Prozentsätze, Fristen) wird vor dem Launch mit der offiziellen Quelle geprüft und mit Tests abgesichert – genau wie bei Deutschland. Keine Regel wird aus dem Gedächtnis übernommen.
 

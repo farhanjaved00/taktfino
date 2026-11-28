@@ -1,0 +1,15 @@
+{
+  "$comment": "Official values used by the MX and BR labour calculators. Update each January (sources in the tool pages). Checked 28 Nov 2026.",
+  "mx": {
+    "minimumWage": {
+      "2025": { "general": 278.80, "zlfn": 419.88 },
+      "2026": { "general": 315.04, "zlfn": 440.87, "source": "CONASAMI, DOF 9 Dec 2025" }
+    }
+  },
+  "br": {
+    "minimumWage": {
+      "2025": 1518,
+      "2026": { "value": 1621, "source": "Decreto nº 12.797, de 23 de dezembro de 2025" }
+    }
+  }
+}

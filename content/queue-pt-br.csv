@@ -1,14 +1,23 @@
 keyword,title,tool,category,intent,h2s,questions,week,volume,kd,secondary
-quantos dias faltam para o natal,Quantos dias faltam para o Natal? Contagem regressiva,days,dates,informational,Dias até 25 de dezembro|Como contar dias entre datas|Dias úteis até o Natal,Quantas semanas faltam para o Natal?|O dia de hoje entra na conta?,1,90500,27,faltam quantos dias para o natal|falta quantos dias para o natal|quantos dias falta para o natal|quantos dias para o natal
+feriados 2027,,days,dates,informational,Feriados nacionais 2027|Pontos facultativos|Feriadões e emendas,Quais são os feriados de 2027?|Quantos feriados prolongados tem 2027?,,40500,20,
 quantas semanas tem um ano,"Quantas semanas tem um ano? 52 ou 53, explicado",week,dates,informational,Semanas em 2026 e 2027|Por que alguns anos têm 53 semanas|Semana ISO: como contar,Quantas semanas tem 2027?|Quais anos têm 53 semanas?,1,74000,34,quantas semanas tem um mês
+adicional noturno,,hours,pay,informational,Horário noturno e hora reduzida|Adicional de 20 %|Exemplo de cálculo,Qual o valor do adicional noturno?|A hora noturna tem 52 minutos e 30 segundos?,,27100,23,
 quantos dias tem um ano,"Quantos dias tem um ano? 365, 366 e ano bissexto",days,dates,informational,Dias por ano|Ano bissexto: a regra completa|Dias por mês,Quantos dias tem 2028?|De quanto em quanto tempo há ano bissexto?,1,49500,28,ano bissexto
+aviso prévio trabalhado,,rescisao,work,informational,Como funciona o aviso trabalhado|Redução de 2 horas ou 7 dias|Aviso proporcional,Posso sair 2 horas mais cedo no aviso?|Quem pede demissão cumpre aviso?,,3600,30,
 quantas horas tem um ano,Quantas horas tem um ano? Cálculo e tabela,hours,dates,informational,"Horas de um ano normal e bissexto|Horas de trabalho por ano|Horas, minutos e segundos",Quantas horas tem um mês?|Quantas horas se trabalha por ano?,2,12100,28,
+multa de 40 do fgts,,rescisao,pay,informational,Quando a multa é devida|Como calcular os 40 %|Multa de 20 % no acordo,A multa de 40 % é sobre o saldo total do FGTS?|Quem pede demissão recebe a multa?,,1900,21,
 banco de horas,Banco de horas: como funciona e como calcular,timesheet,work,informational,O que é banco de horas|Como calcular o saldo|Exemplo com folha de ponto,Banco de horas vence?|Como compensar horas negativas?,2,5400,16,
+rescisão por acordo,,rescisao,work,informational,O que diz o art. 484-A|Verbas na rescisão por acordo|Saque do FGTS e seguro-desemprego,Quem faz acordo recebe seguro-desemprego?|Quanto do FGTS posso sacar no acordo?,,1600,17,
 horas em minutos,"Horas em minutos: fórmula, tabela e exemplos",minutes,dates,informational,A fórmula: horas × 60|Tabela de conversão|Horas decimais em minutos,"Quantos minutos são 1,5 hora?|Como converter 2:45 h em minutos?",2,5400,34,
+pedido de demissão direitos,,rescisao,work,informational,Verbas no pedido de demissão|Aviso prévio de quem pede demissão|FGTS e seguro-desemprego,Quem pede demissão recebe férias?|Preciso cumprir aviso prévio?,,1600,21,
 como calcular horas extras,Como calcular horas extras: passo a passo,overtime,pay,informational,O que conta como hora extra|Fórmula com exemplo|Adicional de 50 % e 100 %,Quanto vale a hora extra?|Quantas horas extras são permitidas por dia?,3,4400,23,
+saldo de salário,,rescisao,pay,informational,O que é saldo de salário|Como calcular|Descontos,Como calcular o saldo de salário?|O saldo de salário tem desconto de INSS?,,880,15,
 como calcular horas trabalhadas,Como calcular horas trabalhadas no mês,hours,work,informational,"Entrada, saída e intervalo|Somar horas do mês|Converter em horas decimais",Como somar horas e minutos?|Intervalo conta como hora trabalhada?,3,2900,19,
+férias vencidas,,ferias,work,informational,Quando as férias vencem|Férias em dobro|Férias vencidas na rescisão,O que acontece se a empresa não der férias?|Férias vencidas são pagas em dobro?,,720,21,
 jornada de trabalho,Jornada de trabalho: horas por dia e semana,timesheet,work,informational,Jornada diária e semanal|Intervalos e descanso|Como registrar a jornada,Qual a jornada máxima por semana?|Como funciona a escala 12x36?,3,33100,48,
+férias proporcionais,,ferias,work,informational,Como calcular os avos|Férias proporcionais na rescisão|Exemplos,Quem pede demissão recebe férias proporcionais?|Como contar os meses de férias?,,720,25,
 72 horas são quantos dias,,hours,dates,informational,,,4,33100,18,48 horas são quantos dias|48 hrs sao quantos dias|72 horas é quantos dias
+demissão por justa causa direitos,,rescisao,work,informational,Motivos de justa causa (art. 482)|Verbas que o trabalhador recebe|Como contestar,O que recebo na justa causa?|Perco as férias vencidas na justa causa?,,480,22,
 24 semanas são quantos meses,,week,dates,informational,,,4,33100,25,18 semanas são quantos meses|22 semanas são quantos meses|28 semanas são quantos meses|36 semanas são quantos meses|20 semanas são quantos meses|12 semanas é quantos meses
 180 dias são quantos meses,,days,dates,informational,,,4,27100,25,120 dias são quantos meses|90 dias são quantos meses
 quantos dias faltam para acabar o ano,,days,dates,informational,,,5,33100,31,faltam quantos dias para acabar o ano
@@ -16,3 +25,4 @@ quantos meses tem 28 dias,,days,dates,informational,,,5,18100,34,
 36 meses são quantos anos,,days,dates,informational,,,5,14800,30,
 quantos minutos tem um dia,,minutes,dates,informational,,,6,18100,38,quantos segundos tem um dia
 40 horas semanais são quantas horas por dia,,hours,work,informational,,,6,8100,22,
+quantos dias faltam para o natal,Quantos dias faltam para o Natal? Contagem regressiva,days,dates,informational,Dias até 25 de dezembro|Como contar dias entre datas|Dias úteis até o Natal,Quantas semanas faltam para o Natal?|O dia de hoje entra na conta?,1,90500,27,faltam quantos dias para o natal|falta quantos dias para o natal|quantos dias falta para o natal|quantos dias para o natal

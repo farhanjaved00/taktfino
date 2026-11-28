@@ -85,6 +85,42 @@
         "secondary": [
           "registro de jornada"
         ]
+      },
+      "finiquito": {
+        "primary": {
+          "keyword": "calculadora de finiquito",
+          "volume": 33100,
+          "kd": 48
+        },
+        "secondary": [
+          "calcular finiquito",
+          "calculadora de liquidación",
+          "finiquito por renuncia voluntaria"
+        ]
+      },
+      "aguinaldo": {
+        "primary": {
+          "keyword": "calculadora de aguinaldo",
+          "volume": 22200,
+          "kd": 26
+        },
+        "secondary": [
+          "calcular aguinaldo",
+          "aguinaldo proporcional",
+          "cuánto me toca de aguinaldo"
+        ]
+      },
+      "prima": {
+        "primary": {
+          "keyword": "prima vacacional",
+          "volume": 33100,
+          "kd": 34
+        },
+        "secondary": [
+          "calculadora de prima vacacional",
+          "días de vacaciones por ley",
+          "tabla de vacaciones"
+        ]
       }
     }
   },
@@ -165,6 +201,43 @@
           "kd": 29
         },
         "secondary": []
+      },
+      "rescisao": {
+        "primary": {
+          "keyword": "calculadora de rescisão",
+          "volume": 60500,
+          "kd": 21
+        },
+        "secondary": [
+          "calcular rescisão",
+          "calculadora rescisão clt",
+          "rescisão sem justa causa",
+          "aviso prévio indenizado"
+        ]
+      },
+      "decimo": {
+        "primary": {
+          "keyword": "calculadora de décimo terceiro",
+          "volume": 9900,
+          "kd": 29
+        },
+        "secondary": [
+          "calculadora 13 salario",
+          "13º proporcional",
+          "primeira parcela do 13"
+        ]
+      },
+      "ferias": {
+        "primary": {
+          "keyword": "calculadora de férias",
+          "volume": 18100,
+          "kd": 21
+        },
+        "secondary": [
+          "calcular férias",
+          "férias com 1/3",
+          "abono pecuniário"
+        ]
       }
     }
   },

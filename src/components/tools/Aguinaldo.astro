@@ -1,0 +1,72 @@
+---
+/** Calculadora de aguinaldo (México, LFT Art. 87): 15 días mínimo, proporcional al tiempo trabajado en el año. */
+import { mxAguinaldo } from '../../tools/mx-labor';
+import { todayIn, formatISO } from '../../lib/dates';
+import Icon from '../Icon.astro';
+const today = todayIn('America/Mexico_City');
+const r = mxAguinaldo({ daily: 500, on: today });
+---
+<section class="card tool" data-aguinaldo aria-label="Calculadora de aguinaldo">
+  <div class="tool-inputs" style="margin-top:0">
+    <div class="field"><label for="ag-s">Salario</label><input id="ag-s" class="input input--num" type="text" inputmode="decimal" value="15000" data-in="sal" /></div>
+    <div class="field"><label for="ag-p">Periodo</label>
+      <select id="ag-p" class="input" data-in="per"><option value="30">Mensual</option><option value="15">Quincenal</option><option value="7">Semanal</option><option value="1">Diario</option></select></div>
+    <div class="field"><label for="ag-d">Días de aguinaldo</label><input id="ag-d" class="input input--num" type="number" min="15" max="90" value="15" data-in="days" /></div>
+    <div class="field"><label for="ag-i">Fecha de ingreso (si entraste este año)</label><input id="ag-i" class="input" type="date" data-in="start" /></div>
+  </div>
+  <div class="result-box" aria-live="polite">
+    <div class="answer-label">Tu aguinaldo {today.y} (bruto)</div>
+    <div class="answer" data-out="amount">$7,500.00</div>
+    <div class="answer-sub" data-out="sub">Año completo: 15 días de salario</div>
+    <div class="stats">
+      <div><b data-out="daily">$500.00</b><span>Salario diario</span></div>
+      <div><b data-out="worked">365</b><span>Días trabajados</span></div>
+      <div><b data-out="full">{r.full}</b><span>Aguinaldo año completo</span></div>
+      <div><b>20 dic</b><span>Fecha límite de pago</span></div>
+    </div>
+    <p class="small muted">Monto bruto. El aguinaldo está exento de ISR hasta 30 UMA; lo que exceda se grava.</p>
+  </div>
+  <div class="actions no-print">
+    <button class="btn btn--primary" type="button" data-action="copy"><Icon name="check" size={18} />Copiar resultado</button>
+    <button class="btn" type="button" data-action="share"><Icon name="link" size={18} />Compartir enlace</button>
+  </div>
+</section>
+<script>
+  import { mxAguinaldo } from '../../tools/mx-labor';
+  import { parseISO } from '../../lib/dates';
+  import { copyText, setQuery, getQuery, saveHistory, track, trackCalculate } from '../../scripts/client';
+  const root = document.querySelector<HTMLElement>('[data-aguinaldo]');
+  if (root) {
+    const $ = (k: string) => root.querySelector<HTMLInputElement>(`[data-in="${k}"]`)!;
+    const out = (k: string) => root.querySelector<HTMLElement>(`[data-out="${k}"]`)!;
+    const mxn = (n: number) => n.toLocaleString('es-MX', { style: 'currency', currency: 'MXN' });
+    const num = (s: string) => Number(s.replace(/[^\d.,]/g, '').replace(/,(?=\d{3}\b)/g, '').replace(',', '.')) || 0;
+    const q = getQuery();
+    if (q.get('salario')) $('sal').value = q.get('salario')!;
+    if (q.get('periodo')) $('per').value = q.get('periodo')!;
+    if (q.get('dias')) $('days').value = q.get('dias')!;
+    if (q.get('ingreso')) $('start').value = q.get('ingreso')!;
+    let text = '';
+    function render() {
+      const now = new Date(); const on = { y: now.getFullYear(), m: now.getMonth() + 1, d: now.getDate() };
+      const daily = num($('sal').value) / Number($('per').value);
+      const days = Math.max(15, Number($('days').value) || 15);
+      const start = parseISO($('start').value);
+      const r = mxAguinaldo({ daily, days, start: start && start.y === on.y ? start : undefined, on });
+      out('amount').textContent = mxn(r.amount);
+      out('daily').textContent = mxn(daily);
+      out('worked').textContent = String(r.workedDays);
+      out('full').textContent = mxn(r.full);
+      out('sub').textContent = r.workedDays >= 365 ? `Año completo: ${days} días de salario` : `Proporcional: ${days} días × ${r.workedDays}/365 días trabajados`;
+      text = `Aguinaldo ${on.y}: ${mxn(r.amount)} (${days} días, ${r.workedDays} días trabajados)`;
+      trackCalculate('aguinaldo');
+    }
+    root.addEventListener('input', render); root.addEventListener('change', render);
+    root.addEventListener('click', (e) => {
+      const b = (e.target as HTMLElement).closest<HTMLButtonElement>('button'); if (!b) return;
+      if (b.dataset.action === 'copy') { copyText(text, 'Copiado'); track('copy_result', { tool: 'aguinaldo' }); }
+      if (b.dataset.action === 'share') { const url = setQuery({ salario: $('sal').value, periodo: $('per').value, dias: $('days').value, ingreso: $('start').value || null }); copyText(url, 'Enlace copiado'); saveHistory({ tool: 'aguinaldo', label: text, url }); track('share', { tool: 'aguinaldo' }); }
+    });
+    render();
+  }
+</script>

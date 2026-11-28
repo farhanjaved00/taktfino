@@ -1,0 +1,61 @@
+---
+/** Calculadora de 13º salário (Brasil, Lei 4.090/1962). */
+import Icon from '../Icon.astro';
+---
+<section class="card tool" data-decimo aria-label="Calculadora de décimo terceiro">
+  <div class="tool-inputs" style="margin-top:0">
+    <div class="field"><label for="dt-s">Salário bruto mensal (R$)</label><input id="dt-s" class="input input--num" type="text" inputmode="decimal" value="3000" data-in="sal" /></div>
+    <div class="field"><label for="dt-x">Média de horas extras e adicionais (R$/mês)</label><input id="dt-x" class="input input--num" type="text" inputmode="decimal" value="0" data-in="extra" /></div>
+    <div class="field"><label for="dt-m">Meses trabalhados no ano (15 dias ou mais)</label>
+      <select id="dt-m" class="input" data-in="months">{Array.from({ length: 12 }, (_, i) => 12 - i).map((n) => <option value={n}>{n} {n === 1 ? 'mês' : 'meses'}</option>)}</select></div>
+  </div>
+  <div class="result-box" aria-live="polite">
+    <div class="answer-label">Seu 13º salário (bruto)</div>
+    <div class="answer" data-out="amount">R$ 3.000,00</div>
+    <div class="answer-sub" data-out="sub"></div>
+    <div class="stats">
+      <div><b data-out="first">–</b><span>1ª parcela (até 30/11)</span></div>
+      <div><b data-out="second">–</b><span>2ª parcela (até 20/12), antes dos descontos</span></div>
+      <div><b data-out="avo">–</b><span>Valor por mês (1/12)</span></div>
+      <div><b data-out="m">12/12</b><span>Avos</span></div>
+    </div>
+    <p class="small muted">A 1ª parcela é paga sem descontos. Na 2ª parcela são descontados INSS e IRRF sobre o valor total do 13º.</p>
+  </div>
+  <div class="actions no-print">
+    <button class="btn btn--primary" type="button" data-action="copy"><Icon name="check" size={18} />Copiar resultado</button>
+    <button class="btn" type="button" data-action="share"><Icon name="link" size={18} />Compartilhar link</button>
+  </div>
+</section>
+<script>
+  import { brDecimoTerceiro } from '../../tools/br-labor';
+  import { copyText, setQuery, getQuery, saveHistory, track, trackCalculate } from '../../scripts/client';
+  const root = document.querySelector<HTMLElement>('[data-decimo]');
+  if (root) {
+    const $ = (k: string) => root.querySelector<HTMLInputElement>(`[data-in="${k}"]`)!;
+    const out = (k: string) => root.querySelector<HTMLElement>(`[data-out="${k}"]`)!;
+    const brl = (n: number) => n.toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' });
+    const num = (s: string) => Number(s.replace(/[^\d.,]/g, '').replace(/\.(?=\d{3}\b)/g, '').replace(',', '.')) || 0;
+    const q = getQuery();
+    for (const [k, p] of [['sal', 'salario'], ['extra', 'extras'], ['months', 'meses']] as const) if (q.get(p)) $(k).value = q.get(p)!;
+    let text = '';
+    function render() {
+      const sal = num($('sal').value), ex = num($('extra').value), m = Number($('months').value);
+      const r = brDecimoTerceiro(sal, m, ex);
+      out('amount').textContent = brl(r.amount);
+      out('first').textContent = brl(r.firstInstallment);
+      out('second').textContent = brl(r.amount - r.firstInstallment);
+      out('avo').textContent = brl((sal + ex) / 12);
+      out('m').textContent = `${r.months}/12`;
+      out('sub').textContent = `(${brl(sal + ex)} ÷ 12) × ${r.months} ${r.months === 1 ? 'mês' : 'meses'}`;
+      text = `13º salário: ${brl(r.amount)} (${r.months}/12 de ${brl(sal + ex)})`;
+      trackCalculate('decimo');
+    }
+    root.addEventListener('input', render); root.addEventListener('change', render);
+    root.addEventListener('click', (e) => {
+      const b = (e.target as HTMLElement).closest<HTMLButtonElement>('button'); if (!b) return;
+      if (b.dataset.action === 'copy') { copyText(text, 'Copiado'); track('copy_result', { tool: 'decimo' }); }
+      if (b.dataset.action === 'share') { const url = setQuery({ salario: $('sal').value, extras: $('extra').value !== '0' ? $('extra').value : null, meses: $('months').value }); copyText(url, 'Link copiado'); saveHistory({ tool: 'decimo', label: text, url }); track('share', { tool: 'decimo' }); }
+    });
+    render();
+  }
+</script>

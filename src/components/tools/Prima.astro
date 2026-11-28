@@ -1,0 +1,72 @@
+---
+/** Calculadora de prima vacacional (México): días de vacaciones (LFT Art. 76) y prima de al menos 25 % (Art. 80). */
+import { MX_VACATION_TABLE } from '../../tools/mx-labor';
+import Icon from '../Icon.astro';
+---
+<section class="card tool" data-prima aria-label="Calculadora de prima vacacional">
+  <div class="tool-inputs" style="margin-top:0">
+    <div class="field"><label for="pv-s">Salario</label><input id="pv-s" class="input input--num" type="text" inputmode="decimal" value="15000" data-in="sal" /></div>
+    <div class="field"><label for="pv-p">Periodo</label>
+      <select id="pv-p" class="input" data-in="per"><option value="30">Mensual</option><option value="15">Quincenal</option><option value="7">Semanal</option><option value="1">Diario</option></select></div>
+    <div class="field"><label for="pv-y">Años cumplidos de servicio</label><input id="pv-y" class="input input--num" type="number" min="1" max="50" value="1" data-in="years" /></div>
+    <div class="field"><label for="pv-pct">Prima (%)</label><input id="pv-pct" class="input input--num" type="number" min="25" max="100" value="25" data-in="pct" /></div>
+  </div>
+  <div class="result-box" aria-live="polite">
+    <div class="answer-label">Prima vacacional (bruta)</div>
+    <div class="answer" data-out="prima">$1,500.00</div>
+    <div class="answer-sub" data-out="sub">12 días de vacaciones × $500.00 × 25 %</div>
+    <div class="stats">
+      <div><b data-out="days">12</b><span>Días de vacaciones</span></div>
+      <div><b data-out="daily">$500.00</b><span>Salario diario</span></div>
+      <div><b data-out="pay">$6,000.00</b><span>Pago de vacaciones</span></div>
+      <div><b data-out="total">$7,500.00</b><span>Vacaciones + prima</span></div>
+    </div>
+    <p class="small muted">La prima vacacional está exenta de ISR hasta 15 UMA por año; el excedente se grava.</p>
+  </div>
+  <div class="actions no-print">
+    <button class="btn btn--primary" type="button" data-action="copy"><Icon name="check" size={18} />Copiar resultado</button>
+    <button class="btn" type="button" data-action="share"><Icon name="link" size={18} />Compartir enlace</button>
+  </div>
+  <div class="table-wrap section">
+    <h2 class="tool-h" style="margin-bottom:10px">Tabla de vacaciones por ley (Art. 76 LFT)</h2>
+    <table class="data-table">
+      <thead><tr><th scope="col">Años de servicio</th><th scope="col">Días de vacaciones</th></tr></thead>
+      <tbody>{MX_VACATION_TABLE.map(([y, n]) => <tr><td>{y}</td><td>{n}</td></tr>)}</tbody>
+    </table>
+  </div>
+</section>
+<script>
+  import { mxPrimaVacacional } from '../../tools/mx-labor';
+  import { copyText, setQuery, getQuery, saveHistory, track, trackCalculate } from '../../scripts/client';
+  const root = document.querySelector<HTMLElement>('[data-prima]');
+  if (root) {
+    const $ = (k: string) => root.querySelector<HTMLInputElement>(`[data-in="${k}"]`)!;
+    const out = (k: string) => root.querySelector<HTMLElement>(`[data-out="${k}"]`)!;
+    const mxn = (n: number) => n.toLocaleString('es-MX', { style: 'currency', currency: 'MXN' });
+    const num = (s: string) => Number(s.replace(/[^\d.,]/g, '').replace(/,(?=\d{3}\b)/g, '').replace(',', '.')) || 0;
+    const q = getQuery();
+    for (const [k, p] of [['sal', 'salario'], ['per', 'periodo'], ['years', 'anios'], ['pct', 'prima']] as const) if (q.get(p)) $(k).value = q.get(p)!;
+    let text = '';
+    function render() {
+      const daily = num($('sal').value) / Number($('per').value);
+      const years = Math.max(1, Number($('years').value) || 1);
+      const pct = Math.max(25, Number($('pct').value) || 25);
+      const r = mxPrimaVacacional(daily, years, pct);
+      out('prima').textContent = mxn(r.prima);
+      out('days').textContent = String(r.days);
+      out('daily').textContent = mxn(daily);
+      out('pay').textContent = mxn(r.pay);
+      out('total').textContent = mxn(r.pay + r.prima);
+      out('sub').textContent = `${r.days} días de vacaciones × ${mxn(daily)} × ${pct} %`;
+      text = `Prima vacacional: ${mxn(r.prima)} (${r.days} días, año ${years} de servicio, ${pct} %)`;
+      trackCalculate('prima');
+    }
+    root.addEventListener('input', render); root.addEventListener('change', render);
+    root.addEventListener('click', (e) => {
+      const b = (e.target as HTMLElement).closest<HTMLButtonElement>('button'); if (!b) return;
+      if (b.dataset.action === 'copy') { copyText(text, 'Copiado'); track('copy_result', { tool: 'prima' }); }
+      if (b.dataset.action === 'share') { const url = setQuery({ salario: $('sal').value, periodo: $('per').value, anios: $('years').value, prima: $('pct').value }); copyText(url, 'Enlace copiado'); saveHistory({ tool: 'prima', label: text, url }); track('share', { tool: 'prima' }); }
+    });
+    render();
+  }
+</script>

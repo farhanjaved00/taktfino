@@ -4,7 +4,9 @@
  */
 import type { LocaleCode } from './locales';
 
-export type ToolId = 'worktime' | 'hours' | 'workdays' | 'wage' | 'overtime' | 'days' | 'age' | 'week' | 'minutes' | 'timesheet' | 'notice' | 'surcharge' | 'maternity' | 'parental' | 'vacation';
+export type ToolId = 'worktime' | 'hours' | 'workdays' | 'wage' | 'overtime' | 'days' | 'age' | 'week' | 'minutes' | 'timesheet' | 'notice' | 'surcharge' | 'maternity' | 'parental' | 'vacation'
+  // country tools (one language each)
+  | 'aguinaldo' | 'prima' | 'finiquito' | 'rescisao' | 'decimo' | 'ferias';
 export type CategoryId = 'work' | 'pay' | 'dates';
 
 export const CATEGORIES: Record<CategoryId, Record<LocaleCode, string>> = {
@@ -18,7 +20,10 @@ export interface ToolDef {
   /** 'universal' = offered in every language; 'de' = depends on German/DACH law (added per country once its rules are coded + tested) */
   scope?: 'universal' | 'de';
   category: CategoryId;
-  slug: Record<LocaleCode, string>;
+  /** Country tools only have slugs in their own language(s) */
+  slug: Partial<Record<LocaleCode, string>>;
+  /** Set for country tools: offered ONLY in these languages (rules coded + tested for that market) */
+  locales?: LocaleCode[];
   /** Money tool (multi-input / legal data) vs supporting tool, per the AI-era filter */
   priority: 'money' | 'supporting';
   icon: 'clock' | 'cal' | 'pct' | 'hour' | 'cake' | 'calAdd' | 'print';
@@ -37,6 +42,14 @@ export const TOOLS: ToolDef[] = [
   { id: 'maternity', category: 'dates', priority: 'money', icon: 'cal', slug: { de: 'mutterschutz-rechner', es: 'calculadora-baja-maternidad', 'pt-br': 'calculadora-licenca-maternidade', en: 'maternity-leave-calculator', nl: 'zwangerschapsverlof-berekenen', fr: 'calcul-conge-maternite', pl: 'kalkulator-macierzynskiego', it: 'calcolo-maternita' } },
   { id: 'parental', category: 'dates', priority: 'money', icon: 'cal', slug: { de: 'elternzeit-rechner', es: 'calculadora-excedencia-cuidado-hijos', 'pt-br': 'calculadora-licenca-parental', en: 'parental-leave-calculator', nl: 'ouderschapsverlof-berekenen', fr: 'calcul-conge-parental', pl: 'urlop-rodzicielski', it: 'congedo-parentale' } },
   { id: 'vacation', category: 'work', priority: 'money', icon: 'calAdd', slug: { de: 'urlaubsrechner', es: 'calculadora-vacaciones', 'pt-br': 'calculadora-ferias', en: 'vacation-calculator', nl: 'vakantiedagen-berekenen', fr: 'calcul-conges-payes', pl: 'kalkulator-urlopu', it: 'calcolo-ferie' } },
+  // 🇲🇽 Mexico (LFT) – src/tools/mx-labor.ts
+  { id: 'finiquito', category: 'pay', priority: 'money', icon: 'pct', locales: ['es'], slug: { es: 'calculadora-de-finiquito' } },
+  { id: 'aguinaldo', category: 'pay', priority: 'money', icon: 'pct', locales: ['es'], slug: { es: 'calculadora-de-aguinaldo' } },
+  { id: 'prima', category: 'pay', priority: 'money', icon: 'calAdd', locales: ['es'], slug: { es: 'calculadora-prima-vacacional' } },
+  // 🇧🇷 Brazil (CLT) – src/tools/br-labor.ts
+  { id: 'rescisao', category: 'pay', priority: 'money', icon: 'pct', locales: ['pt-br'], slug: { 'pt-br': 'calculadora-de-rescisao' } },
+  { id: 'decimo', category: 'pay', priority: 'money', icon: 'pct', locales: ['pt-br'], slug: { 'pt-br': 'calculadora-decimo-terceiro' } },
+  { id: 'ferias', category: 'work', priority: 'money', icon: 'calAdd', locales: ['pt-br'], slug: { 'pt-br': 'calculadora-de-ferias' } },
   { id: 'days', category: 'dates', priority: 'supporting', icon: 'cal', slug: { de: 'tage-rechner', es: 'calculadora-de-dias', 'pt-br': 'calculadora-de-dias', en: 'days-calculator', nl: 'dagen-berekenen', fr: 'calcul-jours-entre-deux-dates', pl: 'kalkulator-dni', it: 'calcolo-giorni-tra-due-date' } },
   { id: 'week', category: 'dates', priority: 'supporting', icon: 'cal', slug: { de: 'kalenderwoche', es: 'semana-del-ano', 'pt-br': 'semana-do-ano', en: 'week-number', nl: 'weeknummer', fr: 'numero-de-semaine', pl: 'tydzien-roku', it: 'numero-settimana' } },
   { id: 'age', category: 'dates', priority: 'supporting', icon: 'cake', slug: { de: 'alter-berechnen', es: 'calculadora-de-edad', 'pt-br': 'calcular-idade', en: 'age-calculator', nl: 'leeftijd-berekenen', fr: 'calcul-age', pl: 'kalkulator-wieku', it: 'calcolo-eta' } },
@@ -44,9 +57,10 @@ export const TOOLS: ToolDef[] = [
 
 export const UNIVERSAL: ToolId[] = ['hours', 'minutes', 'days', 'age', 'week', 'wage', 'overtime', 'timesheet'];
 /** Tools offered in a language (menus, home, footer, related links) */
-export const toolsFor = (locale: LocaleCode) => TOOLS.filter((t) => locale === 'de' || UNIVERSAL.includes(t.id));
+export const toolsFor = (locale: LocaleCode) => TOOLS.filter((t) => (t.locales ? t.locales.includes(locale) : locale === 'de' || UNIVERSAL.includes(t.id)));
+export const TOOL_IDS = ['worktime', 'hours', 'workdays', 'wage', 'overtime', 'days', 'age', 'week', 'minutes', 'timesheet', 'notice', 'surcharge', 'maternity', 'parental', 'vacation', 'aguinaldo', 'prima', 'finiquito', 'rescisao', 'decimo', 'ferias'] as const satisfies readonly ToolId[];
 export const getTool = (id: ToolId) => TOOLS.find((t) => t.id === id)!;
-export const toolPath = (id: ToolId, locale: LocaleCode) => `/${locale}/${getTool(id).slug[locale]}/`;
+export const toolPath = (id: ToolId, locale: LocaleCode) => `/${locale}/${getTool(id).slug[locale]!}/`;
 export const categoryPath = (id: CategoryId, locale: LocaleCode) => `/${locale}/${CATEGORIES[id][locale]}/`;
 
 /**

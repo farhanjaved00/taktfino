@@ -1,0 +1,85 @@
+---
+/** Calculadora de rescisão (Brasil, CLT). Valores brutos. */
+import { todayIn, addYears, formatISO } from '../../lib/dates';
+import Icon from '../Icon.astro';
+const today = todayIn('America/Sao_Paulo');
+const start = addYears(today, -3);
+---
+<section class="card tool" data-rescisao aria-label="Calculadora de rescisão">
+  <div class="field"><label for="rc-x">Motivo da rescisão</label>
+    <select id="rc-x" class="input" data-in="exit">
+      <option value="sem_justa">Demissão sem justa causa</option>
+      <option value="pedido">Pedido de demissão</option>
+      <option value="acordo">Acordo entre as partes (Art. 484-A)</option>
+      <option value="justa">Demissão por justa causa</option>
+    </select></div>
+  <div class="tool-inputs">
+    <div class="field"><label for="rc-s">Salário bruto mensal (R$)</label><input id="rc-s" class="input input--num" type="text" inputmode="decimal" value="3000" data-in="sal" /></div>
+    <div class="field"><label for="rc-i">Data de admissão</label><input id="rc-i" class="input" type="date" value={formatISO(start)} data-in="start" /></div>
+    <div class="field"><label for="rc-e">Último dia de trabalho</label><input id="rc-e" class="input" type="date" value={formatISO(today)} data-in="end" /></div>
+    <div class="field" data-avisof><label for="rc-a">Aviso prévio</label>
+      <select id="rc-a" class="input" data-in="aviso"><option value="indenizado">Indenizado</option><option value="trabalhado">Trabalhado</option></select></div>
+  </div>
+  <div class="tool-inputs">
+    <div class="field"><label for="rc-v">Férias vencidas (períodos não tirados)</label><input id="rc-v" class="input input--num" type="number" min="0" max="2" value="0" data-in="venc" /></div>
+    <div class="field"><label for="rc-f">Saldo do FGTS (R$, opcional)</label><input id="rc-f" class="input input--num" type="text" inputmode="decimal" placeholder="estimado" data-in="fgts" /></div>
+  </div>
+  <div class="result-box" aria-live="polite">
+    <div class="answer-label">Valor estimado da rescisão (bruto)</div>
+    <div class="answer" data-out="total">–</div>
+    <div class="answer-sub" data-out="sub"></div>
+    <div class="table-wrap" style="margin-top:12px">
+      <table class="data-table">
+        <thead><tr><th scope="col">Verba</th><th scope="col">Cálculo</th><th scope="col">Valor</th></tr></thead>
+        <tbody data-out="rows"></tbody>
+      </table>
+    </div>
+    <p class="small muted">Valores brutos, antes dos descontos de INSS e IRRF. A multa do FGTS é depositada na conta do FGTS, não paga no termo de rescisão. Sem saldo informado, o FGTS é estimado em 8 % do salário por mês trabalhado.</p>
+  </div>
+  <div class="actions no-print">
+    <button class="btn btn--primary" type="button" data-action="copy"><Icon name="check" size={18} />Copiar resultado</button>
+    <button class="btn" type="button" data-action="share"><Icon name="link" size={18} />Compartilhar link</button>
+  </div>
+</section>
+<script>
+  import { brRescisao, type BrExit } from '../../tools/br-labor';
+  import { parseISO, compare } from '../../lib/dates';
+  import { copyText, setQuery, getQuery, saveHistory, track, trackCalculate } from '../../scripts/client';
+  const root = document.querySelector<HTMLElement>('[data-rescisao]');
+  if (root) {
+    const $ = (k: string) => root.querySelector<HTMLInputElement>(`[data-in="${k}"]`)!;
+    const out = (k: string) => root.querySelector<HTMLElement>(`[data-out="${k}"]`)!;
+    const brl = (n: number) => n.toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' });
+    const num = (s: string) => Number(s.replace(/[^\d.,]/g, '').replace(/\.(?=\d{3}\b)/g, '').replace(',', '.')) || 0;
+    const dbr = (c: { y: number; m: number; d: number }) => `${String(c.d).padStart(2, '0')}/${String(c.m).padStart(2, '0')}/${c.y}`;
+    const q = getQuery();
+    for (const [k, p] of [['exit', 'motivo'], ['sal', 'salario'], ['start', 'admissao'], ['end', 'saida'], ['aviso', 'aviso'], ['venc', 'vencidas'], ['fgts', 'fgts']] as const) if (q.get(p)) $(k).value = q.get(p)!;
+    let text = '';
+    function render() {
+      const exit = $('exit').value as BrExit;
+      (root!.querySelector('[data-avisof]') as HTMLElement).hidden = !(exit === 'sem_justa' || exit === 'acordo');
+      const start = parseISO($('start').value), end = parseISO($('end').value), salary = num($('sal').value);
+      if (!start || !end || compare(start, end) > 0) { out('total').textContent = '–'; out('sub').textContent = 'O último dia deve ser depois da admissão.'; out('rows').innerHTML = ''; return; }
+      const r = brRescisao({ salary, start, end, exit, aviso: $('aviso').value as 'indenizado' | 'trabalhado', feriasVencidas: Number($('venc').value) || 0, fgtsBalance: $('fgts').value.trim() ? num($('fgts').value) : undefined });
+      const rows: [string, string, number][] = [['Saldo de salário', `${Math.min(30, end.d)} dias`, r.saldo]];
+      if (r.aviso) rows.push(['Aviso prévio indenizado', `${r.avisoDays} dias${exit === 'acordo' ? ' (metade no acordo)' : ''}`, r.aviso]);
+      if (exit !== 'justa') rows.push(['13º salário proporcional', `${r.avos13}/12`, r.decimo]);
+      if (r.feriasVenc) rows.push(['Férias vencidas', `${r.vencidas} período(s)`, r.feriasVenc]);
+      if (exit !== 'justa') rows.push(['Férias proporcionais', `${r.avosFerias}/12`, r.feriasProp]);
+      if (r.terco) rows.push(['1/3 constitucional de férias', 'sobre as férias', r.terco]);
+      if (r.multa) rows.push([`Multa do FGTS (${r.multaPct} %)`, `sobre ${brl(r.fgts)}${r.fgtsEstimated ? ' (estimado)' : ''}`, r.multa]);
+      out('rows').innerHTML = rows.map(([a, b, c]) => `<tr><td>${a}</td><td>${b}</td><td>${brl(c)}</td></tr>`).join('') + `<tr><th scope="row">Total</th><td></td><th>${brl(r.total)}</th></tr>`;
+      out('total').textContent = brl(r.total);
+      out('sub').textContent = `${r.years} ano(s) completo(s) · aviso prévio de ${r.avisoDays} dias` + (r.aviso ? ` · projeção até ${dbr(r.projected)}` : '');
+      text = `Rescisão estimada: ${brl(r.total)} (salário ${brl(salary)}, ${r.years} ano(s))`;
+      trackCalculate('rescisao');
+    }
+    root.addEventListener('input', render); root.addEventListener('change', render);
+    root.addEventListener('click', (e) => {
+      const b = (e.target as HTMLElement).closest<HTMLButtonElement>('button'); if (!b) return;
+      if (b.dataset.action === 'copy') { copyText(text, 'Copiado'); track('copy_result', { tool: 'rescisao' }); }
+      if (b.dataset.action === 'share') { const url = setQuery({ motivo: $('exit').value, salario: $('sal').value, admissao: $('start').value, saida: $('end').value, aviso: $('aviso').value, vencidas: $('venc').value !== '0' ? $('venc').value : null, fgts: $('fgts').value || null }); copyText(url, 'Link copiado'); saveHistory({ tool: 'rescisao', label: text, url }); track('share', { tool: 'rescisao' }); }
+    });
+    render();
+  }
+</script>

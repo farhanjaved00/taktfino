@@ -1,3 +1,17 @@
 {
-  "$comment": "Not live yet. Copy every key from de.json and translate (native speaker) before setting live: true in src/config/locales.ts — the build fails for a live language with missing keys."
+  "$comment": "Not live yet. Copy every key from de.json and translate (native speaker) before setting live: true in src/config/locales.ts — the build fails for a live language with missing keys.",
+  "tools": {
+    "finiquito": {
+      "name": "Calculadora de finiquito",
+      "short": "Finiquito y liquidación según la LFT: aguinaldo, vacaciones, prima e indemnización"
+    },
+    "aguinaldo": {
+      "name": "Calculadora de aguinaldo",
+      "short": "Aguinaldo completo o proporcional: 15 días de salario como mínimo"
+    },
+    "prima": {
+      "name": "Calculadora de prima vacacional",
+      "short": "Días de vacaciones por ley y prima vacacional del 25 %"
+    }
+  }
 }

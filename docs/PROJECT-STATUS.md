@@ -65,8 +65,11 @@ Volume: German pages ~584k + queue ~280k searches/mahina. Semrush reserve ~6k un
 5. **Trademark check** "Taktfino" (DPMA/EUIPO).
 6. **Cloud weekly check**: claude.ai par GitHub connect karein to routine cloud mein ban sakti hai.
 7. ~~Bundesland titles~~ → ab `roll-regions.yml` khud karta hai.
-8. **Country law tools** (MX finiquito/aguinaldo, BR rescisão/13º) – bada volume, rules code + test karne honge.
+8. ~~Country law tools MX/BR~~ → ban gaye (28 Nov 2026), release ka intezar. NL/FR/IT/PL tools next batch (ROADMAP-6M.md §4).
 9. German queue July 2027 tak; spring 2027 mein reserve units se aur research.
+
+## 7b. Roadmap
+Dec 2026 – May 2027 plan, country tools (MX finiquito/aguinaldo/prima vacacional, BR rescisão/13º/férias) and queues: see [ROADMAP-6M.md](ROADMAP-6M.md). Local task `taktfino-yearly-wage-update` updates minimum wages every 3 January.
 
 ## 8. Local commands
 ```bash

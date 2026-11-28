@@ -1,0 +1,96 @@
+---
+/** Calculadora de finiquito y liquidación (México, LFT). Montos brutos. */
+import { todayIn, addYears, formatISO } from '../../lib/dates';
+import Icon from '../Icon.astro';
+const today = todayIn('America/Mexico_City');
+const start = addYears(today, -3);
+---
+<section class="card tool" data-finiquito aria-label="Calculadora de finiquito">
+  <div class="seg" role="group" aria-label="Motivo de salida">
+    <button type="button" aria-pressed="true" data-exit="renuncia">Renuncia (finiquito)</button>
+    <button type="button" aria-pressed="false" data-exit="despido">Despido injustificado (liquidación)</button>
+  </div>
+  <div class="tool-inputs">
+    <div class="field"><label for="fq-s">Salario</label><input id="fq-s" class="input input--num" type="text" inputmode="decimal" value="15000" data-in="sal" /></div>
+    <div class="field"><label for="fq-p">Periodo</label>
+      <select id="fq-p" class="input" data-in="per"><option value="30">Mensual</option><option value="15">Quincenal</option><option value="7">Semanal</option><option value="1">Diario</option></select></div>
+    <div class="field"><label for="fq-i">Fecha de ingreso</label><input id="fq-i" class="input" type="date" value={formatISO(start)} data-in="start" /></div>
+    <div class="field"><label for="fq-b">Fecha de salida</label><input id="fq-b" class="input" type="date" value={formatISO(today)} data-in="end" /></div>
+  </div>
+  <div class="tool-inputs">
+    <div class="field"><label for="fq-o">Días de salario pendientes</label><input id="fq-o" class="input input--num" type="number" min="0" max="31" value="0" data-in="owed" /></div>
+    <div class="field"><label for="fq-t">Vacaciones ya tomadas este año</label><input id="fq-t" class="input input--num" type="number" min="0" max="60" value="0" data-in="taken" /></div>
+    <div class="field"><label for="fq-v">Vacaciones pendientes de años anteriores</label><input id="fq-v" class="input input--num" type="number" min="0" max="120" value="0" data-in="pending" /></div>
+    <div class="field"><label for="fq-z">Zona del salario mínimo</label>
+      <select id="fq-z" class="input" data-in="zone"><option value="general">Resto del país</option><option value="zlfn">Zona Libre de la Frontera Norte</option></select></div>
+    <button type="button" class="toggle" aria-pressed="false" data-in="twenty" hidden><span class="dot" aria-hidden="true"></span>Incluir 20 días por año (Art. 50)</button>
+  </div>
+  <div class="result-box" aria-live="polite">
+    <div class="answer-label" data-out="label">Tu finiquito (bruto)</div>
+    <div class="answer" data-out="total">–</div>
+    <div class="answer-sub" data-out="sub"></div>
+    <div class="table-wrap" style="margin-top:12px">
+      <table class="data-table">
+        <thead><tr><th scope="col">Concepto</th><th scope="col">Cálculo</th><th scope="col">Monto</th></tr></thead>
+        <tbody data-out="rows"></tbody>
+      </table>
+    </div>
+    <p class="small muted">Montos brutos antes de ISR, con el salario que indicas. En una liquidación por despido la ley usa el salario diario integrado (incluye prestaciones), por lo que el monto real puede ser mayor.</p>
+  </div>
+  <div class="actions no-print">
+    <button class="btn btn--primary" type="button" data-action="copy"><Icon name="check" size={18} />Copiar resultado</button>
+    <button class="btn" type="button" data-action="share"><Icon name="link" size={18} />Compartir enlace</button>
+  </div>
+</section>
+<script>
+  import { mxFiniquito, type MxExit, type MxZone } from '../../tools/mx-labor';
+  import { parseISO, compare } from '../../lib/dates';
+  import { copyText, setQuery, getQuery, saveHistory, track, trackCalculate } from '../../scripts/client';
+  const root = document.querySelector<HTMLElement>('[data-finiquito]');
+  if (root) {
+    const $ = (k: string) => root.querySelector<HTMLInputElement>(`[data-in="${k}"]`)!;
+    const out = (k: string) => root.querySelector<HTMLElement>(`[data-out="${k}"]`)!;
+    const mxn = (n: number) => n.toLocaleString('es-MX', { style: 'currency', currency: 'MXN' });
+    const f2 = (n: number) => n.toLocaleString('es-MX', { maximumFractionDigits: 2 });
+    const num = (s: string) => Number(s.replace(/[^\d.,]/g, '').replace(/,(?=\d{3}\b)/g, '').replace(',', '.')) || 0;
+    const on = (b: HTMLElement) => b.getAttribute('aria-pressed') === 'true';
+    let exit: MxExit = 'renuncia';
+    const q = getQuery();
+    if (q.get('motivo') === 'despido') exit = 'despido';
+    for (const [k, p] of [['sal', 'salario'], ['per', 'periodo'], ['start', 'ingreso'], ['end', 'salida'], ['owed', 'pendientes'], ['taken', 'tomadas'], ['pending', 'anteriores'], ['zone', 'zona']] as const) if (q.get(p)) $(k).value = q.get(p)!;
+    if (q.get('veinte') === '1') $('twenty').setAttribute('aria-pressed', 'true');
+    let text = '';
+    function render() {
+      root!.querySelectorAll<HTMLButtonElement>('[data-exit]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.exit === exit)));
+      $('twenty').hidden = exit !== 'despido';
+      const start = parseISO($('start').value), end = parseISO($('end').value);
+      const daily = num($('sal').value) / Number($('per').value);
+      if (!start || !end || compare(start, end) > 0) { out('total').textContent = '–'; out('sub').textContent = 'La fecha de salida debe ser posterior a la de ingreso.'; out('rows').innerHTML = ''; return; }
+      const r = mxFiniquito({ daily, start, end, exit, owedDays: Number($('owed').value) || 0, vacationTaken: Number($('taken').value) || 0, vacationPending: Number($('pending').value) || 0, zone: $('zone').value as MxZone, twentyDays: on($('twenty')) });
+      const rows: [string, string, number][] = [
+        ['Salario pendiente', `${$('owed').value || 0} días × ${mxn(daily)}`, r.salary],
+        ['Aguinaldo proporcional', `15 días × ${r.aguinaldoDays}/365`, r.aguinaldo],
+        ['Vacaciones no gozadas', `${f2(r.vacationDays)} días`, r.vacation],
+        ['Prima vacacional', '25 % de las vacaciones', r.prima],
+      ];
+      if (r.antiguedad) rows.push(['Prima de antigüedad', `12 días × ${f2(r.service.exact)} años × ${mxn(r.antigBase)}`, r.antiguedad]);
+      if (exit === 'despido') rows.push(['Indemnización (3 meses)', `90 días × ${mxn(daily)}`, r.indemnizacion]);
+      if (r.veinte) rows.push(['20 días por año', `20 × ${f2(r.service.exact)} años × ${mxn(daily)}`, r.veinte]);
+      out('rows').innerHTML = rows.map(([a, b, c]) => `<tr><td>${a}</td><td>${b}</td><td>${mxn(c)}</td></tr>`).join('') + `<tr><th scope="row">Total</th><td></td><th>${mxn(r.total)}</th></tr>`;
+      out('label').textContent = exit === 'despido' ? 'Tu liquidación (bruta)' : 'Tu finiquito (bruto)';
+      out('total').textContent = mxn(r.total);
+      out('sub').textContent = `${r.service.years} años y ${r.service.daysInCurrent} días de servicio · salario diario ${mxn(daily)}` + (exit === 'renuncia' && r.service.years < 15 ? ' · sin prima de antigüedad (requiere 15 años al renunciar)' : '');
+      text = `${exit === 'despido' ? 'Liquidación' : 'Finiquito'}: ${mxn(r.total)} (${r.service.years} años de servicio, salario diario ${mxn(daily)})`;
+      trackCalculate('finiquito');
+    }
+    root.addEventListener('input', render); root.addEventListener('change', render);
+    root.addEventListener('click', (e) => {
+      const b = (e.target as HTMLElement).closest<HTMLButtonElement>('button'); if (!b) return;
+      if (b.dataset.exit) { exit = b.dataset.exit as MxExit; render(); return; }
+      if (b.classList.contains('toggle')) { b.setAttribute('aria-pressed', String(!on(b))); render(); return; }
+      if (b.dataset.action === 'copy') { copyText(text, 'Copiado'); track('copy_result', { tool: 'finiquito' }); }
+      if (b.dataset.action === 'share') { const url = setQuery({ motivo: exit, salario: $('sal').value, periodo: $('per').value, ingreso: $('start').value, salida: $('end').value, pendientes: $('owed').value !== '0' ? $('owed').value : null, tomadas: $('taken').value !== '0' ? $('taken').value : null, anteriores: $('pending').value !== '0' ? $('pending').value : null, zona: $('zone').value !== 'general' ? 'zlfn' : null, veinte: on($('twenty')) ? '1' : null }); copyText(url, 'Enlace copiado'); saveHistory({ tool: 'finiquito', label: text, url }); track('share', { tool: 'finiquito' }); }
+    });
+    render();
+  }
+</script>

@@ -16,6 +16,12 @@ import Surcharge from './tools/Surcharge.astro';
 import Maternity from './tools/Maternity.astro';
 import Parental from './tools/Parental.astro';
 import Vacation from './tools/Vacation.astro';
+import Aguinaldo from './tools/Aguinaldo.astro';
+import Prima from './tools/Prima.astro';
+import Finiquito from './tools/Finiquito.astro';
+import Rescisao from './tools/Rescisao.astro';
+import Decimo from './tools/Decimo.astro';
+import Ferias from './tools/Ferias.astro';
 import { formatISO, addDays, parseISO } from '../lib/dates';
 interface Props { tool: ToolId; locale: LocaleCode; region?: string }
 const { tool, locale, region } = Astro.props;
@@ -37,3 +43,9 @@ const today = parseISO(todayIso)!;
 {tool === 'maternity' && <Maternity locale={locale} />}
 {tool === 'parental' && <Parental locale={locale} />}
 {tool === 'vacation' && <Vacation locale={locale} />}
+{tool === 'aguinaldo' && <Aguinaldo />}
+{tool === 'prima' && <Prima />}
+{tool === 'finiquito' && <Finiquito />}
+{tool === 'rescisao' && <Rescisao />}
+{tool === 'decimo' && <Decimo />}
+{tool === 'ferias' && <Ferias />}

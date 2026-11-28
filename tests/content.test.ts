@@ -68,8 +68,12 @@ describe('page template rules', () => {
       expect(first.includes(`/${lang}/${slug}/`), d.file).toBe(true);
     }
   });
-  it('every tool has content in German', () => {
-    for (const t of TOOLS) expect(docs.some((d) => d.file === `tools/de/${t.id}.md`), t.id).toBe(true);
+  it('every tool has content in its home language (German, or the country tool language)', () => {
+    for (const t of TOOLS) expect(docs.some((d) => d.file === `tools/${t.locales?.[0] ?? 'de'}/${t.id}.md`), t.id).toBe(true);
+  });
+  it('country tools never appear in other languages', () => {
+    for (const t of TOOLS.filter((x) => x.locales)) for (const l of ['de', 'es', 'pt-br', 'nl', 'fr', 'pl', 'it', 'en'] as const)
+      expect(toolsFor(l).includes(t), `${t.id} in ${l}`).toBe(t.locales!.includes(l));
   });
 });
 
