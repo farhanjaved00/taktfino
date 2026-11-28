@@ -9,7 +9,7 @@ answer: "A calculadora de férias soma o salário dos dias de descanso e o terç
 related: ["decimo", "rescisao", "hours", "wage", "days", "overtime"]
 updated: 2026-11-28
 author: author
-reviewed: false
+reviewed: true
 sources:
   - label: "CLT, arts. 129 a 145 – Férias (Planalto)"
     url: "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452.htm"

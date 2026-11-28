@@ -9,7 +9,7 @@ answer: "A calculadora de rescisão soma as verbas da CLT: saldo de salário, av
 related: ["decimo", "ferias", "hours", "wage", "days", "overtime"]
 updated: 2026-11-28
 author: author
-reviewed: false
+reviewed: true
 sources:
   - label: "CLT – Decreto-Lei nº 5.452/1943 (Planalto)"
     url: "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452.htm"

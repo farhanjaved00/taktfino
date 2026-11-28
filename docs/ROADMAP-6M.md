@@ -60,7 +60,7 @@ These follow the same pattern (rules + tests + content) and should be built ~1 m
 
 ## 5. What still needs a person
 
-1. **Release the 6 country tool pages** (`reviewed: true`) – they are written but not human-reviewed, so they stay noindex until released.
+1. ~~Release the 6 country tool pages~~ → released by the owner on 28 Nov 2026 (indexable as soon as each language goes live).
 2. **Spanish/Portuguese articles** are checked only for structure (length, table, calculator link, no invented studies); the strict fact checker exists for German only. Spot-check a few after launch.
 3. **AdSense** application once traffic arrives (owner's account).
 4. **OpenAI balance** and **domain renewal**.

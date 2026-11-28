@@ -9,7 +9,7 @@ answer: "A calculadora de décimo terceiro divide o salário por 12 e multiplica
 related: ["rescisao", "ferias", "wage", "hours", "days", "overtime"]
 updated: 2026-11-28
 author: author
-reviewed: false
+reviewed: true
 sources:
   - label: "Lei nº 4.090/1962 – Gratificação de Natal (Planalto)"
     url: "https://www.planalto.gov.br/ccivil_03/leis/l4090.htm"

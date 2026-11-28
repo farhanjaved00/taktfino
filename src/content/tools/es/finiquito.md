@@ -9,7 +9,7 @@ answer: "La calculadora de finiquito suma lo que te deben al salir: salario pend
 related: ["aguinaldo", "prima", "days", "wage", "hours"]
 updated: 2026-11-28
 author: author
-reviewed: false
+reviewed: true
 sources:
   - label: "Ley Federal del Trabajo, Art. 48, 50, 76, 80, 87, 162, 485 y 486 (Cámara de Diputados)"
     url: "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFT.pdf"

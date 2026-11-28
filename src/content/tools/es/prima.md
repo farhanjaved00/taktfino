@@ -9,7 +9,7 @@ answer: "La prima vacacional es al menos el 25 % del salario que corresponde a t
 related: ["aguinaldo", "finiquito", "wage", "days", "hours"]
 updated: 2026-11-28
 author: author
-reviewed: false
+reviewed: true
 sources:
   - label: "Ley Federal del Trabajo, Art. 76 y 80 (Cámara de Diputados)"
     url: "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFT.pdf"

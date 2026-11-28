@@ -9,7 +9,7 @@ answer: "Con la calculadora de aguinaldo sabes cuánto te toca: la Ley Federal d
 related: ["finiquito", "prima", "wage", "days", "hours"]
 updated: 2026-11-28
 author: author
-reviewed: false
+reviewed: true
 sources:
   - label: "Ley Federal del Trabajo, Art. 87 (Cámara de Diputados)"
     url: "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFT.pdf"
