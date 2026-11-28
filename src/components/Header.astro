@@ -5,18 +5,11 @@ import { TOOLS, toolsFor, CATEGORIES, toolPath, categoryPath, pagePath, type Cat
 import type { PageEntry } from '../lib/registry';
 import { t } from '../i18n';
 import Icon from './Icon.astro';
-import { getCollection } from 'astro:content';
+import SearchDialog from './SearchDialog.astro';
 interface Props { locale: LocaleCode; alternates: PageEntry[] }
 const { locale, alternates } = Astro.props;
 const path = Astro.url.pathname;
 const cats = Object.keys(CATEGORIES) as CategoryId[];
-const toolEntries = (await getCollection('tools')).filter((e) => e.id.startsWith(`${locale}/`));
-const kw = (id: string) => { const e = toolEntries.find((x) => x.data.tool === id); return e ? [e.data.keyword, ...e.data.secondary].join(' ') : ''; };
-const items = [
-  ...toolsFor(locale).map((x) => ({ n: t(locale, `tools.${x.id}.name`), s: t(locale, `tools.${x.id}.short`), u: toolPath(x.id, locale), k: kw(x.id) })),
-  ...cats.map((c) => ({ n: t(locale, `categories.${c}.name`), s: t(locale, `categories.${c}.blurb`), u: categoryPath(c, locale), k: '' })),
-  { n: t(locale, 'nav.guides'), s: t(locale, 'common.allGuides'), u: pagePath('guides', locale), k: '' },
-];
 const others = alternates.filter((a) => a.locale !== locale && LIVE_LOCALES.some((l) => l.code === a.locale));
 ---
 <header class="site-header">
@@ -29,19 +22,17 @@ const others = alternates.filter((a) => a.locale !== locale && LIVE_LOCALES.some
       <a href={pagePath('guides', locale)} aria-current={path.startsWith(pagePath('guides', locale)) ? 'page' : undefined}>{t(locale, 'nav.guides')}</a>
     </nav>
     <div class="header-actions">
-      <form class="header-search" action={pagePath('search', locale)} method="get" role="search" data-search data-items={JSON.stringify(items)} data-all={t(locale, 'nav.searchAll')} data-empty={t(locale, 'nav.searchEmpty')}>
+      <button type="button" class="header-search" aria-haspopup="dialog" aria-expanded="false" aria-controls="search-dialog" data-search-open>
         <Icon name="search" size={18} />
-        <label for="hs" class="sr-only">{t(locale, 'nav.search')}</label>
-        <input id="hs" name="q" type="search" placeholder={t(locale, 'nav.searchPlaceholder')} autocomplete="off" role="combobox" aria-expanded="false" aria-controls="hs-pop" aria-autocomplete="list" />
+        <span class="header-search__label">{t(locale, 'nav.searchPlaceholder')}</span>
         <kbd class="search-kbd" aria-hidden="true">/</kbd>
-        <div class="search-pop" id="hs-pop" role="listbox" hidden></div>
-      </form>
+      </button>
       {others.length > 0 && (
         <nav class="lang-switch" aria-label={t(locale, 'nav.language')}>
           {others.map((a) => <a href={a.path} hreflang={getLocale(a.locale).hreflang} lang={getLocale(a.locale).htmlLang} data-track="lang_switch" data-track-to={a.locale}>{getLocale(a.locale).name}</a>)}
         </nav>
       )}
-      <a class="icon-btn header-mobile-only" href={pagePath('search', locale)} aria-label={t(locale, 'nav.search')}><Icon name="search" /></a>
+      <button class="icon-btn header-mobile-only" type="button" aria-label={t(locale, 'nav.search')} aria-haspopup="dialog" aria-expanded="false" aria-controls="search-dialog" data-search-open><Icon name="search" /></button>
       <div class="theme-menu">
         <button class="icon-btn theme-btn" type="button" aria-label={t(locale, 'nav.theme')} title={t(locale, 'nav.theme')} aria-haspopup="menu" aria-expanded="false" aria-controls="theme-pop" data-theme-open>
           <span class="i-moon"><Icon name="moon" /></span><span class="i-sun"><Icon name="sun" /></span>
@@ -56,6 +47,7 @@ const others = alternates.filter((a) => a.locale !== locale && LIVE_LOCALES.some
     </div>
   </div>
 </header>
+<SearchDialog locale={locale} />
 <div class="mobile-menu" id="mobile-menu" hidden role="dialog" aria-modal="true" aria-label={t(locale, 'nav.menu')}>
   <div class="mobile-menu__head">
     <span>{SITE.name}</span>
@@ -112,47 +104,6 @@ const others = alternates.filter((a) => a.locale !== locale && LIVE_LOCALES.some
   }
   mq.addEventListener('change', paint);
   paint();
-
-  // Header search: instant suggestions from the calculators, Enter opens the full-text search page.
-  const form = document.querySelector<HTMLFormElement>('[data-search]');
-  if (form) {
-    const input = form.querySelector<HTMLInputElement>('input')!;
-    const pop = form.querySelector<HTMLElement>('.search-pop')!;
-    const items = JSON.parse(form.dataset.items!) as { n: string; s: string; u: string; k: string }[];
-    const norm = (x: string) => x.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/ß/g, 'ss');
-    const esc = (x: string) => x.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]!));
-    let active = -1;
-    const links = () => [...pop.querySelectorAll<HTMLAnchorElement>('a')];
-    const select = (i: number) => { const l = links(); active = (i + l.length) % l.length; l.forEach((a, j) => a.setAttribute('aria-selected', String(j === active))); };
-    const hide = () => { pop.hidden = true; input.setAttribute('aria-expanded', 'false'); active = -1; };
-    function render() {
-      const q = input.value.trim();
-      if (!q) { hide(); return; }
-      const words = norm(q).split(/\s+/);
-      const score = (it: (typeof items)[number]) => { const n = norm(it.n), all = norm(`${it.n} ${it.s} ${it.k}`); if (!words.every((w) => all.includes(w))) return -1; return (n.startsWith(words[0]) ? 3 : 0) + (n.includes(words[0]) ? 2 : 0); };
-      const hits = items.map((it) => ({ it, sc: score(it) })).filter((x) => x.sc >= 0).sort((a, b) => b.sc - a.sc).slice(0, 6);
-      const re = new RegExp(`(${words.map((w) => w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|')})`, 'gi');
-      const hl = (x: string) => esc(x).replace(re, '<mark>$1</mark>');
-      const allUrl = `${form!.action}?q=${encodeURIComponent(q)}`;
-      pop.innerHTML = (hits.length ? hits.map(({ it }) => `<a role="option" href="${it.u}"><b>${hl(it.n)}</b><span>${esc(it.s)}</span></a>`).join('') : `<div class="search-empty">${esc(form!.dataset.empty!)}</div>`)
-        + `<a role="option" class="search-all" href="${allUrl}"><span>${esc(form!.dataset.all!.replace('{q}', q))}</span><span aria-hidden="true">↵</span></a>`;
-      pop.hidden = false; input.setAttribute('aria-expanded', 'true'); active = -1;
-    }
-    input.addEventListener('input', render);
-    input.addEventListener('focus', render);
-    input.addEventListener('keydown', (e) => {
-      if (pop.hidden) return;
-      if (e.key === 'ArrowDown') { e.preventDefault(); select(active + 1); }
-      else if (e.key === 'ArrowUp') { e.preventDefault(); select(active - 1); }
-      else if (e.key === 'Enter' && active >= 0) { e.preventDefault(); links()[active].click(); }
-      else if (e.key === 'Escape') { hide(); }
-    });
-    document.addEventListener('click', (e) => { if (!form.contains(e.target as Node)) hide(); });
-    document.addEventListener('keydown', (e) => {
-      const tag = (e.target as HTMLElement).tagName;
-      if (e.key === '/' && !['INPUT', 'TEXTAREA', 'SELECT'].includes(tag) && !(e.target as HTMLElement).isContentEditable) { e.preventDefault(); input.focus(); }
-    });
-  }
 
   const menu = document.getElementById('mobile-menu')!;
   const opener = document.querySelector<HTMLButtonElement>('[data-menu-open]')!;
