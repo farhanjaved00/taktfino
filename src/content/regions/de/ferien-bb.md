@@ -41,6 +41,18 @@ Die Sommerferien beginnen am **Donnerstag, 1. Juli 2027** und enden am **Samstag
 
 Angegeben sind jeweils der erste und der letzte Ferientag; Wochenenden sind eingerechnet. Zusammen sind es 88 Ferientage. Dazu kommen 1 bewegliche Ferientage, die jede Schule selbst festlegt.
 
+## Osterferien 2027 in Brandenburg
+
+Die Osterferien 2027 in Brandenburg dauern vom Montag, 22. März bis Samstag, 3. April (13 Tage). Ostersonntag ist am 28. März 2027.
+
+## Winter- und Pfingstferien
+
+Winterferien 2027: Montag, 1. Februar bis Samstag, 6. Februar (6 Tage). Rund um Himmelfahrt (6. Mai) und Pfingsten (16. Mai) hat Brandenburg 2027 schulfrei am Dienstag, 18. Mai.
+
+## Herbstferien und Weihnachtsferien
+
+Die Herbstferien 2026 lagen vom Montag, 19. Oktober bis Freitag, 30. Oktober (12 Tage). Die Weihnachtsferien beginnen am Mittwoch, 23. Dezember 2026 und enden am Samstag, 2. Januar 2027 (11 Tage). Die Herbstferien 2027 veröffentlicht die KMK erst mit dem Ferienkalender für 2027/28; wir ergänzen sie, sobald sie feststehen.
+
 ## Urlaub planen
 
 Wer als berufstätiger Elternteil Urlaub in den Ferien plant, sollte früh mit dem Arbeitgeber sprechen. Wie viele Arbeitstage ein Zeitraum hat und welche Feiertage hineinfallen, zeigt der [Arbeitstage-Rechner](/de/arbeitstage-rechner/). Den gesetzlichen Urlaubsanspruch berechnen Sie mit dem [Urlaubsrechner](/de/urlaubsrechner/).

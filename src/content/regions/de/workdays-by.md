@@ -34,3 +34,20 @@ Dazu kommen **Heilige Drei Könige (6. Januar)**, **Fronleichnam** und **Allerhe
 ## Arbeitstage für eigene Zeiträume
 
 Der Rechner oben ist auf Bayern voreingestellt – inklusive Schalter für die regionalen Feiertage.
+
+## Brückentage 2027 in Bayern
+
+Wer in Bayern 2027 mit wenig Urlaub viel frei haben möchte, plant diese Brückentage ein:
+
+- **Christi Himmelfahrt** (Donnerstag, 6. Mai): Mit einem Urlaubstag am Freitag, 7. Mai sind 4 Tage am Stück frei.
+- **Fronleichnam** (Donnerstag, 27. Mai): Mit einem Urlaubstag am Freitag, 28. Mai sind 4 Tage am Stück frei.
+
+Weitere Ideen für lange Wochenenden finden Sie im Ratgeber zu den [Brückentagen 2027](/de/arbeitszeit/brueckentage-2027/).
+
+## Feiertage 2027 am Wochenende
+
+Von den 12 landesweiten Feiertagen in Bayern fallen 2027 4 auf einen Samstag oder Sonntag: Tag der Arbeit (Samstag, 1. Mai), Tag der Deutschen Einheit (Sonntag, 3. Oktober), 1. Weihnachtstag (Samstag, 25. Dezember), 2. Weihnachtstag (Sonntag, 26. Dezember). Damit bleiben 8 Feiertage, die tatsächlich einen Arbeitstag ersetzen. Ein Feiertag am Wochenende wird in Deutschland nicht nachgeholt.
+
+## Schulferien in Bayern
+
+Für die Urlaubsplanung mit Kindern: Alle Termine der Schulferien 2026/27 und die Sommerferien 2027 stehen auf der Seite [Schulferien Bayern](/de/schulferien/bayern/).

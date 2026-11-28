@@ -1,6 +1,6 @@
 ---
 title: "Urlaubsanspruch berechnen – bei Teilzeit & Jobwechsel"
-description: "Gesetzlicher Urlaub: 24 Werktage bzw. 20 Arbeitstage bei 5 Tagen pro Woche. So berechnen Sie Urlaub bei Teilzeit, Jobwechsel und Eintritt im Jahr."
+description: "Urlaubsanspruch berechnen: 24 Werktage bzw. 20 Arbeitstage bei 5 Tagen pro Woche – auch bei Teilzeit, Jobwechsel und Eintritt im laufenden Jahr."
 keyword: "urlaubsanspruch berechnen"
 secondary: ["wie viel urlaub steht mir zu", "gesetzlicher urlaubsanspruch", "teilurlaub berechnen"]
 category: work
@@ -22,7 +22,7 @@ faq:
     a: "Grundsätzlich im laufenden Kalenderjahr. Aus dringenden betrieblichen oder persönlichen Gründen kann er bis 31. März des Folgejahres übertragen werden. Der Arbeitgeber muss rechtzeitig auf drohenden Verfall hinweisen."
 ---
 
-Der gesetzliche Mindesturlaub beträgt **24 Werktage pro Jahr** – bei einer Fünf-Tage-Woche sind das **20 Arbeitstage**. Bei weniger Arbeitstagen pro Woche verringert sich der Anspruch anteilig. Wie viele Arbeitstage Ihr geplanter Urlaub tatsächlich kostet, zeigt der [Arbeitstage-Rechner](/de/arbeitstage-rechner/) mit allen Feiertagen Ihres Bundeslandes.
+Wie viel Urlaub steht mir zu? Wer seinen Urlaubsanspruch berechnen will, beginnt beim Gesetz: Der gesetzliche Mindesturlaub beträgt **24 Werktage pro Jahr** – bei einer Fünf-Tage-Woche sind das **20 Arbeitstage**. Bei weniger Arbeitstagen pro Woche verringert sich der Anspruch anteilig. Wie viele Arbeitstage Ihr geplanter Urlaub tatsächlich kostet, zeigt der [Arbeitstage-Rechner](/de/arbeitstage-rechner/) mit allen Feiertagen Ihres Bundeslandes.
 
 ## Die Formel
 

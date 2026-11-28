@@ -41,6 +41,18 @@ Die Sommerferien beginnen am **Montag, 19. Juli 2027** und enden am **Dienstag, 
 
 Angegeben sind jeweils der erste und der letzte Ferientag; Wochenenden sind eingerechnet. Zusammen sind es 88 Ferientage. Dazu kommen 3 bewegliche Ferientage, die jede Schule selbst festlegt.
 
+## Osterferien 2027 in Nordrhein-Westfalen
+
+Die Osterferien 2027 in Nordrhein-Westfalen dauern vom Montag, 22. März bis Samstag, 3. April (13 Tage). Ostersonntag ist am 28. März 2027.
+
+## Winter- und Pfingstferien
+
+Winterferien gibt es 2027 in Nordrhein-Westfalen nicht. Rund um Himmelfahrt (6. Mai) und Pfingsten (16. Mai) hat Nordrhein-Westfalen 2027 schulfrei am Dienstag, 18. Mai.
+
+## Herbstferien und Weihnachtsferien
+
+Die Herbstferien 2026 lagen vom Samstag, 17. Oktober bis Samstag, 31. Oktober (15 Tage). Die Weihnachtsferien beginnen am Mittwoch, 23. Dezember 2026 und enden am Mittwoch, 6. Januar 2027 (15 Tage). Die Herbstferien 2027 veröffentlicht die KMK erst mit dem Ferienkalender für 2027/28; wir ergänzen sie, sobald sie feststehen.
+
 ## Urlaub planen
 
 Wer als berufstätiger Elternteil Urlaub in den Ferien plant, sollte früh mit dem Arbeitgeber sprechen. Wie viele Arbeitstage ein Zeitraum hat und welche Feiertage hineinfallen, zeigt der [Arbeitstage-Rechner](/de/arbeitstage-rechner/). Den gesetzlichen Urlaubsanspruch berechnen Sie mit dem [Urlaubsrechner](/de/urlaubsrechner/).

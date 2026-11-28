@@ -1,6 +1,6 @@
 ---
 title: "Ruhezeit nach Arbeitszeitgesetz: Die 11-Stunden-Regel"
-description: "11 Stunden Ruhezeit zwischen zwei Arbeitstagen (§ 5 ArbZG): Beispiele, Ausnahmen für Pflege und Gastronomie, Regeln in Österreich und der Schweiz."
+description: "Ruhezeit nach Arbeitszeitgesetz: 11 Stunden zwischen zwei Arbeitstagen (§ 5 ArbZG) – mit Beispielen, Ausnahmen und Regeln für Österreich und Schweiz."
 keyword: "ruhezeit arbeitszeitgesetz"
 secondary: ["11 stunden ruhezeit", "ruhezeit zwischen zwei schichten", "ruhezeit unterschritten"]
 category: work
@@ -22,7 +22,7 @@ faq:
     a: "Rufbereitschaft ohne Einsatz zählt grundsätzlich als Ruhezeit. Ein tatsächlicher Einsatz ist Arbeitszeit."
 ---
 
-Nach dem Ende der täglichen Arbeitszeit müssen Beschäftigte in Deutschland mindestens **11 Stunden ununterbrochen** frei haben (§ 5 ArbZG). Wer um 22 Uhr Feierabend hat, darf also frühestens um 9 Uhr wieder anfangen. Der [Arbeitszeitrechner](/de/arbeitszeitrechner/) warnt automatisch, wenn zwischen zwei eingetragenen Schichten weniger als 11 Stunden liegen.
+Die Ruhezeit nach dem Arbeitszeitgesetz ist eindeutig: Nach dem Ende der täglichen Arbeitszeit müssen Beschäftigte in Deutschland mindestens **11 Stunden ununterbrochen** frei haben (§ 5 ArbZG). Wer um 22 Uhr Feierabend hat, darf also frühestens um 9 Uhr wieder anfangen. Der [Arbeitszeitrechner](/de/arbeitszeitrechner/) warnt automatisch, wenn zwischen zwei eingetragenen Schichten weniger als 11 Stunden liegen.
 
 ## Rechenbeispiele
 

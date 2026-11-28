@@ -3,7 +3,7 @@ tool: wage
 keyword: "stundenlohnrechner"
 secondary: ["stundenlohn berechnen", "monatsgehalt in stundenlohn", "stundenlohn in monatsgehalt", "mindestlohn rechner", "stundenlohn berechnen formel", "monatslohn berechnen"]
 title: "Stundenlohnrechner – Gehalt in Stundenlohn umrechnen"
-description: "Monatsgehalt in Stundenlohn umrechnen und umgekehrt – mit dem Faktor 4,33, Jahresgehalt und Mindestlohn-Check (2026: 13,90 €, 2027: 14,60 €)."
+description: "Stundenlohnrechner: Monatsgehalt in Stundenlohn umrechnen und umgekehrt – mit Faktor 4,33, Jahresgehalt und Mindestlohn-Check 2026 und 2027."
 h1: "Stundenlohnrechner: Monatsgehalt ↔ Stundenlohn"
 answer: "Den Stundenlohn berechnen Sie mit der Formel Monatsgehalt ÷ (Wochenstunden × 4,33). Bei 3.000 € brutto und 40 Stunden pro Woche sind das 3.000 ÷ 173,33 = 17,31 € pro Stunde. Der Rechner rechnet in beide Richtungen und prüft den gesetzlichen Mindestlohn: 13,90 € seit 1. Januar 2026, 14,60 € ab 1. Januar 2027."
 related: ["worktime", "overtime", "hours", "workdays"]

@@ -3,7 +3,7 @@ tool: overtime
 keyword: "überstundenrechner"
 secondary: ["überstunden berechnen", "minusstunden berechnen", "zeitausgleich berechnen", "überstundenzuschlag"]
 title: "Überstundenrechner – Überstunden & Zeitausgleich"
-description: "Überstunden oder Minusstunden aus Soll- und Ist-Arbeitszeit berechnen, Tage Zeitausgleich ermitteln und die Auszahlung mit Zuschlag schätzen."
+description: "Überstundenrechner: Überstunden oder Minusstunden aus Soll- und Ist-Zeit berechnen, Tage Zeitausgleich ermitteln und die Auszahlung mit Zuschlag schätzen."
 h1: "Überstundenrechner"
 answer: "Überstunden sind die Differenz zwischen tatsächlich gearbeiteter Zeit und vertraglicher Sollarbeitszeit. Bei 40 Stunden Vertrag und 44 gearbeiteten Stunden sind es 4 Überstunden – bei 8 Stunden pro Tag ein halber Tag Zeitausgleich. Ob Überstunden bezahlt oder abgefeiert werden und ob es einen Zuschlag gibt, regelt Ihr Arbeits- oder Tarifvertrag."
 related: ["worktime", "hours", "wage", "workdays"]

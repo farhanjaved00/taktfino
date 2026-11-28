@@ -3,7 +3,7 @@ tool: vacation
 keyword: "urlaubsrechner"
 secondary: ["urlaubstage berechnen", "urlaubsrechner teilzeit", "urlaubstage rechner", "urlaubsanspruch rechner", "gesetzlicher mindesturlaub", "mindesturlaub deutschland"]
 title: "Urlaubsrechner – Urlaubsanspruch bei Teilzeit & Jobwechsel"
-description: "Urlaubstage berechnen: Anspruch bei Teilzeit, bei Eintritt oder Austritt im Jahr, gesetzlicher Mindesturlaub und Rundung nach § 5 BUrlG."
+description: "Urlaubsrechner: Urlaubstage berechnen – Anspruch bei Teilzeit, bei Eintritt oder Austritt im Jahr, gesetzlicher Mindesturlaub und Rundung nach § 5 BUrlG."
 h1: "Urlaubsrechner: Wie viele Urlaubstage stehen mir zu?"
 answer: "Ihr Urlaubsanspruch ergibt sich aus den Urlaubstagen laut Vertrag, umgerechnet auf Ihre Arbeitstage pro Woche: 30 Tage bei Vollzeit sind bei drei Arbeitstagen 18 Tage. Wer nach dem 30. Juni anfängt oder bis 30. Juni ausscheidet, bekommt ein Zwölftel pro vollem Monat. Gesetzlich garantiert sind mindestens 20 Tage bei einer Fünf-Tage-Woche."
 related: ["workdays", "notice", "days", "parental"]

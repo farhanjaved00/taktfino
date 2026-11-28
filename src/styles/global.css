@@ -468,4 +468,24 @@ summary.btn { white-space: normal; height: auto; min-height: 46px; padding-top: 
 .ga-consent__text { margin: 0 0 12px; font-size: 14px; color: var(--muted, #555); }
 .ga-consent__actions { display: flex; gap: 10px; flex-wrap: wrap; }
 .ga-consent__actions .btn { flex: 1 1 140px; justify-content: center; }
-@media (max-width: 767px) { .ga-consent { bottom: calc(var(--tabbar-h) + env(safe-area-inset-bottom)); padding-bottom: 10px; } }
+@media (max-width: 767px) { .ga-consent { bottom: calc(var(--tabbar-h) + env(safe-area-inset-bottom)); padding: 8px 10px; } .ga-consent__box { padding: 12px 14px; border-radius: 14px; } .ga-consent__h { font-size: 15px; } .ga-consent__text { font-size: 13px; line-height: 1.45; margin-bottom: 10px; } .ga-consent__actions .btn { min-height: 40px; flex-basis: 0; } }
+
+/* Arbeitszeitrechner on phones: each day becomes a compact card instead of a table that scrolls sideways */
+@media (max-width: 600px) {
+  .sheet-cards { overflow-x: visible; }
+  .sheet-cards .sheet { min-width: 0; display: block; }
+  .sheet-cards .sheet thead { display: none; }
+  .sheet-cards .sheet tbody { display: grid; gap: 10px; }
+  .sheet-cards .sheet tr { display: grid; grid-template-columns: minmax(0,1.35fr) minmax(0,1.35fr) minmax(0,0.8fr) auto; grid-template-areas: "date date date del" "start end brk net"; gap: 6px 8px; padding: 10px; border: 1px solid var(--border); border-radius: 14px; background: var(--card, #fff); }
+  .sheet-cards .sheet td { padding: 0; border: 0; min-width: 0; }
+  .sheet-cards .sheet td:nth-child(1) { grid-area: date; display: flex; align-items: center; }
+  .sheet-cards .sheet td:nth-child(2) { grid-area: start; }
+  .sheet-cards .sheet td:nth-child(3) { grid-area: end; }
+  .sheet-cards .sheet td:nth-child(4) { grid-area: brk; }
+  .sheet-cards .sheet td:nth-child(5) { grid-area: net; align-self: end; text-align: right; padding-bottom: 10px; }
+  .sheet-cards .sheet td:nth-child(6) { grid-area: del; justify-self: end; }
+  .sheet-cards .sheet td[data-label]::before { content: attr(data-label); display: block; font-size: 12px; color: var(--muted); font-weight: 600; margin-bottom: 2px; }
+  .sheet-cards .sheet input { width: 100%; min-width: 0; padding-left: 8px; padding-right: 4px; font-size: 15px; }
+  .sheet-cards .sheet td:nth-child(1) input { flex: 1; }
+  .sheet-cards .sheet input[type='time']::-webkit-calendar-picker-indicator { display: none; }
+}

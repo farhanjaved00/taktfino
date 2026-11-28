@@ -24,3 +24,19 @@ Thüringen hat seit 2019 den **Weltkindertag (20. September)** als gesetzlichen 
 ## Arbeitstage für eigene Zeiträume
 
 Der Rechner oben ist auf Thüringen voreingestellt.
+
+## Brückentage 2027 in Thüringen
+
+Wer in Thüringen 2027 mit wenig Urlaub viel frei haben möchte, plant diese Brückentage ein:
+
+- **Christi Himmelfahrt** (Donnerstag, 6. Mai): Mit einem Urlaubstag am Freitag, 7. Mai sind 4 Tage am Stück frei.
+
+Weitere Ideen für lange Wochenenden finden Sie im Ratgeber zu den [Brückentagen 2027](/de/arbeitszeit/brueckentage-2027/).
+
+## Feiertage 2027 am Wochenende
+
+Von den 11 landesweiten Feiertagen in Thüringen fallen 2027 5 auf einen Samstag oder Sonntag: Tag der Arbeit (Samstag, 1. Mai), Tag der Deutschen Einheit (Sonntag, 3. Oktober), Reformationstag (Sonntag, 31. Oktober), 1. Weihnachtstag (Samstag, 25. Dezember), 2. Weihnachtstag (Sonntag, 26. Dezember). Damit bleiben 6 Feiertage, die tatsächlich einen Arbeitstag ersetzen. Ein Feiertag am Wochenende wird in Deutschland nicht nachgeholt.
+
+## Schulferien in Thüringen
+
+Für die Urlaubsplanung mit Kindern: Alle Termine der Schulferien 2026/27 und die Sommerferien 2027 stehen auf der Seite [Schulferien Thüringen](/de/schulferien/thueringen/).

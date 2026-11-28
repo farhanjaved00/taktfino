@@ -43,6 +43,18 @@ Die Sommerferien beginnen am **Montag, 28. Juni 2027** und enden am **Freitag, 6
 
 Angegeben sind jeweils der erste und der letzte Ferientag; Wochenenden sind eingerechnet. Zusammen sind es 79 Ferientage. Dazu kommen 2 bewegliche Ferientage, die jede Schule selbst festlegt.
 
+## Osterferien 2027 in Saarland
+
+Die Osterferien 2027 in Saarland dauern vom Dienstag, 30. März bis Freitag, 9. April (11 Tage). Ostersonntag ist am 28. März 2027.
+
+## Winter- und Pfingstferien
+
+Winterferien 2027: Montag, 8. Februar bis Freitag, 12. Februar (5 Tage). Saarland hat im Schuljahr 2026/27 keine Pfingstferien; frei sind nur die gesetzlichen Feiertage Christi Himmelfahrt (Donnerstag, 6. Mai) und Pfingstmontag (Montag, 17. Mai).
+
+## Herbstferien und Weihnachtsferien
+
+Die Herbstferien 2026 lagen vom Montag, 5. Oktober bis Freitag, 16. Oktober (12 Tage). Die Weihnachtsferien beginnen am Montag, 21. Dezember 2026 und enden am Donnerstag, 31. Dezember 2026 (11 Tage). Die Herbstferien 2027 veröffentlicht die KMK erst mit dem Ferienkalender für 2027/28; wir ergänzen sie, sobald sie feststehen.
+
 ## Urlaub planen
 
 Wer als berufstätiger Elternteil Urlaub in den Ferien plant, sollte früh mit dem Arbeitgeber sprechen. Wie viele Arbeitstage ein Zeitraum hat und welche Feiertage hineinfallen, zeigt der [Arbeitstage-Rechner](/de/arbeitstage-rechner/). Den gesetzlichen Urlaubsanspruch berechnen Sie mit dem [Urlaubsrechner](/de/urlaubsrechner/).

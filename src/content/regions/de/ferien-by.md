@@ -42,6 +42,18 @@ Die Sommerferien beginnen am **Montag, 2. August 2027** und enden am **Montag, 1
 
 Angegeben sind jeweils der erste und der letzte Ferientag; Wochenenden sind eingerechnet. Zusammen sind es 87 Ferientage.
 
+## Osterferien 2027 in Bayern
+
+Die Osterferien 2027 in Bayern dauern vom Montag, 22. März bis Freitag, 2. April (12 Tage). Ostersonntag ist am 28. März 2027. Zusätzlich gibt es im Februar Frühjahrs- bzw. Faschingsferien: Montag, 8. Februar bis Freitag, 12. Februar (5 Tage).
+
+## Winter- und Pfingstferien
+
+Winterferien gibt es 2027 in Bayern nicht. Rund um Himmelfahrt (6. Mai) und Pfingsten (16. Mai) hat Bayern 2027 Pfingstferien vom Dienstag, 18. Mai bis Freitag, 28. Mai (11 Tage).
+
+## Herbstferien und Weihnachtsferien
+
+Die Herbstferien 2026 lagen vom Montag, 2. November bis Freitag, 6. November (5 Tage). Die Weihnachtsferien beginnen am Donnerstag, 24. Dezember 2026 und enden am Freitag, 8. Januar 2027 (16 Tage). Die Herbstferien 2027 veröffentlicht die KMK erst mit dem Ferienkalender für 2027/28; wir ergänzen sie, sobald sie feststehen.
+
 ## Urlaub planen
 
 Wer als berufstätiger Elternteil Urlaub in den Ferien plant, sollte früh mit dem Arbeitgeber sprechen. Wie viele Arbeitstage ein Zeitraum hat und welche Feiertage hineinfallen, zeigt der [Arbeitstage-Rechner](/de/arbeitstage-rechner/). Den gesetzlichen Urlaubsanspruch berechnen Sie mit dem [Urlaubsrechner](/de/urlaubsrechner/).

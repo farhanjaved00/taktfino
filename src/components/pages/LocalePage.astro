@@ -1,4 +1,5 @@
 ---
+import Email from '../Email.astro';
 /** Static pages per language. Add a language by adding its components here. */
 import StaticPage from './StaticPage.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
@@ -41,7 +42,7 @@ const H: Record<string, [string, string]> = {
     schema={page === 'about' ? [{ '@context': 'https://schema.org', '@type': 'AboutPage', url: abs(path), mainEntity: [personRef('author', locale), ...(hasReviewer() ? [personRef('reviewer', locale)] : [])] }] : []}>
     {(page === 'imprint' || page === 'privacy') && (
       <p>{t(locale, 'pagesMeta.controller')}: {IMPRINT.name}<br />{IMPRINT.street}<br />{IMPRINT.city}<br />{IMPRINT.country}<br />
-        {t(locale, 'pagesMeta.email')}: {IMPRINT.email}{IMPRINT.phone && <><br />{t(locale, 'pagesMeta.phone')}: {IMPRINT.phone}</>}{IMPRINT.vatId && <><br />{t(locale, 'pagesMeta.vat')}: {IMPRINT.vatId}</>}</p>
+        {t(locale, 'pagesMeta.email')}: <Email address={IMPRINT.email} />{IMPRINT.phone && <><br />{t(locale, 'pagesMeta.phone')}: {IMPRINT.phone}</>}{IMPRINT.vatId && <><br />{t(locale, 'pagesMeta.vat')}: {IMPRINT.vatId}</>}</p>
     )}
     <Body />
   </StaticPage>

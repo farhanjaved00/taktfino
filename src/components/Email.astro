@@ -1,0 +1,6 @@
+---
+/** Plain-text e-mail address wrapped so Cloudflare's e-mail obfuscation leaves it alone (otherwise it links to /cdn-cgi/l/email-protection, which Google reports as 404). */
+interface Props { address: string }
+const { address } = Astro.props;
+---
+<Fragment set:html={`<!--email_off-->${address}<!--/email_off-->`} />

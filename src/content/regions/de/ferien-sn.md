@@ -42,6 +42,18 @@ Die Sommerferien beginnen am **Samstag, 10. Juli 2027** und enden am **Freitag, 
 
 Angegeben sind jeweils der erste und der letzte Ferientag; Wochenenden sind eingerechnet. Zusammen sind es 90 Ferientage. Dazu kommen 1 bewegliche Ferientage, die jede Schule selbst festlegt.
 
+## Osterferien 2027 in Sachsen
+
+Die Osterferien 2027 in Sachsen dauern vom Freitag, 26. März bis Freitag, 2. April (8 Tage). Ostersonntag ist am 28. März 2027.
+
+## Winter- und Pfingstferien
+
+Winterferien 2027: Montag, 8. Februar bis Freitag, 19. Februar (12 Tage). Rund um Himmelfahrt (6. Mai) und Pfingsten (16. Mai) hat Sachsen 2027 Pfingstferien vom Samstag, 15. Mai bis Dienstag, 18. Mai (4 Tage) sowie schulfrei am Freitag, 7. Mai.
+
+## Herbstferien und Weihnachtsferien
+
+Die Herbstferien 2026 lagen vom Montag, 12. Oktober bis Samstag, 24. Oktober (13 Tage). Die Weihnachtsferien beginnen am Mittwoch, 23. Dezember 2026 und enden am Samstag, 2. Januar 2027 (11 Tage). Die Herbstferien 2027 veröffentlicht die KMK erst mit dem Ferienkalender für 2027/28; wir ergänzen sie, sobald sie feststehen.
+
 ## Urlaub planen
 
 Wer als berufstätiger Elternteil Urlaub in den Ferien plant, sollte früh mit dem Arbeitgeber sprechen. Wie viele Arbeitstage ein Zeitraum hat und welche Feiertage hineinfallen, zeigt der [Arbeitstage-Rechner](/de/arbeitstage-rechner/). Den gesetzlichen Urlaubsanspruch berechnen Sie mit dem [Urlaubsrechner](/de/urlaubsrechner/).

@@ -1,6 +1,6 @@
 ---
 title: "Wie viele Arbeitstage hat ein Jahr? 2026 & 2027"
-description: "Ein Jahr hat 252 bis 256 Arbeitstage – je nach Bundesland. Tabelle für 2026 und 2027, alle 16 Länder plus Österreich und Zürich, mit 30 Tagen Urlaub."
+description: "Wie viele Arbeitstage hat ein Jahr? 252 bis 256 – je nach Bundesland. Tabelle 2026 und 2027 für alle 16 Länder, Österreich und Zürich."
 keyword: "wie viele arbeitstage hat ein jahr"
 secondary: ["arbeitstage 2027", "arbeitstage 2026", "wie viele arbeitstage im jahr bei 30 tagen urlaub"]
 category: work
@@ -21,7 +21,7 @@ faq:
     a: "Weil der 1. Mai, der Tag der Deutschen Einheit und beide Weihnachtsfeiertage auf ein Wochenende fallen und deshalb keinen Arbeitstag kosten."
 ---
 
-Ein Jahr hat bei einer Fünf-Tage-Woche je nach Bundesland **252 bis 256 Arbeitstage**: 2026 sind es 252 bis 254, 2027 sind es 253 bis 256. Von den 261 Wochentagen (Montag bis Freitag) gehen die Feiertage ab, die auf einen Werktag fallen. Für eigene Zeiträume – etwa mit Urlaub oder halben Tagen an Heiligabend und Silvester – nutzen Sie den [Arbeitstage-Rechner](/de/arbeitstage-rechner/).
+Wie viele Arbeitstage hat ein Jahr? Bei einer Fünf-Tage-Woche je nach Bundesland **252 bis 256 Arbeitstage**: 2026 sind es 252 bis 254, 2027 sind es 253 bis 256. Von den 261 Wochentagen (Montag bis Freitag) gehen die Feiertage ab, die auf einen Werktag fallen. Für eigene Zeiträume – etwa mit Urlaub oder halben Tagen an Heiligabend und Silvester – nutzen Sie den [Arbeitstage-Rechner](/de/arbeitstage-rechner/).
 
 ## Arbeitstage 2026 und 2027 nach Bundesland
 

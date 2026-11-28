@@ -3,7 +3,7 @@ tool: parental
 keyword: "elternzeit rechner"
 secondary: ["elternzeit berechnen", "elternzeit beantragen frist", "elternzeit anmelden"]
 title: "Elternzeit-Rechner – Ende, Anmeldefrist, Kündigungsschutz"
-description: "Elternzeit berechnen: Ende der Elternzeit, späteste Anmeldung beim Arbeitgeber (7 bzw. 13 Wochen) und Beginn des Kündigungsschutzes – für Mutter und Vater."
+description: "Elternzeit-Rechner: Ende der Elternzeit, späteste Anmeldung beim Arbeitgeber (7 bzw. 13 Wochen) und Beginn des Kündigungsschutzes – für Mutter und Vater."
 h1: "Elternzeit-Rechner"
 answer: "Jeder Elternteil hat Anspruch auf bis zu drei Jahre Elternzeit pro Kind. Sie muss schriftlich beim Arbeitgeber angemeldet werden: spätestens sieben Wochen vor Beginn, für Zeiten nach dem dritten Geburtstag 13 Wochen vorher. Der Rechner zeigt das Ende der Elternzeit, die Anmeldefrist und ab wann der besondere Kündigungsschutz gilt."
 related: ["maternity", "days", "workdays", "vacation"]

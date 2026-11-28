@@ -1,6 +1,6 @@
 ---
 title: "Arbeitsstunden berechnen: Formel, Beispiele, Fehler"
-description: "So berechnen Sie Ihre Arbeitszeit richtig: Ende minus Beginn minus Pause, Nachtschichten über Mitternacht, Industriestunden und Wochensumme."
+description: "Arbeitsstunden berechnen: Ende minus Beginn minus Pause, Nachtschichten über Mitternacht, Industriestunden und Wochensumme."
 keyword: "arbeitsstunden berechnen"
 secondary: ["arbeitszeit richtig berechnen", "arbeitszeit ausrechnen", "was zählt zur arbeitszeit", "arbeitszeit über mitternacht"]
 category: work
@@ -17,7 +17,7 @@ faq:
     a: "Nein, der normale Weg zwischen Wohnung und Arbeitsstätte ist keine Arbeitszeit. Dienstreisen und Fahrten zwischen Einsatzorten können dagegen Arbeitszeit sein."
 ---
 
-Die Arbeitszeit eines Tages ist **Ende minus Beginn minus Pausen**. Arbeiten Sie von 8:00 bis 16:30 Uhr mit 30 Minuten Pause, sind das 8 Stunden. Für mehrere Tage, Nachtschichten und eine Prüfung der gesetzlichen Pausen nutzen Sie den [Arbeitszeitrechner](/de/arbeitszeitrechner/).
+Arbeitsstunden berechnen ist einfach: Die Arbeitszeit eines Tages ist **Ende minus Beginn minus Pausen**. Arbeiten Sie von 8:00 bis 16:30 Uhr mit 30 Minuten Pause, sind das 8 Stunden. Für mehrere Tage, Nachtschichten und eine Prüfung der gesetzlichen Pausen nutzen Sie den [Arbeitszeitrechner](/de/arbeitszeitrechner/).
 
 ## Die Formel
 

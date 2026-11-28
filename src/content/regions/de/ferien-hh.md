@@ -41,6 +41,18 @@ Die Sommerferien beginnen am **Donnerstag, 1. Juli 2027** und enden am **Mittwoc
 
 Angegeben sind jeweils der erste und der letzte Ferientag; Wochenenden sind eingerechnet. Zusammen sind es 87 Ferientage.
 
+## Osterferien 2027 in Hamburg
+
+Hamburg hat statt Osterferien die Frühjahrsferien 2027: vom Montag, 1. März bis Freitag, 12. März (12 Tage). Ostersonntag ist am 28. März 2027.
+
+## Winter- und Pfingstferien
+
+Winterferien 2027: Freitag, 29. Januar. Rund um Himmelfahrt (6. Mai) und Pfingsten (16. Mai) hat Hamburg 2027 Pfingstferien vom Freitag, 7. Mai bis Freitag, 14. Mai (8 Tage).
+
+## Herbstferien und Weihnachtsferien
+
+Die Herbstferien 2026 lagen vom Montag, 19. Oktober bis Freitag, 30. Oktober (12 Tage). Die Weihnachtsferien beginnen am Montag, 21. Dezember 2026 und enden am Freitag, 1. Januar 2027 (12 Tage). Die Herbstferien 2027 veröffentlicht die KMK erst mit dem Ferienkalender für 2027/28; wir ergänzen sie, sobald sie feststehen.
+
 ## Urlaub planen
 
 Wer als berufstätiger Elternteil Urlaub in den Ferien plant, sollte früh mit dem Arbeitgeber sprechen. Wie viele Arbeitstage ein Zeitraum hat und welche Feiertage hineinfallen, zeigt der [Arbeitstage-Rechner](/de/arbeitstage-rechner/). Den gesetzlichen Urlaubsanspruch berechnen Sie mit dem [Urlaubsrechner](/de/urlaubsrechner/).

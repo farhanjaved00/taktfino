@@ -29,7 +29,7 @@ const weekdays = ['Mo', 'Di', 'Mi', 'Do', 'Fr', 'Sa', 'So'];
     </div>
   </div>
 
-  <div class="table-wrap sheet-wrap">
+  <div class="table-wrap sheet-wrap sheet-cards">
     <table class="sheet">
       <thead><tr>
         <th scope="col">{c('date')}</th><th scope="col">{c('start')}</th><th scope="col">{c('end')}</th><th scope="col">{c('break')}</th><th scope="col">{c('net')}</th><th scope="col"><span class="sr-only">{c('removeRow')}</span></th>
@@ -38,10 +38,10 @@ const weekdays = ['Mo', 'Di', 'Mi', 'Do', 'Fr', 'Sa', 'So'];
         {[0, 1, 2, 3, 4].map((i) => (
           <tr>
             <td><input class="input input--sm" type="date" aria-label={c('date')} /><span class="sheet-wd" aria-hidden="true">{weekdays[i]}</span></td>
-            <td><input class="input input--sm" type="time" value="08:00" aria-label={c('start')} /></td>
-            <td><input class="input input--sm" type="time" value="16:30" aria-label={c('end')} /></td>
-            <td><input class="input input--sm input--break" type="number" min="0" max="600" step="5" value="30" inputmode="numeric" aria-label={c('break')} /></td>
-            <td class="sheet-net">8:00</td>
+            <td data-label={c('start')}><input class="input input--sm" type="time" value="08:00" aria-label={c('start')} /></td>
+            <td data-label={c('end')}><input class="input input--sm" type="time" value="16:30" aria-label={c('end')} /></td>
+            <td data-label={c('break')}><input class="input input--sm input--break" type="number" min="0" max="600" step="5" value="30" inputmode="numeric" aria-label={c('break')} /></td>
+            <td class="sheet-net" data-label={c('net')}>8:00</td>
             <td><button type="button" class="icon-btn" data-remove aria-label={c('removeRow')}><Icon name="close" size={16} /></button></td>
           </tr>
         ))}
@@ -77,10 +77,10 @@ const weekdays = ['Mo', 'Di', 'Mi', 'Do', 'Fr', 'Sa', 'So'];
   <template data-row-tpl>
     <tr>
       <td><input class="input input--sm" type="date" aria-label={c('date')} /><span class="sheet-wd" aria-hidden="true"></span></td>
-      <td><input class="input input--sm" type="time" value="08:00" aria-label={c('start')} /></td>
-      <td><input class="input input--sm" type="time" value="16:30" aria-label={c('end')} /></td>
-      <td><input class="input input--sm input--break" type="number" min="0" max="600" step="5" value="30" inputmode="numeric" aria-label={c('break')} /></td>
-      <td class="sheet-net"></td>
+      <td data-label={c('start')}><input class="input input--sm" type="time" value="08:00" aria-label={c('start')} /></td>
+      <td data-label={c('end')}><input class="input input--sm" type="time" value="16:30" aria-label={c('end')} /></td>
+      <td data-label={c('break')}><input class="input input--sm input--break" type="number" min="0" max="600" step="5" value="30" inputmode="numeric" aria-label={c('break')} /></td>
+      <td class="sheet-net" data-label={c('net')}></td>
       <td><button type="button" class="icon-btn" data-remove aria-label={c('removeRow')}><Icon name="close" size={16} /></button></td>
     </tr>
   </template>

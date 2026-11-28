@@ -1,6 +1,6 @@
 ---
 title: "Wie viele Wochen hat ein Jahr? 52 oder 53"
-description: "Kalenderjahr mit 52 oder 53 Wochen – ISO-Norm und Beispiele. Genaue Übersicht für Deutschland, Österreich und die Schweiz."
+description: "Wie viele Wochen hat ein Jahr? 52 oder 53 – ISO-Norm und Beispiele. Genaue Übersicht für Deutschland, Österreich und die Schweiz."
 keyword: "wie viele wochen hat ein jahr"
 secondary: ["wie viel wochen hat ein jahr","wieviel wochen hat ein jahr","wochen im jahr","wie viele wochen hat das jahr"]
 category: dates
@@ -22,7 +22,7 @@ faq:
 ---
 ## Antwort in Zahlen
 
-Ein Kalenderjahr hat 365 Tage, also 52 Wochen und einen Tag – im Schaltjahr 52 Wochen und zwei Tage. Nach der ISO-Zählung, die in Deutschland, Österreich und der Schweiz gilt, hat ein Jahr deshalb meist 52, manchmal aber 53 Kalenderwochen. Mit dem [Kalenderwochen-Rechner](/de/kalenderwoche/) können Sie die Zahl für jedes Jahr nachsehen.
+Wie viele Wochen hat ein Jahr? Ein Kalenderjahr hat 365 Tage, also 52 Wochen und einen Tag – im Schaltjahr 52 Wochen und zwei Tage. Nach der ISO-Zählung, die in Deutschland, Österreich und der Schweiz gilt, hat ein Jahr deshalb meist 52, manchmal aber 53 Kalenderwochen. Mit dem [Kalenderwochen-Rechner](/de/kalenderwoche/) können Sie die Zahl für jedes Jahr nachsehen.
 
 ## 52 oder 53 Kalenderwochen: Wie funktioniert die Zählung?
 

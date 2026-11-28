@@ -500,9 +500,9 @@
   },
   "consent": {
     "title": "Datenschutz-Einstellungen",
-    "text": "Wir möchten mit Google Analytics verstehen, welche Rechner genutzt werden. Dafür setzt Google Cookies und die Daten können in die USA übertragen werden. Das passiert nur mit Ihrer Zustimmung – die Rechner funktionieren auch ohne.",
+    "text": "Dürfen wir mit Google Analytics messen, welche Rechner genutzt werden? Dabei setzt Google Cookies, Daten können in die USA übertragen werden. Die Rechner funktionieren auch ohne.",
     "accept": "Akzeptieren",
     "reject": "Ablehnen",
-    "more": "Mehr in der Datenschutzerklärung"
+    "more": "Datenschutzerklärung"
   }
 }

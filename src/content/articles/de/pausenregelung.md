@@ -22,7 +22,7 @@ faq:
     a: "Gesetzliche Ruhepausen sind keine Arbeitszeit und werden normalerweise nicht bezahlt – außer Ihr Arbeits- oder Tarifvertrag sieht das vor."
 ---
 
-Bei mehr als 6 Stunden Arbeit sind in Deutschland mindestens 30 Minuten Pause Pflicht, bei mehr als 9 Stunden mindestens 45 Minuten. So steht es in § 4 des Arbeitszeitgesetzes (ArbZG). Ob Ihre Pausen ausreichen, prüft der [Arbeitszeitrechner](/de/arbeitszeitrechner/) automatisch für jeden Tag.
+Die Pausenregelung im Arbeitszeitgesetz ist klar: Bei mehr als 6 Stunden Arbeit sind in Deutschland mindestens 30 Minuten Pause Pflicht, bei mehr als 9 Stunden mindestens 45 Minuten. So steht es in § 4 des Arbeitszeitgesetzes (ArbZG). Ob Ihre Pausen ausreichen, prüft der [Arbeitszeitrechner](/de/arbeitszeitrechner/) automatisch für jeden Tag.
 
 ## Die Regel auf einen Blick
 

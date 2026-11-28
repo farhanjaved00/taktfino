@@ -43,6 +43,18 @@ Die Sommerferien beginnen am **Donnerstag, 29. Juli 2027** und enden am **Samsta
 
 Angegeben sind jeweils der erste und der letzte Ferientag; Wochenenden sind eingerechnet. Zusammen sind es 85 Ferientage. Dazu kommen 4 bewegliche Ferientage, die jede Schule selbst festlegt.
 
+## Osterferien 2027 in Baden-Württemberg
+
+Die Osterferien 2027 in Baden-Württemberg dauern vom Dienstag, 30. März bis Samstag, 3. April (5 Tage). Ostersonntag ist am 28. März 2027. Ein weiterer Tag ist laut KMK unterrichtsfrei: Donnerstag, 25. März.
+
+## Winter- und Pfingstferien
+
+Winterferien gibt es 2027 in Baden-Württemberg nicht. Rund um Himmelfahrt (6. Mai) und Pfingsten (16. Mai) hat Baden-Württemberg 2027 Pfingstferien vom Dienstag, 18. Mai bis Samstag, 29. Mai (12 Tage).
+
+## Herbstferien und Weihnachtsferien
+
+Die Herbstferien 2026 lagen vom Montag, 26. Oktober bis Freitag, 30. Oktober (5 Tage). Die Weihnachtsferien beginnen am Mittwoch, 23. Dezember 2026 und enden am Samstag, 9. Januar 2027 (18 Tage). Die Herbstferien 2027 veröffentlicht die KMK erst mit dem Ferienkalender für 2027/28; wir ergänzen sie, sobald sie feststehen.
+
 ## Urlaub planen
 
 Wer als berufstätiger Elternteil Urlaub in den Ferien plant, sollte früh mit dem Arbeitgeber sprechen. Wie viele Arbeitstage ein Zeitraum hat und welche Feiertage hineinfallen, zeigt der [Arbeitstage-Rechner](/de/arbeitstage-rechner/). Den gesetzlichen Urlaubsanspruch berechnen Sie mit dem [Urlaubsrechner](/de/urlaubsrechner/).

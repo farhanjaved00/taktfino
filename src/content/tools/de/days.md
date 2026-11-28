@@ -3,7 +3,7 @@ tool: days
 keyword: "tage rechner"
 secondary: ["tage zwischen zwei daten", "tage berechnen", "wie viele tage", "datumsrechner"]
 title: "Tage-Rechner – Tage zwischen zwei Daten berechnen"
-description: "Wie viele Tage liegen zwischen zwei Daten? Mit oder ohne Enddatum, in Wochen, Monaten und Jahren – plus Arbeitstage nach Bundesland."
+description: "Tage-Rechner: Wie viele Tage liegen zwischen zwei Daten? Mit oder ohne Enddatum, in Wochen, Monaten und Jahren – plus Arbeitstage nach Bundesland."
 h1: "Tage-Rechner: Tage zwischen zwei Daten"
 answer: "Die Zahl der Tage zwischen zwei Daten ist die Differenz der Kalendertage – das Startdatum zählt nicht mit, das Enddatum schon. Vom 1. Januar bis 31. Dezember 2027 sind es 364 Tage, mit beiden Tagen 365. Der Rechner zeigt das Ergebnis auch in Wochen, Monaten, Jahren und Arbeitstagen."
 related: ["workdays", "week", "age", "worktime"]

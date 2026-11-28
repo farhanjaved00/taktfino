@@ -1,4 +1,5 @@
 ---
+import Email from '../../Email.astro';
 import { IMPRINT, SITE, adsEnabled, GA4_ID, CF_ANALYTICS_TOKEN, CF_WEB_ANALYTICS_AUTO } from '../../../config/site';
 import { pagePath } from '../../../config/tool-map';
 const ads = adsEnabled();
@@ -7,7 +8,7 @@ const analytics = !!CF_ANALYTICS_TOKEN || CF_WEB_ANALYTICS_AUTO;
 <p>Stand: November 2026. Diese Datenschutzerklärung informiert Sie darüber, welche personenbezogenen Daten beim Besuch von {SITE.name} ({SITE.url}) verarbeitet werden, zu welchem Zweck und welche Rechte Sie haben.</p>
 
 <h2>1. Verantwortlicher</h2>
-<p>{IMPRINT.name}<br />{IMPRINT.street}<br />{IMPRINT.city}, {IMPRINT.country}<br />E-Mail: {IMPRINT.email}</p>
+<p>{IMPRINT.name}<br />{IMPRINT.street}<br />{IMPRINT.city}, {IMPRINT.country}<br />E-Mail: <Email address={IMPRINT.email} /></p>
 <p>Weitere Angaben finden Sie im <a href={pagePath('imprint', 'de')}>Impressum</a>. Einen Datenschutzbeauftragten haben wir nicht benannt, da wir dazu nicht verpflichtet sind.</p>
 
 <h2>2. Kurz zusammengefasst</h2>
@@ -51,7 +52,7 @@ const analytics = !!CF_ANALYTICS_TOKEN || CF_WEB_ANALYTICS_AUTO;
 )}
 
 <h2>Kontakt per E-Mail</h2>
-<p>Wenn Sie uns an {IMPRINT.email} schreiben, wird Ihre Nachricht über den E-Mail-Weiterleitungsdienst von Cloudflare (Cloudflare Email Routing) an ein Postfach bei Google (Gmail) weitergeleitet. Wir verarbeiten Ihre Angaben, um Ihre Anfrage zu beantworten (Art. 6 Abs. 1 lit. b bzw. f DSGVO), und löschen sie, sobald sie dafür nicht mehr benötigt werden und keine gesetzlichen Aufbewahrungspflichten bestehen.</p>
+<p>Wenn Sie uns an <Email address={IMPRINT.email} /> schreiben, wird Ihre Nachricht über den E-Mail-Weiterleitungsdienst von Cloudflare (Cloudflare Email Routing) an ein Postfach bei Google (Gmail) weitergeleitet. Wir verarbeiten Ihre Angaben, um Ihre Anfrage zu beantworten (Art. 6 Abs. 1 lit. b bzw. f DSGVO), und löschen sie, sobald sie dafür nicht mehr benötigt werden und keine gesetzlichen Aufbewahrungspflichten bestehen.</p>
 
 <h2>Links zu anderen Websites</h2>
 <p>Unsere Seiten verlinken auf Quellen wie gesetze-im-internet.de oder Ministerien. Erst wenn Sie einen solchen Link anklicken, gelten die Datenschutzbestimmungen der jeweiligen Website.</p>
@@ -60,7 +61,7 @@ const analytics = !!CF_ANALYTICS_TOKEN || CF_WEB_ANALYTICS_AUTO;
 <p>Der Betreiber dieser Website hat seinen Sitz in Pakistan. Soweit wir Daten verarbeiten (insbesondere E-Mails), geschieht dies auch dort. Für die Website selbst werden Daten außerdem durch Cloudflare in den USA verarbeitet; die Übermittlung stützt sich auf das EU-US Data Privacy Framework bzw. die Standardvertragsklauseln (Art. 45, 46 DSGVO).</p>
 
 <h2>Ihre Rechte</h2>
-<p>Sie haben das Recht auf Auskunft (Art. 15 DSGVO), Berichtigung (Art. 16), Löschung (Art. 17), Einschränkung der Verarbeitung (Art. 18), Datenübertragbarkeit (Art. 20) sowie Widerspruch gegen Verarbeitungen auf Grundlage berechtigter Interessen (Art. 21). Eine erteilte Einwilligung können Sie jederzeit mit Wirkung für die Zukunft widerrufen (Art. 7 Abs. 3). Schreiben Sie dafür einfach an {IMPRINT.email}.</p>
+<p>Sie haben das Recht auf Auskunft (Art. 15 DSGVO), Berichtigung (Art. 16), Löschung (Art. 17), Einschränkung der Verarbeitung (Art. 18), Datenübertragbarkeit (Art. 20) sowie Widerspruch gegen Verarbeitungen auf Grundlage berechtigter Interessen (Art. 21). Eine erteilte Einwilligung können Sie jederzeit mit Wirkung für die Zukunft widerrufen (Art. 7 Abs. 3). Schreiben Sie dafür einfach an <Email address={IMPRINT.email} />.</p>
 <p>Außerdem können Sie sich bei einer Datenschutz-Aufsichtsbehörde beschweren, insbesondere in dem EU-Mitgliedstaat Ihres Aufenthaltsorts (Art. 77 DSGVO).</p>
 
 <h2>Automatisierte Entscheidungen</h2>

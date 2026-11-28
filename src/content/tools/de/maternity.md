@@ -3,7 +3,7 @@ tool: maternity
 keyword: "mutterschutz rechner"
 secondary: ["mutterschutz berechnen", "mutterschutz beginn", "mutterschutz ende", "mutterschutzfrist"]
 title: "Mutterschutz-Rechner – Beginn und Ende berechnen"
-description: "Mutterschutz berechnen: Beginn 6 Wochen vor dem Geburtstermin, Ende 8 oder 12 Wochen nach der Geburt – mit Verlängerung bei früherer Geburt."
+description: "Mutterschutz-Rechner: Beginn 6 Wochen vor dem Geburtstermin, Ende 8 oder 12 Wochen nach der Geburt – mit Verlängerung bei früherer Geburt."
 h1: "Mutterschutz-Rechner"
 answer: "Der Mutterschutz beginnt sechs Wochen vor dem errechneten Geburtstermin und endet acht Wochen nach der Geburt – bei Frühgeburten, Mehrlingen oder einer Behinderung des Kindes nach zwölf Wochen. Kommt das Kind früher, werden die fehlenden Tage hinten angehängt. Geben Sie den Termin ein und Sie sehen alle Daten auf einen Blick."
 related: ["days", "workdays", "week", "notice"]

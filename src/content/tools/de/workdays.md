@@ -3,7 +3,7 @@ tool: workdays
 keyword: "arbeitstage rechner"
 secondary: ["arbeitstage berechnen", "arbeitstage zwischen zwei daten", "werktage berechnen"]
 title: "Arbeitstage-Rechner – mit Feiertagen je Bundesland"
-description: "Arbeitstage zwischen zwei Daten berechnen – mit Feiertagen aller Bundesländer, Österreich und Zürich, halben Tagen und Urlaub."
+description: "Arbeitstage-Rechner: Arbeitstage zwischen zwei Daten berechnen – mit Feiertagen aller Bundesländer, Österreich und Zürich, halben Tagen und Urlaub."
 h1: "Arbeitstage-Rechner"
 answer: "Die Zahl der Arbeitstage ergibt sich aus allen Tagen eines Zeitraums minus Wochenenden und minus gesetzlichen Feiertagen, die auf einen Arbeitstag fallen. Weil Feiertage je Bundesland verschieden sind, hat zum Beispiel Nordrhein-Westfalen 2027 254 Arbeitstage (Montag bis Freitag), Niedersachsen 256 und Bayern 253."
 related: ["days", "worktime", "overtime", "hours"]

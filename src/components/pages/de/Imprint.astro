@@ -1,10 +1,11 @@
 ---
+import Email from '../../Email.astro';
 import { IMPRINT, SITE } from '../../../config/site';
 ---
 <h2>Angaben gemäß § 5 DDG</h2>
 <p>{IMPRINT.name}<br />{IMPRINT.street}<br />{IMPRINT.city}<br />{IMPRINT.country}</p>
 <h2>Kontakt</h2>
-<p>E-Mail: {IMPRINT.email}{IMPRINT.phone && <><br />Telefon: {IMPRINT.phone}</>}</p>
+<p>E-Mail: <Email address={IMPRINT.email} />{IMPRINT.phone && <><br />Telefon: {IMPRINT.phone}</>}</p>
 {IMPRINT.vatId && <><h2>Umsatzsteuer-ID</h2><p>Umsatzsteuer-Identifikationsnummer gemäß § 27a UStG: {IMPRINT.vatId}</p></>}
 <h2>Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV</h2>
 <p>{IMPRINT.responsibleForContent}</p>

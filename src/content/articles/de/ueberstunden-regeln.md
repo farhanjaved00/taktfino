@@ -1,6 +1,6 @@
 ---
 title: "Überstunden auszahlen: Regeln, Grenzen & Zuschläge"
-description: "Wann Überstunden erlaubt sind, wie viele es sein dürfen, ob es Zuschläge gibt und wie Sie Überstunden richtig berechnen und dokumentieren."
+description: "Überstunden auszahlen oder abfeiern? Regeln, Grenzen, Zuschläge und Steuern – und wie Sie Überstunden richtig berechnen und dokumentieren."
 keyword: "überstunden auszahlen"
 secondary: ["wie viele überstunden sind erlaubt", "wann verfallen überstunden", "wie werden überstunden versteuert", "überstunden regelung"]
 category: work
@@ -24,7 +24,7 @@ faq:
     a: "Nein. Steuerfrei nach § 3b EStG sind nur bestimmte Zuschläge für Nacht-, Sonntags- und Feiertagsarbeit – nicht der Zuschlag für Überstunden als solche."
 ---
 
-Überstunden sind Stunden, die Sie über Ihre vertragliche Arbeitszeit hinaus arbeiten. Ein gesetzliches Recht auf Bezahlung oder Zuschlag gibt es in Deutschland nicht; maßgeblich sind Arbeits- und Tarifvertrag. Wie viele Überstunden Sie in einer Woche angesammelt haben, berechnet der [Überstundenrechner](/de/ueberstundenrechner/) aus Soll- und Ist-Zeit.
+Überstunden auszahlen lassen oder abfeiern – das regelt in Deutschland Ihr Vertrag. Überstunden sind Stunden, die Sie über Ihre vertragliche Arbeitszeit hinaus arbeiten. Ein gesetzliches Recht auf Bezahlung oder Zuschlag gibt es in Deutschland nicht; maßgeblich sind Arbeits- und Tarifvertrag. Wie viele Überstunden Sie in einer Woche angesammelt haben, berechnet der [Überstundenrechner](/de/ueberstundenrechner/) aus Soll- und Ist-Zeit.
 
 ## Die wichtigsten Regeln
 
