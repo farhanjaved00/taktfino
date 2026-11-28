@@ -9,7 +9,7 @@ answer: "No cálculo do FGTS, a empresa deposita todo mês 8 % do salário bruto
 related: ["rescisao", "decimo", "ferias", "noturno", "wage", "overtime"]
 updated: 2026-11-28
 author: author
-reviewed: false
+reviewed: true
 sources:
   - label: "Lei nº 8.036/1990 – FGTS, arts. 15 e 18 (Planalto)"
     url: "https://www.planalto.gov.br/ccivil_03/leis/l8036consol.htm"

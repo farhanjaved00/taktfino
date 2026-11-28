@@ -9,7 +9,7 @@ answer: "A calculadora de adicional noturno aplica o art. 73 da CLT: entre 22h e
 related: ["fgts", "rescisao", "hours", "overtime", "wage", "timesheet"]
 updated: 2026-11-28
 author: author
-reviewed: false
+reviewed: true
 sources:
   - label: "CLT, art. 73 – Trabalho noturno (Planalto)"
     url: "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452.htm"

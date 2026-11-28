@@ -9,7 +9,7 @@ answer: "Met deze rekenhulp kun je je vakantiegeld berekenen: je krijgt minimaal
 related: ["wage", "hours", "overtime", "days", "timesheet", "minutes"]
 updated: 2026-11-28
 author: author
-reviewed: false
+reviewed: true
 sources:
   - label: "Rijksoverheid – Hoe hoog is mijn vakantiegeld?"
     url: "https://www.rijksoverheid.nl/onderwerpen/vakantiedagen-en-vakantiegeld/vraag-en-antwoord/hoe-hoog-is-mijn-vakantiegeld"

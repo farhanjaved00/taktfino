@@ -50,9 +50,9 @@ Code: `src/tools/mx-labor.ts`, `src/tools/br-labor.ts`, data `src/data/country-l
 
 | Language | Tool | URL | Keyword | Status |
 | --- | --- | --- | --- | --- |
-| pt-br | FGTS | `/pt-br/calculadora-fgts/` | calculo do fgts 5,400 + calculo fgts 9,900 (KD 15–22) | built, waiting for release |
-| pt-br | Adicional noturno | `/pt-br/calculadora-adicional-noturno/` | adicional noturno 27,100 (KD 23) | built, waiting for release |
-| nl | Vakantiegeld + vakantiedagen | `/nl/vakantiegeld-berekenen/` | vakantiegeld berekenen 8,100 (KD 19) | built, waiting for release |
+| pt-br | FGTS | `/pt-br/calculadora-fgts/` | calculo do fgts 5,400 + calculo fgts 9,900 (KD 15–22) | released by the owner 28 Nov 2026 |
+| pt-br | Adicional noturno | `/pt-br/calculadora-adicional-noturno/` | adicional noturno 27,100 (KD 23) | released by the owner 28 Nov 2026 |
+| nl | Vakantiegeld + vakantiedagen | `/nl/vakantiegeld-berekenen/` | vakantiegeld berekenen 8,100 (KD 19) | released by the owner 28 Nov 2026 |
 
 Visual plan with every queued article and date: https://claude.ai/artifact/XwDKZzrFMmpMbpjHvJedT2
 
