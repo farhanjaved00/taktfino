@@ -580,3 +580,14 @@ summary.btn { white-space: normal; height: auto; min-height: 46px; padding-top: 
 #search .pagefind-ui__result-link { color: var(--brand); }
 #search .pagefind-ui__result-excerpt, #search .pagefind-ui__message { color: var(--muted); }
 #search mark { background: var(--brand-soft); color: var(--ink); }
+
+/* ---------- Theme menu (Hell / Dunkel / Automatisch) */
+.theme-menu { position: relative; }
+.theme-pop { position: absolute; right: 0; top: calc(100% + 8px); z-index: 70; min-width: 236px; padding: 6px; background: var(--card); border: 1px solid var(--border); border-radius: 14px; box-shadow: var(--shadow); display: grid; gap: 2px; }
+.theme-pop[hidden] { display: none; }
+.theme-pop button { display: flex; align-items: center; gap: 10px; width: 100%; min-height: 42px; padding: 0 12px; border: 0; border-radius: 10px; background: transparent; color: var(--ink); font-size: 15px; font-weight: 500; text-align: left; cursor: pointer; white-space: nowrap; }
+.theme-pop button svg { color: var(--muted); flex: none; }
+.theme-pop button:hover, .theme-pop button:focus-visible { background: var(--brand-soft); outline: none; }
+.theme-pop button[aria-checked='true'] { color: var(--brand); font-weight: 600; }
+.theme-pop button[aria-checked='true'] svg { color: var(--brand); }
+.theme-pop button[aria-checked='true']::after { content: '✓'; margin-left: auto; font-weight: 700; }

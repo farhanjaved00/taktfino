@@ -42,9 +42,16 @@ const others = alternates.filter((a) => a.locale !== locale && LIVE_LOCALES.some
         </nav>
       )}
       <a class="icon-btn header-mobile-only" href={pagePath('search', locale)} aria-label={t(locale, 'nav.search')}><Icon name="search" /></a>
-      <button class="icon-btn theme-btn" type="button" aria-label={t(locale, 'nav.theme')} title={t(locale, 'nav.theme')} data-theme-toggle>
-        <span class="i-moon"><Icon name="moon" /></span><span class="i-sun"><Icon name="sun" /></span>
-      </button>
+      <div class="theme-menu">
+        <button class="icon-btn theme-btn" type="button" aria-label={t(locale, 'nav.theme')} title={t(locale, 'nav.theme')} aria-haspopup="menu" aria-expanded="false" aria-controls="theme-pop" data-theme-open>
+          <span class="i-moon"><Icon name="moon" /></span><span class="i-sun"><Icon name="sun" /></span>
+        </button>
+        <div class="theme-pop" id="theme-pop" role="menu" aria-label={t(locale, 'nav.theme')} hidden>
+          <button type="button" role="menuitemradio" aria-checked="false" data-theme-set="light"><Icon name="sun" size={18} />{t(locale, 'nav.themeLight')}</button>
+          <button type="button" role="menuitemradio" aria-checked="false" data-theme-set="dark"><Icon name="moon" size={18} />{t(locale, 'nav.themeDark')}</button>
+          <button type="button" role="menuitemradio" aria-checked="false" data-theme-set="system"><Icon name="monitor" size={18} />{t(locale, 'nav.themeSystem')}</button>
+        </div>
+      </div>
       <button class="icon-btn header-mobile-only" type="button" aria-label={t(locale, 'nav.menu')} aria-controls="mobile-menu" aria-expanded="false" data-menu-open><Icon name="menu" /></button>
     </div>
   </div>
@@ -71,17 +78,39 @@ const others = alternates.filter((a) => a.locale !== locale && LIVE_LOCALES.some
   </nav>
 </div>
 <script>
-  // Theme toggle: remembers an explicit choice; without one the site follows the system setting.
+  // Theme menu: Hell / Dunkel / Automatisch. "Automatisch" removes the stored choice so the site follows the system.
   const root = document.documentElement;
-  const sysDark = () => matchMedia('(prefers-color-scheme: dark)').matches;
-  const isDark = () => root.dataset.theme ? root.dataset.theme === 'dark' : sysDark();
-  const paint = () => { const c = getComputedStyle(document.body).backgroundColor; document.querySelectorAll('meta[name="theme-color"]').forEach((m) => m.setAttribute('content', c)); document.querySelectorAll<HTMLButtonElement>('[data-theme-toggle]').forEach((b) => b.setAttribute('aria-pressed', String(isDark()))); };
-  document.querySelectorAll<HTMLButtonElement>('[data-theme-toggle]').forEach((b) => b.addEventListener('click', () => {
-    const next = isDark() ? 'light' : 'dark';
-    root.dataset.theme = next;
-    try { localStorage.setItem('theme', next); } catch { /* private mode */ }
+  const mq = matchMedia('(prefers-color-scheme: dark)');
+  const pref = () => root.dataset.theme || 'system';
+  const paint = () => {
+    const c = getComputedStyle(document.body).backgroundColor;
+    document.querySelectorAll('meta[name="theme-color"]').forEach((m) => m.setAttribute('content', c));
+    document.querySelectorAll<HTMLButtonElement>('[data-theme-set]').forEach((x) => x.setAttribute('aria-checked', String(x.dataset.themeSet === pref())));
+  };
+  const setTheme = (v: string) => {
+    if (v === 'system') { delete root.dataset.theme; try { localStorage.removeItem('theme'); } catch { /* private mode */ } }
+    else { root.dataset.theme = v; try { localStorage.setItem('theme', v); } catch { /* private mode */ } }
     paint();
-  }));
+  };
+  const themeBtn = document.querySelector<HTMLButtonElement>('[data-theme-open]');
+  const themePop = document.getElementById('theme-pop');
+  if (themeBtn && themePop) {
+    const items = () => [...themePop.querySelectorAll<HTMLButtonElement>('[data-theme-set]')];
+    const shut = (focus = false) => { themePop.hidden = true; themeBtn.setAttribute('aria-expanded', 'false'); if (focus) themeBtn.focus(); };
+    themeBtn.addEventListener('click', () => {
+      const open = themePop.hidden; themePop.hidden = !open; themeBtn.setAttribute('aria-expanded', String(open));
+      if (open) (items().find((x) => x.getAttribute('aria-checked') === 'true') || items()[0]).focus();
+    });
+    themePop.addEventListener('click', (e) => { const x = (e.target as HTMLElement).closest<HTMLButtonElement>('[data-theme-set]'); if (x) { setTheme(x.dataset.themeSet!); shut(true); } });
+    themePop.addEventListener('keydown', (e) => {
+      const l = items(), i = l.indexOf(document.activeElement as HTMLButtonElement);
+      if (e.key === 'ArrowDown') { e.preventDefault(); l[(i + 1) % l.length].focus(); }
+      if (e.key === 'ArrowUp') { e.preventDefault(); l[(i - 1 + l.length) % l.length].focus(); }
+      if (e.key === 'Escape') shut(true);
+    });
+    document.addEventListener('click', (e) => { if (!themePop.hidden && !(e.target as HTMLElement).closest('.theme-menu')) shut(); });
+  }
+  mq.addEventListener('change', paint);
   paint();
 
   // Header search: instant suggestions from the calculators, Enter opens the full-text search page.
