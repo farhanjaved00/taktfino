@@ -187,6 +187,27 @@ function landsIn(cell: string): { all: Set<string>; partial: Set<string> } {
   return { all, partial };
 }
 
+/** German number "2.258,75" → 2258.75 */
+const deNum = (s: string) => +s.replace(/\./g, '').replace(',', '.');
+const NUM = String.raw`\d{1,3}(?:\.\d{3})+(?:,\d+)?|\d+(?:,\d+)?`;
+const UNIT = String.raw`(?:\s+(?:[A-Za-zÄÖÜäöüß€%]+\.?)){0,3}`;
+const CHAIN = new RegExp(String.raw`(?<![\d,.⅓½¼])((?:${NUM})${UNIT}(?:\s*[×÷]\s*(?:${NUM})${UNIT})+)\s*[=≈]\s*(?:\*\*)?(?:rund\s+|ca\.\s+|etwa\s+)?(${NUM})(?![\d⅓½¼]|,\d)`, 'g');
+/** Products/quotients written out in the text whose stated result is wrong (rounded to the result's decimals).
+ *  4,33 weeks/month may stand for 52 ÷ 12, so both readings are accepted. */
+export function arithmeticErrors(line: string): string[] {
+  const out: string[] = [];
+  const text = line.replace(/\*\*/g, '');
+  for (const m of text.matchAll(CHAIN)) {
+    if (/(\d\s*[+\-−]|[×÷+−(])\s*$/.test(text.slice(0, m.index))) continue; // part of a longer expression we don't parse
+    const parts = [...m[1].matchAll(new RegExp(String.raw`(^|[×÷])\s*(${NUM})`, 'g'))].map((p) => ({ op: p[1] || '×', v: deNum(p[2]) }));
+    const calc = (alt: boolean) => parts.reduce((acc, p) => { const v = alt && p.v === 4.33 ? 52 / 12 : p.v; return p.op === '÷' ? acc / v : acc * v; }, 1);
+    const res = deNum(m[2]); const dec = (m[2].split(',')[1] ?? '').length;
+    const tol = 0.5 * 10 ** -dec + 1e-9;
+    if (![calc(false), calc(true)].some((c) => Math.abs(c - res) <= tol)) out.push(`${m[1].replace(/\s+/g, ' ')} ergibt ${calc(false).toFixed(2).replace('.', ',')}, nicht ${m[2]}`);
+  }
+  return out;
+}
+
 /** Returns human-readable problems. Empty = every checkable fact matches the data. */
 export function checkFacts(body: string, brief: { keyword: string; title: string }): string[] {
   const years = yearsOf(`${brief.keyword} ${brief.title}`);
@@ -283,6 +304,11 @@ export function checkFacts(body: string, brief: { keyword: string; title: string
     // 8. Switzerland: only the Bundesfeier is a federal holiday
     if (/Schweiz/.test(line) && /(bundesweit|landesweit|national)\w*\s+Feiertag\w*\s+(wie|z\. ?B\.)\s+(Karfreitag|Ostermontag|Weihnacht|Neujahr|Auffahrt|Pfingst)/i.test(line))
       issues.push('Schweiz: einziger bundesweiter Feiertag ist die Bundesfeier (1. August); andere Feiertage regeln die Kantone');
+    // 9. worked examples: "13,90 € × 37,5 Stunden × 4,33 ≈ 2.255,44 €" must actually compute
+    for (const bad of arithmeticErrors(line)) issues.push(`Rechenfehler: ${bad} – „${short}“`);
+    // 10. placeholders the model left in a table
+    if (isRow && cells.some((c) => /^(nicht angegeben|k\. ?a\.|tbd|todo|n\/a|\?+|x{2,}|\[.*platzhalter.*\])$/i.test(c.replace(/\*/g, '').trim())))
+      issues.push(`Platzhalter in Tabelle statt Wert – „${short}“`);
   }
   return [...new Set(issues)];
 }

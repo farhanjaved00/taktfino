@@ -74,6 +74,18 @@ describe('calendar days (not holidays)', () => {
     expect(d['zeitumstellung-maerz']).toBe('2027-03-28');
     expect(d['zeitumstellung-oktober']).toBe('2027-10-31');
   });
+  it('recomputes worked examples and flags table placeholders', () => {
+    const b = { keyword: 'wie viele wochen hat ein jahr', title: 'Wie viele Wochen hat ein Jahr?' };
+    const bad = ['- Monatslohn berechnen: 13,90 € × 37,5 Stunden × 4,33 Wochen ≈ 2.255,44 € brutto pro Monat', '',
+      '| Jahr | Tage insgesamt | ISO-Kalenderwochen |', '|---|:---:|:---:|', '| 2027 | Nicht angegeben | Nicht angegeben |'].join('\n');
+    const issues = checkFacts(bad, b).join('\n');
+    expect(issues).toContain('Rechenfehler');
+    expect(issues).toContain('Platzhalter');
+    const good = ['- 37,5 Stunden pro Woche × 52 ÷ 12 = 162,5 Stunden im Monat', '- 162,5 Stunden × 13,90 € = 2.258,75 € brutto pro Monat',
+      '- 3 × 4,33 ≈ 13 Wochen', '- 30 ÷ 12 × 6 volle Monate = **15 Urlaubstage**', '7 Stunden + 0,4 × 60 = 24 Minuten', '',
+      '| Jahr | Tage insgesamt | ISO-Kalenderwochen |', '|---|:---:|:---:|', '| 2027 | 365 | 52 |'].join('\n');
+    expect(checkFacts(good, b)).toEqual([]);
+  });
   it('flags a wrong date for them', () => {
     const b = { keyword: 'wann ist muttertag 2027', title: 'Muttertag 2027' };
     expect(checkFacts('Der Muttertag ist 2027 am 16. Mai.', b).join()).toContain('Muttertag');
