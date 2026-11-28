@@ -2,7 +2,7 @@
 tool: workdays
 region: he
 keyword: "feiertage hessen"
-secondary: ["arbeitstage hessen", "feiertage 2027 hessen", "arbeitstage 2026 hessen"]
+secondary: ["arbeitstage hessen", "feiertage 2027 hessen", "arbeitstage 2026 hessen", "feiertage hessen 2026", "hessen feiertage 2026", "feiertage hessen 2027", "fronleichnam feiertag hessen"]
 title: "Feiertage & Arbeitstage Hessen 2026/2027"
 description: "Arbeitstage in Hessen: 253 (2026) und 255 (2027) bei Mo–Fr. Alle 10 Feiertage inkl. Fronleichnam, Monatstabelle und Rechner."
 h1: "Feiertage und Arbeitstage in Hessen"

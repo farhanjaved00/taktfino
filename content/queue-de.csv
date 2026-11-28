@@ -1,21 +1,29 @@
 keyword,title,tool,category,intent,h2s,questions,week,volume,kd,secondary
+kalender 2027,,week,dates,informational,"Kalender 2027 mit Kalenderwochen|Feiertage 2027 im Überblick|Ferien, Brückentage und lange Wochenenden",Wie viele Kalenderwochen hat 2027?|Ist 2027 ein Schaltjahr?,,110000,23,kalenderübersicht 2027
 gleitzeit,"Gleitzeit: Kernzeit, Gleitzeitkonto und Regeln",worktime,work,informational,Was ist Gleitzeit|Kernzeit und Rahmenarbeitszeit|Gleitzeitkonto|Pausen und Höchstarbeitszeit bei Gleitzeit,Gilt die Pausenpflicht auch bei Gleitzeit?|Darf ich bei Gleitzeit früher gehen?|Was passiert mit Gleitzeitstunden bei Kündigung?,1,6600,18,was ist gleitzeit|gleitzeit bedeutung|was bedeutet gleitzeit|gleitzeit definition
+dezimal in minuten,,minutes,work,informational,Dezimalstunden in Minuten umrechnen|Umrechnungstabelle|Typische Fehler bei der Zeiterfassung,"Wie viele Minuten sind 0,75 Stunden?|Wie rechne ich 7,8 Stunden in Stunden und Minuten um?",,5400,15,dezimalzahl in minuten
 urlaubsanspruch bei kündigung,Urlaubsanspruch bei Kündigung: So wird gerechnet,notice,work,informational,Voller oder anteiliger Urlaub|Kündigung in der ersten oder zweiten Jahreshälfte|Urlaubsabgeltung|Rechenbeispiele,Wie viel Urlaub steht mir bei Kündigung zu?|Wird Resturlaub bei Kündigung ausgezahlt?,2,6600,16,urlaub bei kündigung|resturlaub bei kündigung|urlaub auszahlen bei kündigung|arbeitgeber verweigert urlaub nach kündigung
+maximale arbeitszeit pro tag,,worktime,work,informational,Höchstarbeitszeit nach § 3 ArbZG|Ausgleichszeitraum|Ausnahmen,Wie viele Stunden darf man am Tag arbeiten?|Sind 12 Stunden am Tag erlaubt?,,3600,38,
+35 stunden woche wieviel im monat,,hours,work,informational,"Formel: Wochenstunden × 4,33|Tabelle für 20 bis 40 Stunden|Urlaub und Feiertage",Wie viele Stunden sind 35 Stunden pro Woche im Monat?|Wie viele Arbeitstage hat ein Monat?,,1900,19,
 arbeitszeitkonto,Arbeitszeitkonto: Plus- und Minusstunden erklärt,overtime,work,informational,Was ist ein Arbeitszeitkonto|Plus- und Minusstunden|Ausgleichszeitraum|Arbeitszeitkonto bei Kündigung,Wie viele Minusstunden darf man haben?|Verfallen Plusstunden?,2,2900,20,arbeitszeitkonto gesetzliche regelung|arbeitszeitkonto muster|arbeitszeitkonto minusstunden
 feiertagszuschlag,"Feiertagszuschlag: Höhe, Anspruch und Steuerfreiheit",surcharge,pay,informational,"Gibt es einen Anspruch|Steuerfreie Sätze nach § 3b EStG|Weihnachten, Silvester und 1. Mai|Rechenbeispiel",Wie hoch ist der Feiertagszuschlag?|Ist der Feiertagszuschlag steuerfrei?,2,4400,21,feiertagszuschlag steuerfrei|feiertagszuschlag gesetzlich|feiertagszuschlag pflicht|gesetzlicher feiertagszuschlag
+unterschied lohn gehalt,,wage,pay,informational,Lohn und Gehalt: die Unterschiede|Stundenlohn vs. Monatsgehalt|Beispielrechnung,Was ist besser: Lohn oder Gehalt?|Wird Gehalt bei Krankheit weitergezahlt?,,2900,28,lohn gehalt unterschied|gehalt oder lohn
 probezeit,"Probezeit: Dauer, Kündigungsfrist und Urlaub",notice,dates,informational,Wie lange dauert die Probezeit|Kündigungsfrist in der Probezeit|Urlaub in der Probezeit|Ende der Probezeit berechnen,Wie lange ist die Kündigungsfrist in der Probezeit?|Habe ich in der Probezeit Urlaub?,3,8100,17,kündigungsfrist probezeit|kündigung in der probezeit|probezeit kündigungsfrist|kündigung probezeit
 sonntagszuschlag,Sonntagszuschlag: Wie viel und ab wann steuerfrei?,surcharge,pay,informational,Anspruch auf Sonntagszuschlag|Steuerfrei bis 50 %|Sonntagsarbeit nach ArbZG|Rechenbeispiel,Wie hoch ist der Sonntagszuschlag?|Ist der Sonntagszuschlag steuerfrei?,3,2900,16,sonntagszuschlag steuerfrei|sonntagszuschlag pflicht|sonntagszuschlag gesetzlich|gesetzlicher sonntagszuschlag
+wie viel elterngeld bekommt man,,parental,dates,informational,Höhe: 65 bis 100 % des Nettoeinkommens|Mindest- und Höchstbetrag|Basiselterngeld und ElterngeldPlus,Wie lange bekommt man Elterngeld?|Wird Elterngeld vom Netto berechnet?,,2900,14,elterngeld wie lange
 nachtzuschlag,"Nachtzuschlag: Höhe, Anspruch und Steuerfreiheit",surcharge,pay,informational,Was ist Nachtarbeit|Anspruch nach § 6 ArbZG|Steuerfrei 25 % bzw. 40 %|Rechenbeispiel,Wie hoch ist der Nachtzuschlag?|Ab wann gibt es Nachtzuschlag?,3,2900,23,ab wann nachtzuschlag|nachtzuschlag ab wann|nachtzuschlag steuerfrei|nachtzuschlag gesetzlich
 resturlaub,Resturlaub: Wann er verfällt und wie man ihn rettet,vacation,work,informational,Übertragung bis 31. März|Hinweispflicht des Arbeitgebers|Resturlaub bei Krankheit|Resturlaub berechnen,Wann verfällt Resturlaub?|Muss der Arbeitgeber auf Resturlaub hinweisen?,4,1900,19,resturlaub berechnen|wann verfällt urlaub|kündigung mit resturlaub
+vollzeit stunden,,hours,work,informational,Wie viele Stunden ist Vollzeit?|Vollzeit vs. Teilzeit|Stunden pro Monat und Jahr,Sind 35 Stunden Vollzeit?|Ab wie vielen Stunden ist man Vollzeit?,,2400,25,
 rufbereitschaft,Rufbereitschaft: Zählt das als Arbeitszeit?,worktime,work,informational,Rufbereitschaft vs. Bereitschaftsdienst|Arbeitszeit oder Ruhezeit|Vergütung|Einsatz und Ruhezeit,Ist Rufbereitschaft Arbeitszeit?|Wird Rufbereitschaft bezahlt?,4,2900,30,rufbereitschaft vergütung|rufbereitschaft arbeitszeit|bereitschaftsdienst
 krank im urlaub,Krank im Urlaub: Bekomme ich die Tage zurück?,vacation,work,informational,Rechtslage nach § 9 BUrlG|Was Sie tun müssen|Krank im Ausland|Beispiel,Werden Urlaubstage bei Krankheit gutgeschrieben?|Muss ich mich im Urlaub krankmelden?,4,2900,25,im urlaub krank|krank im urlaub was tun|krank im urlaub zu spät gemeldet
+kündigungsfrist arbeitnehmer nach 10 jahren,,notice,work,informational,Gilt die längere Frist für Arbeitnehmer?|Tabelle nach Betriebszugehörigkeit|Was im Arbeitsvertrag stehen kann,Welche Kündigungsfrist habe ich nach 10 Jahren?|Muss ich als Arbeitnehmer 4 Monate Frist einhalten?,,3600,25,
 minusstunden,Minusstunden: Wann der Arbeitgeber abziehen darf,overtime,work,informational,Wie Minusstunden entstehen|Abzug vom Gehalt|Nacharbeiten|Rechenbeispiel,Darf der Arbeitgeber Minusstunden abziehen?|Was passiert mit Minusstunden bei Kündigung?,5,1600,22,minusstunden durch arbeitgeber verursacht|minusstunden bei kündigung|615 bgb minusstunden
 urlaubsanspruch teilzeit,Urlaubsanspruch bei Teilzeit: Formel und Tabelle,vacation,work,informational,Formel|Tabelle 1–5 Tage pro Woche|Wechsel Vollzeit/Teilzeit|Beispiele,Wie viele Urlaubstage bei 3 Tagen pro Woche?|Wie viel Urlaub bei 20 Stunden?,5,2400,26,teilzeit urlaubsanspruch|urlaubsanspruch bei teilzeit
 dienstreise arbeitszeit,Dienstreise: Ist die Reisezeit Arbeitszeit?,worktime,work,informational,Grundsätze|Reisezeit als Arbeitszeit|Vergütung|Höchstarbeitszeit und Ruhezeit,Zählt die Anreise zur Arbeitszeit?|Muss Reisezeit bezahlt werden?,5,1600,23,arbeitszeit dienstreise|arbeitszeit bei dienstreisen|dienstreise arbeitszeit über 10 stunden
-urlaub minijob,Urlaub im Minijob: So viel steht Ihnen zu,vacation,pay,informational,Gleicher Anspruch wie Vollzeit|Formel nach Arbeitstagen|Rechenbeispiel|Urlaubsentgelt,Wie viel Urlaub bei Minijob?|Wird Urlaub im Minijob bezahlt?,6,1900,20,minijob urlaub|wieviel urlaub bei minijob|urlaub bei minijob|wie viel urlaub bei minijob
+urlaub minijob,Urlaub im Minijob: So viel steht Ihnen zu,vacation,pay,informational,Gleicher Anspruch wie Vollzeit|Formel nach Arbeitstagen|Rechenbeispiel|Urlaubsentgelt,Wie viel Urlaub bei Minijob?|Wird Urlaub im Minijob bezahlt?,6,1900,20,minijob urlaub|wieviel urlaub bei minijob|urlaub bei minijob|wie viel urlaub bei minijob|minijob urlaubsanspruch
 zeiterfassung pflicht,Zeiterfassungspflicht: Was jetzt gilt,worktime,work,informational,BAG-Beschluss 2022|Was erfasst werden muss|Methoden|Vertrauensarbeitszeit,Ist Zeiterfassung Pflicht?|Gilt das auch im Homeoffice?,6,2400,34,digitale zeiterfassung pflicht|elektronische zeiterfassung pflicht|pflicht zur zeiterfassung
 wann ist valentinstag,,days,dates,informational,,,6,27100,23,
-ist rosenmontag ein feiertag,,workdays,dates,informational,,,7,12100,29,wann ist rosenmontag|wann ist karneval|wann ist fasching
+ist rosenmontag ein feiertag,,workdays,dates,informational,,,7,12100,29,wann ist rosenmontag|wann ist karneval|wann ist fasching|rosenmontag 2027|fasching 2027
 4 tage woche,"4-Tage-Woche: Arbeitszeit, Pausen und Urlaub",worktime,work,informational,Modelle|10-Stunden-Tage und ArbZG|Urlaubsanspruch|Gehalt,Ist eine 4-Tage-Woche mit 40 Stunden erlaubt?|Wie viel Urlaub bei 4-Tage-Woche?,7,3600,35,4-tage-woche|4 tage woche urlaubsanspruch|urlaubsanspruch 4 tage woche
 arbeitstage pro monat,Arbeitstage pro Monat: Durchschnitt und Tabelle,workdays,work,informational,"Durchschnitt 21,75 und echte Werte|Tabelle 2027 je Monat|Bedeutung für Gehalt und Planung",Wie viele Arbeitstage hat ein Monat im Durchschnitt?|Welcher Monat hat die meisten Arbeitstage?,7,2400,29,durchschnittliche arbeitstage pro monat|wie viele arbeitstage hat ein monat|arbeitstag monat
 40 stunden woche,"40-Stunden-Woche: Pro Tag, Monat und Jahr",hours,work,informational,"Aufteilung pro Tag|173,33 Stunden pro Monat|Arbeitsstunden pro Jahr|Pausen bei 8 Stunden",Wie viele Stunden sind 40 Stunden im Monat?|Wie viele Stunden Pause bei 8 Stunden?,8,2400,32,40 stunden woche wieviel im monat
@@ -26,7 +34,7 @@ schichtplan,Schichtplan: Arbeits- und Nachtstunden berechnen,worktime,work,infor
 arbeitsstunden pro jahr,Arbeitsstunden pro Jahr: Rechnung und Tabelle,hours,work,informational,Formel|Tabelle nach Wochenstunden|Abzug Urlaub und Feiertage|Teilzeit,Wie viele Arbeitsstunden hat ein Jahr?|Wie viele Stunden bei 40 Stunden pro Woche?,9,1900,16,arbeitsstunde pro jahr|wie viele arbeitsstunden hat ein jahr|wie viel arbeitsstunden hat ein jahr|jahresarbeitszeit
 urlaubsgeld,"Urlaubsgeld: Anspruch, Höhe und Steuer",wage,pay,informational,Kein gesetzlicher Anspruch|Tarifvertrag und Arbeitsvertrag|Steuer und Abgaben|Urlaubsgeld vs. Urlaubsentgelt,Habe ich Anspruch auf Urlaubsgeld?|Wird Urlaubsgeld versteuert?,10,4400,33,urlaubsgeld rechner|ig metall urlaubsgeld|soka bau urlaubsgeld
 netto stundenlohn,Netto-Stundenlohn berechnen – so geht's,wage,pay,informational,Brutto- und Nettostundenlohn|Formel|Rechenbeispiele|Was die Abzüge bestimmt,Wie berechne ich meinen Netto-Stundenlohn?|Wie viel netto bei 15 € brutto?,10,590,27,netto rechner stundenlohn|stundenlohn netto rechner|stundenlohn netto berechnen
-wann ist ostern,,days,dates,informational,,,10,90500,14,in wie vielen tagen ist ostern|wann ist dieses jahr ostern
+wann ist ostern,,days,dates,informational,,,10,90500,14,in wie vielen tagen ist ostern|wann ist dieses jahr ostern|ostern 2027
 arbeitszeitnachweis,"Arbeitszeitnachweis: Inhalt, Vorlage und Pflichten",timesheet,work,informational,Was hineingehört|Wer ihn führen muss|Vorlage/Export|Aufbewahrung,Was muss ein Arbeitszeitnachweis enthalten?|Wie lange muss man ihn aufbewahren?,11,880,22,arbeitszeitnachweis vorlage|arbeitszeitnachweis vorlage kostenlos pdf|vorlage arbeitszeitnachweis
 nachtschicht,"Nachtschicht: Regeln, Pausen und Zuschläge",worktime,work,informational,Nachtarbeit nach ArbZG|Pausen und Höchstarbeitszeit|Gesundheitsuntersuchung|Zuschläge,Wie lange darf eine Nachtschicht dauern?|Gibt es einen Anspruch auf Nachtzuschlag?,11,6600,40,nachtarbeit
 gründonnerstag feiertag,,workdays,dates,informational,,,11,14800,30,
@@ -35,31 +43,32 @@ urlaubsanspruch österreich,Urlaubsanspruch in Österreich: 5 oder 6 Wochen,work
 zeitumstellung 2027,Zeitumstellung 2027: Datum und Folgen für die Schicht,hours,dates,informational,Datum Sommerzeit/Winterzeit 2027|Nachtschicht bei Zeitumstellung|Arbeitszeit richtig erfassen,Wann ist die Zeitumstellung 2027?|Wird die Stunde bei Nachtschicht bezahlt?,12,590,16,zeitumstellung abschaffung 2027|zeitumstellung oktober 2027|zeitumstellung 2027 märz
 überstunden teilzeit,Überstunden in Teilzeit: Ab wann gibt es Zuschlag?,overtime,work,informational,Mehrarbeit vs. Überstunden|Zuschläge laut Tarifvertrag|Rechenbeispiel|Überstunden ablehnen,Bekomme ich in Teilzeit Überstundenzuschlag?|Muss ich in Teilzeit Überstunden machen?,13,320,14,teilzeit überstunden|überstunden bei teilzeit
 arbeitszeitgesetz,Arbeitszeitgesetz einfach erklärt: Alle Regeln,worktime,work,informational,Wer fällt unter das ArbZG|Höchstarbeitszeit (§ 3)|Pausen (§ 4)|Ruhezeit (§ 5)|Nachtarbeit (§ 6)|Sonn- und Feiertage (§§ 9–11)|Aufzeichnungspflicht (§ 16),Wie viele Stunden darf man am Tag arbeiten?|Was gilt für Pausen?|Wer kontrolliert das Arbeitszeitgesetz?,13,27100,58,
-kündigung arbeitsvertrag,,notice,work,informational,,,13,18100,14,
+kündigung arbeitsvertrag,,notice,work,informational,,,13,18100,14,arbeitsvertrag kündigen
 fristlose kündigung,,notice,work,informational,,,14,9900,17,außerordentliche kündigung|außerordentliche kündigung im arbeitsrecht
 elternzeit vater,,parental,work,informational,,,14,6600,17,elternzeit für väter|vater elternzeit
 betriebsbedingte kündigung,,notice,work,informational,,,14,9900,27,
 wie viele tage hat ein jahr,,days,dates,informational,,,15,12100,35,wie viel tagen hat ein jahr|wie viel tage hat ein jahr|wie viel tage hat das jahr|wie viele tage hat das jahr
 wie viele stunden hat ein jahr,,hours,dates,informational,,,15,9900,30,wieviele stunden hat ein jahr
 minijob rentenversicherung,,wage,pay,informational,,,15,9900,34,
-elternzeit wie lange,,parental,work,informational,,,16,9900,35,wie lange elternzeit
+elternzeit wie lange,,parental,work,informational,,,16,9900,35,wie lange elternzeit|elternzeit länge
 abfindung bei kündigung,,notice,pay,informational,,,16,6600,27,
 feiertage mai,,workdays,dates,informational,,,16,22200,36,
+feiertage juni,,workdays,dates,informational,Feiertage im Juni 2027|Welche Bundesländer frei haben|Brückentage im Juni,Gibt es im Juni 2027 einen Feiertag?|Ist Fronleichnam im Juni?,,6600,43,
 kalender mit kalenderwochen,,week,dates,informational,,,17,3600,15,
 elternzeit wann beantragen,,parental,work,informational,,,17,8100,37,wann elternzeit beantragen
 1 mai feiertag,,workdays,dates,informational,,,17,18100,39,
 urlaubsanspruch elternzeit,,vacation,work,informational,,,18,3600,17,elternzeit urlaubsanspruch|urlaubsanspruch bei elternzeit
 mutterschutz wie lange,,maternity,work,informational,,,18,6600,34,wie lange ist mutterschutz|wie lange mutterschutz
 wann ist muttertag,,days,dates,informational,,,18,110000,33,
-christi himmelfahrt feiertag,,workdays,dates,informational,,,19,14800,37,wann ist christi himmelfahrt
+christi himmelfahrt feiertag,,workdays,dates,informational,,,19,14800,37,wann ist christi himmelfahrt|christi himmelfahrt 2027|himmelfahrt 2027
 wann ist vatertag,,days,dates,informational,,,19,40500,19,
-wann ist pfingsten,,days,dates,informational,,,19,33100,18,
+wann ist pfingsten,,days,dates,informational,,,19,33100,18,pfingsten 2027
 minijob wie viele stunden,,wage,pay,informational,,,20,5400,30,wie viele stunden minijob|minijob stunden pro woche
 stunden in tage,,hours,dates,informational,,,20,3600,21,
 elternzeit verlängern,,parental,work,informational,,,20,2900,18,
 urlaubsanspruch mutterschutz,,vacation,work,informational,,,21,2400,15,mutterschutz urlaubsanspruch|urlaubsanspruch im mutterschutz
 wie viele stunden hat eine woche,,hours,dates,informational,,,21,4400,28,
-fronleichnam feiertag bayern,,workdays,dates,informational,,,21,12100,14,
+fronleichnam feiertag bayern,,workdays,dates,informational,,,21,12100,14,fronleichnam 2027
 arztbesuch während der arbeitszeit,,worktime,work,informational,,,22,2900,19,arzttermin während der arbeitszeit|arzttermine während der arbeitszeit|arztbesuch während arbeitszeit|arzttermin während arbeitszeit|arztbesuche während der arbeitszeit
 48 stunden woche,,worktime,work,informational,,,22,4400,30,
 probezeit verlängern,,notice,work,informational,,,22,1900,13,

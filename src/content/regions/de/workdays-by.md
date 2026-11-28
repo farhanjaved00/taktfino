@@ -2,7 +2,7 @@
 tool: workdays
 region: by
 keyword: "feiertage bayern"
-secondary: ["arbeitstage bayern", "feiertage 2027 bayern", "arbeitstage 2026 bayern"]
+secondary: ["arbeitstage bayern", "feiertage 2027 bayern", "arbeitstage 2026 bayern", "feiertage bayern 2026", "bayern feiertage 2026", "gesetzliche feiertage bayern 2026"]
 title: "Feiertage & Arbeitstage Bayern 2026/2027"
 description: "Arbeitstage in Bayern: 252 (2026) und 253 (2027) bei Mo–Fr. Mit Mariä Himmelfahrt, Augsburger Friedensfest, Monatstabelle und Rechner."
 h1: "Feiertage und Arbeitstage in Bayern"

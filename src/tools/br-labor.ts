@@ -111,3 +111,37 @@ export function brRescisao(i: RescisaoInput) {
   const total = r2(saldo + aviso + decimo + feriasProp + feriasVenc + terco + multa);
   return { years: s.years, saldo, avisoDays, aviso, projected, avos13, decimo, avosFerias, feriasProp, vencidas, feriasVenc, terco, fgts: r2(fgts), fgtsEstimated: i.fgtsBalance == null, multaPct, multa, total };
 }
+
+/**
+ * FGTS (Lei 8.036/1990, art. 15): the employer deposits 8 % of the monthly remuneration (2 % for apprentices),
+ * also on the 13º salário. The balance earns 3 % a.a. + TR and a share of the fund's profit – not modelled here.
+ * Fine on dismissal (art. 18): 40 % sem justa causa, 20 % in an acordo (CLT 484-A).
+ */
+export function brFgts(i: { salary: number; months: number; with13?: boolean; apprentice?: boolean; balance?: number }) {
+  const rate = i.apprentice ? 0.02 : 0.08;
+  const monthly = r2(i.salary * rate);
+  const years13 = i.with13 === false ? 0 : Math.floor(i.months / 12) + (i.months % 12) / 12;
+  const deposits = r2(monthly * i.months + monthly * years13);
+  const total = r2((i.balance ?? 0) + deposits);
+  return { rate, monthly, deposits, total, multa40: r2(total * 0.4), multa20: r2(total * 0.2) };
+}
+
+/**
+ * Adicional noturno, urban workers (CLT art. 73): work between 22:00 and 05:00 is paid with at least + 20 %, and the
+ * night hour counts 52 min 30 s (so 7 clock hours = 8 paid hours). Clock times in minutes from midnight.
+ */
+export function nightMinutes(start: number, end: number): number {
+  const e = end <= start ? end + 1440 : end;
+  let n = 0;
+  for (const [a, b] of [[-120, 300], [1320, 1740], [2760, 3180]]) n += Math.max(0, Math.min(e, b) - Math.max(start, a));
+  return n;
+}
+export function brAdicionalNoturno(i: { salary: number; divisor?: number; start: number; end: number; shifts: number; pct?: number }) {
+  const hourly = i.salary / (i.divisor ?? 220);
+  const clock = nightMinutes(i.start, i.end) / 60 * i.shifts;
+  const fict = clock * 60 / 52.5;
+  const pct = (i.pct ?? 20) / 100;
+  const adicional = r2(fict * hourly * pct);
+  const reduced = r2((fict - clock) * hourly * (1 + pct));
+  return { hourly: r2(hourly), clockHours: r2(clock), nightHours: r2(fict), adicional, reduced, total: r2(adicional + reduced) };
+}

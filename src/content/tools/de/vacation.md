@@ -1,7 +1,7 @@
 ---
 tool: vacation
 keyword: "urlaubsrechner"
-secondary: ["urlaubstage berechnen", "urlaubsrechner teilzeit", "urlaubstage rechner", "urlaubsanspruch rechner"]
+secondary: ["urlaubstage berechnen", "urlaubsrechner teilzeit", "urlaubstage rechner", "urlaubsanspruch rechner", "gesetzlicher mindesturlaub", "mindesturlaub deutschland"]
 title: "Urlaubsrechner – Urlaubsanspruch bei Teilzeit & Jobwechsel"
 description: "Urlaubstage berechnen: Anspruch bei Teilzeit, bei Eintritt oder Austritt im Jahr, gesetzlicher Mindesturlaub und Rundung nach § 5 BUrlG."
 h1: "Urlaubsrechner: Wie viele Urlaubstage stehen mir zu?"

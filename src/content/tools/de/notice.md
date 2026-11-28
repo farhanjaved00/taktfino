@@ -1,7 +1,7 @@
 ---
 tool: notice
 keyword: "kündigungsfrist"
-secondary: ["kündigungsfrist berechnen", "kündigungsfrist rechner", "kündigungsfrist arbeitnehmer", "kündigungsfrist arbeitgeber"]
+secondary: ["kündigungsfrist berechnen", "kündigungsfrist rechner", "kündigungsfrist arbeitnehmer", "kündigungsfrist arbeitgeber", "gesetzliche kündigungsfrist", "622 bgb"]
 title: "Kündigungsfrist berechnen – Rechner nach § 622 BGB"
 description: "Kündigungsfrist berechnen: Wann endet das Arbeitsverhältnis? Für Arbeitnehmer und Arbeitgeber, mit Betriebszugehörigkeit, Probezeit und Vertragsfrist."
 h1: "Kündigungsfrist-Rechner"

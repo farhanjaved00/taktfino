@@ -12,6 +12,14 @@
     "ferias": {
       "name": "Calculadora de férias",
       "short": "Valor das férias com 1/3, abono pecuniário e dias por faltas"
+    },
+    "fgts": {
+      "name": "Calculadora do FGTS",
+      "short": "Depósitos de 8 % ao mês, 13º e multa de 40 % ou 20 %"
+    },
+    "noturno": {
+      "name": "Calculadora de adicional noturno",
+      "short": "Adicional de 20 % e hora noturna reduzida (22h às 5h)"
     }
   }
 }

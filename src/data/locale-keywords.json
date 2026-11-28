@@ -119,7 +119,9 @@
         "secondary": [
           "calculadora de prima vacacional",
           "días de vacaciones por ley",
-          "tabla de vacaciones"
+          "tabla de vacaciones",
+          "vacaciones por ley",
+          "días de vacaciones por año"
         ]
       }
     }
@@ -212,7 +214,13 @@
           "calcular rescisão",
           "calculadora rescisão clt",
           "rescisão sem justa causa",
-          "aviso prévio indenizado"
+          "aviso prévio indenizado",
+          "cálculo de rescisão",
+          "calculo rescisão",
+          "cálculo rescisão com fgts e multa",
+          "cálculo exato rescisão",
+          "calculadora trabalhista",
+          "quanto vou receber se pedir demissão calculadora"
         ]
       },
       "decimo": {
@@ -237,6 +245,29 @@
           "calcular férias",
           "férias com 1/3",
           "abono pecuniário"
+        ]
+      },
+      "fgts": {
+        "primary": {
+          "keyword": "calculo do fgts",
+          "volume": 5400,
+          "kd": 15
+        },
+        "secondary": [
+          "calculo fgts",
+          "calculadora fgts",
+          "depósito do fgts"
+        ]
+      },
+      "noturno": {
+        "primary": {
+          "keyword": "calculadora adicional noturno",
+          "volume": 4400,
+          "kd": 18
+        },
+        "secondary": [
+          "hora noturna reduzida",
+          "calcular adicional noturno"
         ]
       }
     }

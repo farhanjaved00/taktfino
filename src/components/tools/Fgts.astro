@@ -1,0 +1,66 @@
+---
+/** Calculadora do FGTS (Lei 8.036/1990): depósitos mensais, 13º e multa rescisória. */
+import Icon from '../Icon.astro';
+---
+<section class="card tool" data-fgts aria-label="Calculadora do FGTS">
+  <div class="tool-inputs" style="margin-top:0">
+    <div class="field"><label for="fg-s">Salário bruto mensal (R$)</label><input id="fg-s" class="input input--num" type="text" inputmode="decimal" value="3000" data-in="sal" /></div>
+    <div class="field"><label for="fg-m">Meses trabalhados</label><input id="fg-m" class="input input--num" type="number" min="1" max="600" value="12" data-in="months" /></div>
+    <div class="field"><label for="fg-b">Saldo atual do FGTS (R$, opcional)</label><input id="fg-b" class="input input--num" type="text" inputmode="decimal" value="0" data-in="bal" /></div>
+    <div class="field"><label for="fg-t">Tipo de contrato</label>
+      <select id="fg-t" class="input" data-in="type"><option value="clt">CLT (8 %)</option><option value="aprendiz">Jovem aprendiz (2 %)</option></select></div>
+    <button type="button" class="toggle" aria-pressed="true" data-in="with13"><span class="dot" aria-hidden="true"></span>Incluir depósito sobre o 13º</button>
+  </div>
+  <div class="result-box" aria-live="polite">
+    <div class="answer-label">Saldo estimado do FGTS</div>
+    <div class="answer" data-out="total">–</div>
+    <div class="answer-sub" data-out="sub"></div>
+    <div class="stats">
+      <div><b data-out="monthly">–</b><span>Depósito mensal</span></div>
+      <div><b data-out="deposits">–</b><span>Depósitos no período</span></div>
+      <div><b data-out="m40">–</b><span>Multa 40 % (sem justa causa)</span></div>
+      <div><b data-out="m20">–</b><span>Multa 20 % (acordo)</span></div>
+    </div>
+    <p class="small muted">Estimativa sem a correção do fundo (3 % ao ano + TR) e sem a distribuição de lucros. Confira o saldo real no app FGTS da Caixa.</p>
+  </div>
+  <div class="actions no-print">
+    <button class="btn btn--primary" type="button" data-action="copy"><Icon name="check" size={18} />Copiar resultado</button>
+    <button class="btn" type="button" data-action="share"><Icon name="link" size={18} />Compartilhar link</button>
+  </div>
+</section>
+<script>
+  import { brFgts } from '../../tools/br-labor';
+  import { copyText, setQuery, getQuery, saveHistory, track, trackCalculate } from '../../scripts/client';
+  const root = document.querySelector<HTMLElement>('[data-fgts]');
+  if (root) {
+    const $ = (k: string) => root.querySelector<HTMLInputElement>(`[data-in="${k}"]`)!;
+    const out = (k: string) => root.querySelector<HTMLElement>(`[data-out="${k}"]`)!;
+    const brl = (n: number) => n.toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' });
+    const num = (s: string) => Number(s.replace(/[^\d.,]/g, '').replace(/\.(?=\d{3}\b)/g, '').replace(',', '.')) || 0;
+    const on = (b: HTMLElement) => b.getAttribute('aria-pressed') === 'true';
+    const q = getQuery();
+    for (const [k, p] of [['sal', 'salario'], ['months', 'meses'], ['bal', 'saldo'], ['type', 'tipo']] as const) if (q.get(p)) $(k).value = q.get(p)!;
+    if (q.get('decimo') === '0') $('with13').setAttribute('aria-pressed', 'false');
+    let text = '';
+    function render() {
+      const months = Math.max(1, Number($('months').value) || 1);
+      const r = brFgts({ salary: num($('sal').value), months, with13: on($('with13')), apprentice: $('type').value === 'aprendiz', balance: num($('bal').value) });
+      out('total').textContent = brl(r.total);
+      out('monthly').textContent = brl(r.monthly);
+      out('deposits').textContent = brl(r.deposits);
+      out('m40').textContent = brl(r.multa40);
+      out('m20').textContent = brl(r.multa20);
+      out('sub').textContent = `${r.rate * 100} % de ${brl(num($('sal').value))} × ${months} ${months === 1 ? 'mês' : 'meses'}${on($('with13')) ? ' + 13º' : ''}`;
+      text = `FGTS estimado: ${brl(r.total)} · multa 40 %: ${brl(r.multa40)}`;
+      trackCalculate('fgts');
+    }
+    root.addEventListener('input', render); root.addEventListener('change', render);
+    root.addEventListener('click', (e) => {
+      const b = (e.target as HTMLElement).closest<HTMLButtonElement>('button'); if (!b) return;
+      if (b.classList.contains('toggle')) { b.setAttribute('aria-pressed', String(!on(b))); render(); return; }
+      if (b.dataset.action === 'copy') { copyText(text, 'Copiado'); track('copy_result', { tool: 'fgts' }); }
+      if (b.dataset.action === 'share') { const url = setQuery({ salario: $('sal').value, meses: $('months').value, saldo: $('bal').value !== '0' ? $('bal').value : null, tipo: $('type').value !== 'clt' ? $('type').value : null, decimo: on($('with13')) ? null : '0' }); copyText(url, 'Link copiado'); saveHistory({ tool: 'fgts', label: text, url }); track('share', { tool: 'fgts' }); }
+    });
+    render();
+  }
+</script>

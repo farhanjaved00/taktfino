@@ -22,6 +22,8 @@ import Finiquito from './tools/Finiquito.astro';
 import Rescisao from './tools/Rescisao.astro';
 import Decimo from './tools/Decimo.astro';
 import Ferias from './tools/Ferias.astro';
+import Fgts from './tools/Fgts.astro';
+import Noturno from './tools/Noturno.astro';
 import { formatISO, addDays, parseISO } from '../lib/dates';
 interface Props { tool: ToolId; locale: LocaleCode; region?: string }
 const { tool, locale, region } = Astro.props;
@@ -49,3 +51,5 @@ const today = parseISO(todayIso)!;
 {tool === 'rescisao' && <Rescisao />}
 {tool === 'decimo' && <Decimo />}
 {tool === 'ferias' && <Ferias />}
+{tool === 'fgts' && <Fgts />}
+{tool === 'noturno' && <Noturno />}

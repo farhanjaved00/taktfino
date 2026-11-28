@@ -83,3 +83,23 @@ describe('Brazil CLT', () => {
     expect(j).toMatchObject({ decimo: 0, feriasProp: 0, feriasVenc: 3000, terco: 1000, multa: 0, total: 6000 });
   });
 });
+
+import { brFgts, nightMinutes, brAdicionalNoturno } from '../src/tools/br-labor';
+describe('Brazil FGTS and adicional noturno', () => {
+  it('FGTS 8 % incl. 13º, fines', () => {
+    const r = brFgts({ salary: 3000, months: 12 });
+    expect(r).toMatchObject({ monthly: 240, deposits: 3120, total: 3120, multa40: 1248, multa20: 624 });
+    expect(brFgts({ salary: 3000, months: 6, with13: false }).deposits).toBe(1440);
+    expect(brFgts({ salary: 1621, months: 1, apprentice: true, with13: false }).monthly).toBe(32.42);
+  });
+  it('night window 22–5', () => {
+    expect(nightMinutes(22 * 60, 5 * 60)).toBe(420);
+    expect(nightMinutes(18 * 60, 2 * 60)).toBe(240);
+    expect(nightMinutes(8 * 60, 17 * 60)).toBe(0);
+    expect(nightMinutes(0, 6 * 60)).toBe(300);
+  });
+  it('adicional noturno: 7 clock hours = 8 night hours', () => {
+    const r = brAdicionalNoturno({ salary: 2200, start: 22 * 60, end: 5 * 60, shifts: 1 });
+    expect(r).toMatchObject({ hourly: 10, clockHours: 7, nightHours: 8, adicional: 16, reduced: 12, total: 28 });
+  });
+});

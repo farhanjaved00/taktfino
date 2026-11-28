@@ -2,7 +2,7 @@
 tool: workdays
 region: nw
 keyword: "feiertage nrw"
-secondary: ["arbeitstage nrw", "feiertage 2027 nrw", "arbeitstage 2026 nrw"]
+secondary: ["arbeitstage nrw", "feiertage 2027 nrw", "arbeitstage 2026 nrw", "feiertage nrw 2027", "rosenmontag feiertag nrw"]
 title: "Feiertage & Arbeitstage NRW 2026/2027"
 description: "Arbeitstage in Nordrhein-Westfalen: 253 (2026) und 254 (2027) bei Mo–Fr. Mit allen 11 Feiertagen, Monatstabelle und Rechner für eigene Zeiträume."
 h1: "Feiertage und Arbeitstage in Nordrhein-Westfalen"

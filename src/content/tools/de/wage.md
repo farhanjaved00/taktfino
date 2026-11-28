@@ -1,7 +1,7 @@
 ---
 tool: wage
 keyword: "stundenlohnrechner"
-secondary: ["stundenlohn berechnen", "monatsgehalt in stundenlohn", "stundenlohn in monatsgehalt", "mindestlohn rechner"]
+secondary: ["stundenlohn berechnen", "monatsgehalt in stundenlohn", "stundenlohn in monatsgehalt", "mindestlohn rechner", "stundenlohn berechnen formel", "monatslohn berechnen"]
 title: "Stundenlohnrechner – Gehalt in Stundenlohn umrechnen"
 description: "Monatsgehalt in Stundenlohn umrechnen und umgekehrt – mit dem Faktor 4,33, Jahresgehalt und Mindestlohn-Check (2026: 13,90 €, 2027: 14,60 €)."
 h1: "Stundenlohnrechner: Monatsgehalt ↔ Stundenlohn"

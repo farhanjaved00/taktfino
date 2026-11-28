@@ -1,7 +1,7 @@
 ---
 tool: prima
 keyword: "prima vacacional"
-secondary: ["calculadora de prima vacacional", "días de vacaciones por ley", "tabla de vacaciones"]
+secondary: ["calculadora de prima vacacional", "días de vacaciones por ley", "tabla de vacaciones", "vacaciones por ley", "días de vacaciones por año"]
 title: "Prima vacacional 2026: calculadora y tabla de vacaciones"
 description: "Calcula tu prima vacacional (mínimo 25 %) y tus días de vacaciones por ley según los años de servicio, con la tabla de vacaciones dignas de la LFT."
 h1: "Calculadora de prima vacacional"

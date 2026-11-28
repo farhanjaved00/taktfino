@@ -1,11 +1,13 @@
 keyword,title,tool,category,intent,h2s,questions,week,volume,kd,secondary
 feriados 2027,,days,dates,informational,Feriados nacionais 2027|Pontos facultativos|Feriadões e emendas,Quais são os feriados de 2027?|Quantos feriados prolongados tem 2027?,,40500,20,
+rescisão contratual,,rescisao,work,informational,O que é rescisão contratual|Tipos de rescisão|Prazos e documentos,Quais são os tipos de rescisão?|Qual o prazo para pagar a rescisão?,,18100,24,
 quantas semanas tem um ano,"Quantas semanas tem um ano? 52 ou 53, explicado",week,dates,informational,Semanas em 2026 e 2027|Por que alguns anos têm 53 semanas|Semana ISO: como contar,Quantas semanas tem 2027?|Quais anos têm 53 semanas?,1,74000,34,quantas semanas tem um mês
-adicional noturno,,hours,pay,informational,Horário noturno e hora reduzida|Adicional de 20 %|Exemplo de cálculo,Qual o valor do adicional noturno?|A hora noturna tem 52 minutos e 30 segundos?,,27100,23,
+adicional noturno,,noturno,pay,informational,Horário noturno e hora reduzida|Adicional de 20 %|Exemplo de cálculo,Qual o valor do adicional noturno?|A hora noturna tem 52 minutos e 30 segundos?,,27100,23,
+acerto trabalhista,,rescisao,pay,informational,O que entra no acerto|Como conferir os valores|Prazo de pagamento,Como calcular o acerto trabalhista?|Quanto tempo a empresa tem para pagar o acerto?,,9900,18,
 quantos dias tem um ano,"Quantos dias tem um ano? 365, 366 e ano bissexto",days,dates,informational,Dias por ano|Ano bissexto: a regra completa|Dias por mês,Quantos dias tem 2028?|De quanto em quanto tempo há ano bissexto?,1,49500,28,ano bissexto
 aviso prévio trabalhado,,rescisao,work,informational,Como funciona o aviso trabalhado|Redução de 2 horas ou 7 dias|Aviso proporcional,Posso sair 2 horas mais cedo no aviso?|Quem pede demissão cumpre aviso?,,3600,30,
 quantas horas tem um ano,Quantas horas tem um ano? Cálculo e tabela,hours,dates,informational,"Horas de um ano normal e bissexto|Horas de trabalho por ano|Horas, minutos e segundos",Quantas horas tem um mês?|Quantas horas se trabalha por ano?,2,12100,28,
-multa de 40 do fgts,,rescisao,pay,informational,Quando a multa é devida|Como calcular os 40 %|Multa de 20 % no acordo,A multa de 40 % é sobre o saldo total do FGTS?|Quem pede demissão recebe a multa?,,1900,21,
+multa de 40 do fgts,,fgts,pay,informational,Quando a multa é devida|Como calcular os 40 %|Multa de 20 % no acordo,A multa de 40 % é sobre o saldo total do FGTS?|Quem pede demissão recebe a multa?,,1900,21,
 banco de horas,Banco de horas: como funciona e como calcular,timesheet,work,informational,O que é banco de horas|Como calcular o saldo|Exemplo com folha de ponto,Banco de horas vence?|Como compensar horas negativas?,2,5400,16,
 rescisão por acordo,,rescisao,work,informational,O que diz o art. 484-A|Verbas na rescisão por acordo|Saque do FGTS e seguro-desemprego,Quem faz acordo recebe seguro-desemprego?|Quanto do FGTS posso sacar no acordo?,,1600,17,
 horas em minutos,"Horas em minutos: fórmula, tabela e exemplos",minutes,dates,informational,A fórmula: horas × 60|Tabela de conversão|Horas decimais em minutos,"Quantos minutos são 1,5 hora?|Como converter 2:45 h em minutos?",2,5400,34,

@@ -1,7 +1,7 @@
 ---
 tool: minutes
 keyword: "minuten in stunden"
-secondary: ["stunden in minuten", "minuten in stunden umrechnen", "stunden in minuten umrechnen"]
+secondary: ["stunden in minuten", "minuten in stunden umrechnen", "stunden in minuten umrechnen", "minuten in dezimal", "minuten in dezimalzahlen"]
 title: "Minuten in Stunden umrechnen – Rechner & Tabelle"
 description: "Minuten in Stunden und Stunden in Minuten umrechnen: Ergebnis in Stunden:Minuten und dezimal, plus Tabellen von 1 bis 600 Minuten."
 h1: "Minuten in Stunden umrechnen"

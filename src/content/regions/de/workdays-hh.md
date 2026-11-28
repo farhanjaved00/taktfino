@@ -2,7 +2,7 @@
 tool: workdays
 region: hh
 keyword: "feiertage hamburg"
-secondary: ["feiertage hamburg 2027", "arbeitstage hamburg"]
+secondary: ["feiertage hamburg 2027", "arbeitstage hamburg", "hamburg feiertage"]
 title: "Feiertage & Arbeitstage Hamburg 2026/2027"
 description: "Arbeitstage in Hamburg: 254 (2026) und 256 (2027) bei Mo–Fr. Alle 10 Feiertage inkl. Reformationstag, Monatstabelle und Rechner."
 h1: "Feiertage und Arbeitstage in Hamburg"

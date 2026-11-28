@@ -1,7 +1,7 @@
 ---
 tool: rescisao
 keyword: "calculadora de rescisão"
-secondary: ["calcular rescisão", "calculadora rescisão clt", "rescisão sem justa causa", "aviso prévio indenizado"]
+secondary: ["calcular rescisão", "calculadora rescisão clt", "rescisão sem justa causa", "aviso prévio indenizado", "cálculo de rescisão", "calculo rescisão", "cálculo rescisão com fgts e multa", "cálculo exato rescisão", "calculadora trabalhista", "quanto vou receber se pedir demissão calculadora"]
 title: "Calculadora de rescisão CLT 2026: todas as verbas"
 description: "Calcule a rescisão do contrato de trabalho: saldo de salário, aviso prévio, 13º, férias + 1/3 e multa do FGTS, para cada tipo de demissão."
 h1: "Calculadora de rescisão"
