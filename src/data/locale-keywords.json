@@ -347,6 +347,17 @@
         "secondary": [
           "urenregistratie excel"
         ]
+      },
+      "vakantiegeld": {
+        "primary": {
+          "keyword": "vakantiegeld berekenen",
+          "volume": 8100,
+          "kd": 19
+        },
+        "secondary": [
+          "vakantiedagen berekenen",
+          "8 procent vakantiegeld"
+        ]
       }
     }
   },

@@ -46,12 +46,21 @@ Each tool has its rules in code with unit tests, official sources on the page, a
 
 Code: `src/tools/mx-labor.ts`, `src/tools/br-labor.ts`, data `src/data/country-labor.json`, tests `tests/country-labor.test.ts`. Country tools only appear in their own language (`locales` in `src/config/tool-map.ts`).
 
+## 3b. Added 28 Nov 2026 (Semrush KD < 25 pass)
+
+| Language | Tool | URL | Keyword | Status |
+| --- | --- | --- | --- | --- |
+| pt-br | FGTS | `/pt-br/calculadora-fgts/` | calculo do fgts 5,400 + calculo fgts 9,900 (KD 15–22) | built, waiting for release |
+| pt-br | Adicional noturno | `/pt-br/calculadora-adicional-noturno/` | adicional noturno 27,100 (KD 23) | built, waiting for release |
+| nl | Vakantiegeld + vakantiedagen | `/nl/vakantiegeld-berekenen/` | vakantiegeld berekenen 8,100 (KD 19) | built, waiting for release |
+
+Visual plan with every queued article and date: https://claude.ai/artifact/XwDKZzrFMmpMbpjHvJedT2
+
 ## 4. After May 2027 (next batch, not built yet)
 
 | Language (launch) | Tool | Keyword (volume) |
 | --- | --- | --- |
-| nl (Jun 2027) | Transitievergoeding | transitievergoeding berekenen 18,100 |
-| nl | Vakantiegeld (8 %) | vakantiegeld berekenen 8,100 |
+| nl (Jun 2027) | Transitievergoeding (KD 29, above the KD 25 rule) | transitievergoeding berekenen 18,100 |
 | fr (Jul 2027) | Indemnité de licenciement / rupture conventionnelle | 3,600 + 6,600 |
 | it (Sep 2027) | TFR + tredicesima | calcolo tfr 6,600 + calcolo tredicesima 4,400 |
 | pl (Aug 2027) | Ekwiwalent za urlop | kalkulator ekwiwalentu za urlop 5,400 |

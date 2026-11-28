@@ -24,6 +24,7 @@ import Decimo from './tools/Decimo.astro';
 import Ferias from './tools/Ferias.astro';
 import Fgts from './tools/Fgts.astro';
 import Noturno from './tools/Noturno.astro';
+import Vakantiegeld from './tools/Vakantiegeld.astro';
 import { formatISO, addDays, parseISO } from '../lib/dates';
 interface Props { tool: ToolId; locale: LocaleCode; region?: string }
 const { tool, locale, region } = Astro.props;
@@ -53,3 +54,4 @@ const today = parseISO(todayIso)!;
 {tool === 'ferias' && <Ferias />}
 {tool === 'fgts' && <Fgts />}
 {tool === 'noturno' && <Noturno />}
+{tool === 'vakantiegeld' && <Vakantiegeld />}

@@ -103,3 +103,16 @@ describe('Brazil FGTS and adicional noturno', () => {
     expect(r).toMatchObject({ hourly: 10, clockHours: 7, nightHours: 8, adicional: 16, reduced: 12, total: 28 });
   });
 });
+
+import { nlVakantiegeld, nlVakantiedagen } from '../src/tools/nl-labor';
+describe('Netherlands vakantiegeld', () => {
+  it('8 % of gross, pro rata', () => {
+    expect(nlVakantiegeld({ monthly: 3000 })).toEqual({ base: 36000, pct: 8, amount: 2880, perMonth: 240 });
+    expect(nlVakantiegeld({ monthly: 3000, months: 6 }).amount).toBe(1440);
+    expect(nlVakantiegeld({ monthly: 3000, pct: 5 }).pct).toBe(8); // never below the legal minimum
+  });
+  it('vakantiedagen = 4 × working time per week', () => {
+    expect(nlVakantiedagen({ hoursPerWeek: 40, daysPerWeek: 5 })).toEqual({ hours: 160, days: 20 });
+    expect(nlVakantiedagen({ hoursPerWeek: 24, daysPerWeek: 3, months: 6 })).toEqual({ hours: 48, days: 6 });
+  });
+});

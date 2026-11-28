@@ -1,0 +1,64 @@
+---
+/** Vakantiegeld en vakantiedagen berekenen (Nederland): 8 % vakantiegeld, 4× de werkweek aan vakantie. */
+import Icon from '../Icon.astro';
+---
+<section class="card tool" data-vakantiegeld aria-label="Vakantiegeld berekenen">
+  <div class="tool-inputs" style="margin-top:0">
+    <div class="field"><label for="vg-s">Bruto maandloon (€)</label><input id="vg-s" class="input input--num" type="text" inputmode="decimal" value="3000" data-in="sal" /></div>
+    <div class="field"><label for="vg-m">Maanden gewerkt in het vakantiegeldjaar</label><input id="vg-m" class="input input--num" type="number" min="1" max="12" value="12" data-in="months" /></div>
+    <div class="field"><label for="vg-p">Percentage (cao of contract)</label><input id="vg-p" class="input input--num" type="number" min="8" max="20" step="0.01" value="8" data-in="pct" /></div>
+    <div class="field"><label for="vg-h">Uren per week</label><input id="vg-h" class="input input--num" type="number" min="1" max="60" value="40" data-in="hours" /></div>
+    <div class="field"><label for="vg-d">Werkdagen per week</label><input id="vg-d" class="input input--num" type="number" min="1" max="7" value="5" data-in="days" /></div>
+  </div>
+  <div class="result-box" aria-live="polite">
+    <div class="answer-label">Je vakantiegeld (bruto)</div>
+    <div class="answer" data-out="amount">–</div>
+    <div class="answer-sub" data-out="sub"></div>
+    <div class="stats">
+      <div><b data-out="base">–</b><span>Bruto loon in de periode</span></div>
+      <div><b data-out="pm">–</b><span>Opbouw per maand</span></div>
+      <div><b data-out="vh">–</b><span>Wettelijke vakantie-uren</span></div>
+      <div><b data-out="vd">–</b><span>Wettelijke vakantiedagen</span></div>
+    </div>
+    <p class="small muted">Bruto bedrag; over vakantiegeld wordt loonheffing ingehouden volgens het bijzonder tarief. Verdien je meer dan 3 keer het minimumloon, dan kan schriftelijk een lager bedrag zijn afgesproken.</p>
+  </div>
+  <div class="actions no-print">
+    <button class="btn btn--primary" type="button" data-action="copy"><Icon name="check" size={18} />Resultaat kopiëren</button>
+    <button class="btn" type="button" data-action="share"><Icon name="link" size={18} />Link delen</button>
+  </div>
+</section>
+<script>
+  import { nlVakantiegeld, nlVakantiedagen } from '../../tools/nl-labor';
+  import { copyText, setQuery, getQuery, saveHistory, track, trackCalculate } from '../../scripts/client';
+  const root = document.querySelector<HTMLElement>('[data-vakantiegeld]');
+  if (root) {
+    const $ = (k: string) => root.querySelector<HTMLInputElement>(`[data-in="${k}"]`)!;
+    const out = (k: string) => root.querySelector<HTMLElement>(`[data-out="${k}"]`)!;
+    const eur = (n: number) => n.toLocaleString('nl-NL', { style: 'currency', currency: 'EUR' });
+    const f2 = (n: number) => n.toLocaleString('nl-NL', { maximumFractionDigits: 2 });
+    const num = (s: string) => Number(s.replace(/[^\d.,]/g, '').replace(/\.(?=\d{3}\b)/g, '').replace(',', '.')) || 0;
+    const q = getQuery();
+    for (const [k, p] of [['sal', 'loon'], ['months', 'maanden'], ['pct', 'procent'], ['hours', 'uren'], ['days', 'dagen']] as const) if (q.get(p)) $(k).value = q.get(p)!;
+    let text = '';
+    function render() {
+      const months = Math.max(1, Math.min(12, Number($('months').value) || 12));
+      const g = nlVakantiegeld({ monthly: num($('sal').value), months, pct: Number($('pct').value) || 8 });
+      const d = nlVakantiedagen({ hoursPerWeek: Number($('hours').value) || 0, daysPerWeek: Number($('days').value) || 0, months });
+      out('amount').textContent = eur(g.amount);
+      out('base').textContent = eur(g.base);
+      out('pm').textContent = eur(g.perMonth);
+      out('vh').textContent = f2(d.hours);
+      out('vd').textContent = f2(d.days);
+      out('sub').textContent = `${f2(g.pct)} % van ${eur(g.base)} (${months} ${months === 1 ? 'maand' : 'maanden'})`;
+      text = `Vakantiegeld: ${eur(g.amount)} · vakantiedagen: ${f2(d.days)} (${f2(d.hours)} uur)`;
+      trackCalculate('vakantiegeld');
+    }
+    root.addEventListener('input', render); root.addEventListener('change', render);
+    root.addEventListener('click', (e) => {
+      const b = (e.target as HTMLElement).closest<HTMLButtonElement>('button'); if (!b) return;
+      if (b.dataset.action === 'copy') { copyText(text, 'Gekopieerd'); track('copy_result', { tool: 'vakantiegeld' }); }
+      if (b.dataset.action === 'share') { const url = setQuery({ loon: $('sal').value, maanden: $('months').value, procent: $('pct').value !== '8' ? $('pct').value : null, uren: $('hours').value, dagen: $('days').value }); copyText(url, 'Link gekopieerd'); saveHistory({ tool: 'vakantiegeld', label: text, url }); track('share', { tool: 'vakantiegeld' }); }
+    });
+    render();
+  }
+</script>
