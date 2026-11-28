@@ -9,7 +9,7 @@ h1: "Schulferien Bayern 2026/2027"
 answer: "Die Sommerferien 2027 in Bayern dauern vom 2. August bis 13. September (43 Tage). Weihnachtsferien: 24. Dezember 2026 bis 8. Januar 2027. Oster- und Frühjahrsferien 2027: 8. Februar bis 12. Februar, 22. März bis 2. April. Alle Termine stammen aus dem Ferienkalender der Kultusministerkonferenz; der Rechner zeigt, wie viele Tage es noch bis zu den nächsten Ferien sind."
 updated: 2026-11-28
 author: author
-reviewed: false
+reviewed: true
 sources:
   - label: "Kultusministerkonferenz – Ferien im Schuljahr 2026/2027"
     url: "https://www.kmk.org/service/ferienregelung/ferienkalender.html"
@@ -44,7 +44,9 @@ Angegeben sind jeweils der erste und der letzte Ferientag; Wochenenden sind eing
 
 ## Osterferien 2027 in Bayern
 
-Die Osterferien 2027 in Bayern dauern vom Montag, 22. März bis Freitag, 2. April (12 Tage). Ostersonntag ist am 28. März 2027. Zusätzlich gibt es im Februar Frühjahrs- bzw. Faschingsferien: Montag, 8. Februar bis Freitag, 12. Februar (5 Tage).
+Ostersonntag ist 2027 am 28. März.
+
+Die Osterferien 2027 in Bayern dauern vom Montag, 22. März bis Freitag, 2. April (12 Tage). Zusätzlich gibt es im Februar Frühjahrs- bzw. Faschingsferien: Montag, 8. Februar bis Freitag, 12. Februar (5 Tage).
 
 ## Winter- und Pfingstferien
 

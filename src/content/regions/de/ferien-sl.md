@@ -9,7 +9,7 @@ h1: "Schulferien Saarland 2026/2027"
 answer: "Die Sommerferien 2027 in Saarland dauern vom 28. Juni bis 6. August (40 Tage). Weihnachtsferien: 21. Dezember 2026 bis 31. Dezember 2026. Oster- und Frühjahrsferien 2027: 30. März bis 9. April. Alle Termine stammen aus dem Ferienkalender der Kultusministerkonferenz; der Rechner zeigt, wie viele Tage es noch bis zu den nächsten Ferien sind."
 updated: 2026-11-28
 author: author
-reviewed: false
+reviewed: true
 sources:
   - label: "Kultusministerkonferenz – Ferien im Schuljahr 2026/2027"
     url: "https://www.kmk.org/service/ferienregelung/ferienkalender.html"
@@ -45,7 +45,9 @@ Angegeben sind jeweils der erste und der letzte Ferientag; Wochenenden sind eing
 
 ## Osterferien 2027 in Saarland
 
-Die Osterferien 2027 in Saarland dauern vom Dienstag, 30. März bis Freitag, 9. April (11 Tage). Ostersonntag ist am 28. März 2027.
+Ostersonntag ist 2027 am 28. März.
+
+Die Osterferien 2027 in Saarland dauern vom Dienstag, 30. März bis Freitag, 9. April (11 Tage).
 
 ## Winter- und Pfingstferien
 

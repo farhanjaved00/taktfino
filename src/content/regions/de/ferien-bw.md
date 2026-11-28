@@ -9,7 +9,7 @@ h1: "Schulferien Baden-Württemberg 2026/2027"
 answer: "Die Sommerferien 2027 in Baden-Württemberg dauern vom 29. Juli bis 11. September (45 Tage). Weihnachtsferien: 23. Dezember 2026 bis 9. Januar 2027. Oster- und Frühjahrsferien 2027: 30. März bis 3. April. Alle Termine stammen aus dem Ferienkalender der Kultusministerkonferenz; der Rechner zeigt, wie viele Tage es noch bis zu den nächsten Ferien sind."
 updated: 2026-11-28
 author: author
-reviewed: false
+reviewed: true
 sources:
   - label: "Kultusministerkonferenz – Ferien im Schuljahr 2026/2027"
     url: "https://www.kmk.org/service/ferienregelung/ferienkalender.html"
@@ -45,7 +45,9 @@ Angegeben sind jeweils der erste und der letzte Ferientag; Wochenenden sind eing
 
 ## Osterferien 2027 in Baden-Württemberg
 
-Die Osterferien 2027 in Baden-Württemberg dauern vom Dienstag, 30. März bis Samstag, 3. April (5 Tage). Ostersonntag ist am 28. März 2027. Ein weiterer Tag ist laut KMK unterrichtsfrei: Donnerstag, 25. März.
+Ostersonntag ist 2027 am 28. März.
+
+Die Osterferien 2027 in Baden-Württemberg dauern vom Dienstag, 30. März bis Samstag, 3. April (5 Tage). Ein weiterer Tag ist laut KMK unterrichtsfrei: Donnerstag, 25. März.
 
 ## Winter- und Pfingstferien
 

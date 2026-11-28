@@ -9,7 +9,7 @@ h1: "Schulferien Thüringen 2026/2027"
 answer: "Die Sommerferien 2027 in Thüringen dauern vom 10. Juli bis 20. August (42 Tage). Weihnachtsferien: 23. Dezember 2026 bis 2. Januar 2027. Oster- und Frühjahrsferien 2027: 22. März bis 3. April. Alle Termine stammen aus dem Ferienkalender der Kultusministerkonferenz; der Rechner zeigt, wie viele Tage es noch bis zu den nächsten Ferien sind."
 updated: 2026-11-28
 author: author
-reviewed: false
+reviewed: true
 sources:
   - label: "Kultusministerkonferenz – Ferien im Schuljahr 2026/2027"
     url: "https://www.kmk.org/service/ferienregelung/ferienkalender.html"
@@ -43,7 +43,9 @@ Angegeben sind jeweils der erste und der letzte Ferientag; Wochenenden sind eing
 
 ## Osterferien 2027 in Thüringen
 
-Die Osterferien 2027 in Thüringen dauern vom Montag, 22. März bis Samstag, 3. April (13 Tage). Ostersonntag ist am 28. März 2027.
+Ostersonntag ist 2027 am 28. März.
+
+Die Osterferien 2027 in Thüringen dauern vom Montag, 22. März bis Samstag, 3. April (13 Tage).
 
 ## Winter- und Pfingstferien
 

@@ -9,7 +9,7 @@ answer: "Die Sommerferien 2027 beginnen zuerst in Hessen, Rheinland-Pfalz und de
 related: ["workdays", "days", "vacation", "week", "age", "worktime"]
 updated: 2026-11-28
 author: author
-reviewed: false
+reviewed: true
 sources:
   - label: "Kultusministerkonferenz – Ferien im Schuljahr 2026/2027 (Stand 09.10.2025)"
     url: "https://www.kmk.org/service/ferienregelung/ferienkalender.html"
