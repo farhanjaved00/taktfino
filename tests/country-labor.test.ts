@@ -116,3 +116,25 @@ describe('Netherlands vakantiegeld', () => {
     expect(nlVakantiedagen({ hoursPerWeek: 24, daysPerWeek: 3, months: 6 })).toEqual({ hours: 48, days: 6 });
   });
 });
+
+import { ferienFor, nextFerien, rangeDays, kindDays, FERIEN_LANDS, sommer2028 } from '../src/tools/schulferien';
+describe('Schulferien (KMK 2026/27)', () => {
+  it('all 16 Länder, every summer present', () => {
+    expect(FERIEN_LANDS.length).toBe(16);
+    for (const l of FERIEN_LANDS) { expect(ferienFor(l).sommer.length).toBe(1); expect(sommer2028(l)).toBeTruthy(); }
+  });
+  it('KMK values', () => {
+    expect(ferienFor('nw').sommer[0]).toEqual({ from: '2027-07-19', to: '2027-08-31' });
+    expect(ferienFor('by').sommer[0]).toEqual({ from: '2027-08-02', to: '2027-09-13' });
+    expect(ferienFor('he').weihnachten[0]).toEqual({ from: '2026-12-23', to: '2027-01-12' });
+    expect(ferienFor('nw').winter).toEqual([]);
+    expect(rangeDays(ferienFor('nw').sommer[0])).toBe(44);
+    expect(kindDays('bw', 'herbst')).toBe(5); // 31.10. is unterrichtsfrei, not counted
+  });
+  it('next Ferien', () => {
+    expect(nextFerien('nw', { y: 2026, m: 11, d: 28 })).toMatchObject({ kind: 'weihnachten', daysUntil: 25, running: false });
+    expect(nextFerien('nw', { y: 2026, m: 12, d: 30 })).toMatchObject({ kind: 'weihnachten', running: true, daysUntil: 0 });
+    expect(nextFerien('by', { y: 2027, m: 1, d: 10 })).toMatchObject({ kind: 'ostern', range: { from: '2027-02-08' } });
+    expect(nextFerien('nw', { y: 2027, m: 9, d: 1 })).toBeNull();
+  });
+});

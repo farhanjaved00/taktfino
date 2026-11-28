@@ -38,7 +38,7 @@ async function ask(content) {
 }
 
 let changed = 0, failed = [];
-for (const f of fs.readdirSync(DIR).filter((x) => x.endsWith('.md'))) {
+for (const f of fs.readdirSync(DIR).filter((x) => x.startsWith('workdays-') && x.endsWith('.md'))) {
   const file = path.join(DIR, f), src = fs.readFileSync(file, 'utf8');
   if (src.includes(`${Y}/${Y2}`)) continue;
   const region = src.match(/^region: (\w+)/m)[1];

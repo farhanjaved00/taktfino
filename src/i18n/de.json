@@ -97,6 +97,10 @@
     "vacation": {
       "name": "Urlaubsrechner",
       "short": "Urlaubsanspruch bei Teilzeit, Eintritt oder Austritt"
+    },
+    "ferien": {
+      "name": "Schulferien 2026/2027",
+      "short": "Alle Ferien der 16 Bundesländer nach KMK – mit Countdown bis zu den nächsten Ferien"
     }
   },
   "common": {

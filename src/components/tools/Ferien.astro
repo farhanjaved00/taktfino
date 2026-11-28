@@ -1,0 +1,79 @@
+---
+/** Schulferien 2026/2027 (KMK): Bundesland wählen, Countdown bis zu den nächsten Ferien, Übersicht aller Länder. */
+import { REGIONS } from '../../config/tool-map';
+import { FERIEN_KINDS, FERIEN_NAMES, FERIEN_LANDS, ferienFor, rangeDays, nextFerien, SCHOOL_YEAR, FERIEN_SOURCE, movableDays, type FerienRange } from '../../tools/schulferien';
+import { parseISO, todayIn } from '../../lib/dates';
+interface Props { region?: string }
+const { region } = Astro.props;
+const land = region && FERIEN_LANDS.includes(region) ? region : 'nw';
+const name = (code: string) => REGIONS.find((r) => r.code === code)?.name.de ?? code;
+const lands = [...FERIEN_LANDS].sort((a, b) => name(a).localeCompare(name(b), 'de'));
+const WD = ['So', 'Mo', 'Di', 'Mi', 'Do', 'Fr', 'Sa'];
+const fmt = (iso: string) => { const c = parseISO(iso)!; return `${WD[new Date(Date.UTC(c.y, c.m - 1, c.d)).getUTCDay()]}, ${String(c.d).padStart(2, '0')}.${String(c.m).padStart(2, '0')}.${c.y}`; };
+const short = (iso: string) => `${iso.slice(8, 10)}.${iso.slice(5, 7)}.`;
+const cell = (rs: FerienRange[]) => rs.length ? rs.map((r) => (r.from === r.to ? short(r.from) : `${short(r.from)}–${short(r.to)}`) + (r.unterrichtsfrei ? '¹' : '')).join(', ') : '–';
+const rows = (code: string) => FERIEN_KINDS.map((k) => ({ k, list: ferienFor(code)[k] }));
+const today = todayIn('Europe/Berlin');
+const nx = nextFerien(land, today);
+const data = Object.fromEntries(FERIEN_LANDS.map((c) => [c, { name: name(c), f: ferienFor(c), mov: movableDays(c) }]));
+---
+<section class="card tool" data-ferien data-lands={JSON.stringify(data)} data-names={JSON.stringify(FERIEN_NAMES)} aria-label="Schulferien-Rechner">
+  <div class="tool-inputs" style="margin-top:0">
+    <div class="field"><label for="sf-l">Bundesland</label>
+      <select id="sf-l" class="input" data-in="land">{lands.map((c) => <option value={c} selected={c === land}>{name(c)}</option>)}</select></div>
+  </div>
+  <div class="result-box" aria-live="polite">
+    <div class="answer-label" data-out="label">{nx ? (nx.running ? `Jetzt: ${FERIEN_NAMES[nx.kind]} in ${name(land)}` : `Nächste Ferien in ${name(land)}: ${FERIEN_NAMES[nx.kind]}`) : 'Schuljahr beendet'}</div>
+    <div class="answer" data-out="count">{nx ? (nx.running ? `bis ${fmt(nx.range.to)}` : `noch ${nx.daysUntil} Tage`) : '–'}</div>
+    <div class="answer-sub" data-out="sub">{nx ? `${fmt(nx.range.from)} bis ${fmt(nx.range.to)} · ${rangeDays(nx.range)} Tage` : ''}</div>
+    <div class="table-wrap" style="margin-top:12px">
+      <table class="data-table">
+        <thead><tr><th scope="col">Ferien {SCHOOL_YEAR}</th><th scope="col">Erster Ferientag</th><th scope="col">Letzter Ferientag</th><th scope="col">Tage</th></tr></thead>
+        <tbody data-out="rows">{rows(land).flatMap(({ k, list }) => list.length ? list.map((r) => <tr><td>{FERIEN_NAMES[k]}{r.unterrichtsfrei && '¹'}</td><td>{fmt(r.from)}</td><td>{fmt(r.to)}</td><td>{rangeDays(r)}</td></tr>) : [<tr><td>{FERIEN_NAMES[k]}</td><td colspan="3">keine</td></tr>])}</tbody>
+      </table>
+    </div>
+    <p class="small muted" data-out="mov">{movableDays(land) ? `Dazu kommen ${movableDays(land)} bewegliche Ferientage, die jede Schule selbst festlegt. ` : ''}¹ Von der KMK als schul- bzw. unterrichtsfreier Tag ausgewiesen.</p>
+  </div>
+  <div class="table-wrap section">
+    <h2 class="tool-h" style="margin-bottom:10px">Schulferien {SCHOOL_YEAR} in allen Bundesländern</h2>
+    <table class="data-table">
+      <thead><tr><th scope="col">Bundesland</th>{FERIEN_KINDS.map((k) => <th scope="col">{FERIEN_NAMES[k].replace('-/Frühjahrsferien', '/Frühjahr')}</th>)}</tr></thead>
+      <tbody>{lands.map((c) => <tr><td>{name(c)}</td>{FERIEN_KINDS.map((k) => <td>{cell(ferienFor(c)[k])}</td>)}</tr>)}</tbody>
+    </table>
+    <p class="small muted">Herbst- und Weihnachtsferien 2026, alle übrigen 2027. Quelle: <a href={FERIEN_SOURCE.url} rel="noopener" target="_blank">{FERIEN_SOURCE.label}</a>, Stand {FERIEN_SOURCE.stand.split('-').reverse().join('.')}. Auf einigen Inseln gelten Sonderregelungen.</p>
+  </div>
+</section>
+<script>
+  import { getQuery, setQuery, trackCalculate } from '../../scripts/client';
+  type R = { from: string; to: string; unterrichtsfrei?: boolean };
+  const root = document.querySelector<HTMLElement>('[data-ferien]');
+  if (root) {
+    const L = JSON.parse(root.dataset.lands!) as Record<string, { name: string; f: Record<string, R[]>; mov: number }>;
+    const N = JSON.parse(root.dataset.names!) as Record<string, string>;
+    const KINDS = ['herbst', 'weihnachten', 'winter', 'ostern', 'pfingsten', 'sommer'];
+    const sel = root.querySelector<HTMLSelectElement>('[data-in="land"]')!;
+    const out = (k: string) => root.querySelector<HTMLElement>(`[data-out="${k}"]`)!;
+    const WD = ['So', 'Mo', 'Di', 'Mi', 'Do', 'Fr', 'Sa'];
+    const day = (iso: string) => Date.UTC(+iso.slice(0, 4), +iso.slice(5, 7) - 1, +iso.slice(8, 10));
+    const fmt = (iso: string) => `${WD[new Date(day(iso)).getUTCDay()]}, ${iso.slice(8, 10)}.${iso.slice(5, 7)}.${iso.slice(0, 4)}`;
+    const len = (r: R) => Math.round((day(r.to) - day(r.from)) / 864e5) + 1;
+    const q = getQuery();
+    if (q.get('land') && L[q.get('land')!]) sel.value = q.get('land')!;
+    function render() {
+      const c = sel.value, x = L[c];
+      const now = new Date(); const t = Date.UTC(now.getFullYear(), now.getMonth(), now.getDate());
+      const all = KINDS.flatMap((k) => x.f[k].filter((r) => !r.unterrichtsfrei && len(r) > 1).map((r) => ({ k, r }))).sort((a, b) => a.r.from.localeCompare(b.r.from));
+      const nx = all.find((e) => day(e.r.to) >= t);
+      if (nx) {
+        const running = day(nx.r.from) <= t;
+        out('label').textContent = running ? `Jetzt: ${N[nx.k]} in ${x.name}` : `Nächste Ferien in ${x.name}: ${N[nx.k]}`;
+        out('count').textContent = running ? `bis ${fmt(nx.r.to)}` : `noch ${Math.round((day(nx.r.from) - t) / 864e5)} Tage`;
+        out('sub').textContent = `${fmt(nx.r.from)} bis ${fmt(nx.r.to)} · ${len(nx.r)} Tage`;
+      } else { out('label').textContent = 'Schuljahr beendet'; out('count').textContent = '–'; out('sub').textContent = ''; }
+      out('rows').innerHTML = KINDS.flatMap((k) => x.f[k].length ? x.f[k].map((r) => `<tr><td>${N[k]}${r.unterrichtsfrei ? '¹' : ''}</td><td>${fmt(r.from)}</td><td>${fmt(r.to)}</td><td>${len(r)}</td></tr>`) : [`<tr><td>${N[k]}</td><td colspan="3">keine</td></tr>`]).join('');
+      out('mov').textContent = (x.mov ? `Dazu kommen ${x.mov} bewegliche Ferientage, die jede Schule selbst festlegt. ` : '') + '¹ Von der KMK als schul- bzw. unterrichtsfreier Tag ausgewiesen.';
+    }
+    sel.addEventListener('change', () => { render(); setQuery({ land: sel.value }); trackCalculate('ferien'); });
+    render();
+  }
+</script>

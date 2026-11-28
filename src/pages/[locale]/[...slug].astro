@@ -6,6 +6,7 @@ import { TOOLS, REGIONS, CATEGORIES, PAGES, type CategoryId, type PageId } from 
 import { toolEntries, regionEntries, articleEntries, entryLocale } from '../../lib/registry';
 import ToolPage from '../../components/pages/ToolPage.astro';
 import RegionPage from '../../components/pages/RegionPage.astro';
+import FerienRegionPage from '../../components/pages/FerienRegionPage.astro';
 import ArticlePage from '../../components/pages/ArticlePage.astro';
 import CategoryPage from '../../components/pages/CategoryPage.astro';
 import LocalePage from '../../components/pages/LocalePage.astro';
@@ -46,7 +47,7 @@ const locale = Astro.params.locale as LocaleCode;
 const p = Astro.props as P;
 ---
 {p.kind === 'tool' && <ToolPage entry={p.entry} />}
-{p.kind === 'region' && <RegionPage entry={p.entry} />}
+{p.kind === 'region' && (p.entry.data.tool === 'ferien' ? <FerienRegionPage entry={p.entry} /> : <RegionPage entry={p.entry} />)}
 {p.kind === 'article' && <ArticlePage entry={p.entry} />}
 {p.kind === 'category' && <CategoryPage locale={locale} category={p.category} />}
 {p.kind === 'page' && <LocalePage locale={locale} page={p.page} />}

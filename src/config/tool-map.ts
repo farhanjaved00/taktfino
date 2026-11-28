@@ -4,7 +4,7 @@
  */
 import type { LocaleCode } from './locales';
 
-export type ToolId = 'worktime' | 'hours' | 'workdays' | 'wage' | 'overtime' | 'days' | 'age' | 'week' | 'minutes' | 'timesheet' | 'notice' | 'surcharge' | 'maternity' | 'parental' | 'vacation'
+export type ToolId = 'worktime' | 'hours' | 'workdays' | 'wage' | 'overtime' | 'days' | 'age' | 'week' | 'minutes' | 'timesheet' | 'notice' | 'surcharge' | 'maternity' | 'parental' | 'vacation' | 'ferien'
   // country tools (one language each)
   | 'aguinaldo' | 'prima' | 'finiquito' | 'rescisao' | 'decimo' | 'ferias' | 'fgts' | 'noturno' | 'vakantiegeld';
 export type CategoryId = 'work' | 'pay' | 'dates';
@@ -54,6 +54,7 @@ export const TOOLS: ToolDef[] = [
   // 🇳🇱 Netherlands – src/tools/nl-labor.ts
   { id: 'vakantiegeld', category: 'pay', priority: 'money', icon: 'pct', locales: ['nl'], slug: { nl: 'vakantiegeld-berekenen' } },
   { id: 'noturno', category: 'pay', priority: 'money', icon: 'clock', locales: ['pt-br'], slug: { 'pt-br': 'calculadora-adicional-noturno' } },
+  { id: 'ferien', category: 'dates', priority: 'money', icon: 'cal', slug: { de: 'schulferien' } },
   { id: 'days', category: 'dates', priority: 'supporting', icon: 'cal', slug: { de: 'tage-rechner', es: 'calculadora-de-dias', 'pt-br': 'calculadora-de-dias', en: 'days-calculator', nl: 'dagen-berekenen', fr: 'calcul-jours-entre-deux-dates', pl: 'kalkulator-dni', it: 'calcolo-giorni-tra-due-date' } },
   { id: 'week', category: 'dates', priority: 'supporting', icon: 'cal', slug: { de: 'kalenderwoche', es: 'semana-del-ano', 'pt-br': 'semana-do-ano', en: 'week-number', nl: 'weeknummer', fr: 'numero-de-semaine', pl: 'tydzien-roku', it: 'numero-settimana' } },
   { id: 'age', category: 'dates', priority: 'supporting', icon: 'cake', slug: { de: 'alter-berechnen', es: 'calculadora-de-edad', 'pt-br': 'calcular-idade', en: 'age-calculator', nl: 'leeftijd-berekenen', fr: 'calcul-age', pl: 'kalkulator-wieku', it: 'calcolo-eta' } },
@@ -62,7 +63,7 @@ export const TOOLS: ToolDef[] = [
 export const UNIVERSAL: ToolId[] = ['hours', 'minutes', 'days', 'age', 'week', 'wage', 'overtime', 'timesheet'];
 /** Tools offered in a language (menus, home, footer, related links) */
 export const toolsFor = (locale: LocaleCode) => TOOLS.filter((t) => (t.locales ? t.locales.includes(locale) : locale === 'de' || UNIVERSAL.includes(t.id)));
-export const TOOL_IDS = ['worktime', 'hours', 'workdays', 'wage', 'overtime', 'days', 'age', 'week', 'minutes', 'timesheet', 'notice', 'surcharge', 'maternity', 'parental', 'vacation', 'aguinaldo', 'prima', 'finiquito', 'rescisao', 'decimo', 'ferias', 'fgts', 'noturno', 'vakantiegeld'] as const satisfies readonly ToolId[];
+export const TOOL_IDS = ['worktime', 'hours', 'workdays', 'wage', 'overtime', 'days', 'age', 'week', 'minutes', 'timesheet', 'notice', 'surcharge', 'maternity', 'parental', 'vacation', 'ferien', 'aguinaldo', 'prima', 'finiquito', 'rescisao', 'decimo', 'ferias', 'fgts', 'noturno', 'vakantiegeld'] as const satisfies readonly ToolId[];
 export const getTool = (id: ToolId) => TOOLS.find((t) => t.id === id)!;
 export const toolPath = (id: ToolId, locale: LocaleCode) => `/${locale}/${getTool(id).slug[locale]!}/`;
 export const categoryPath = (id: CategoryId, locale: LocaleCode) => `/${locale}/${CATEGORIES[id][locale]}/`;

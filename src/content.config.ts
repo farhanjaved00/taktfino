@@ -53,7 +53,7 @@ const articles = defineCollection({
 const regions = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/regions' }),
   schema: z.object({
-    tool: z.literal('workdays'),
+    tool: z.enum(['workdays', 'ferien']),
     region: z.string(),
     ...seo,
     h1: z.string(),
