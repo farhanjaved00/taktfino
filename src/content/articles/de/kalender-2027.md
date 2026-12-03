@@ -7,10 +7,9 @@ category: dates
 tool: week
 translationKey: kalender-2027
 date: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-03
 author: author
-reviewer: reviewer
-reviewed: false
+reviewed: true
 faq:
   - q: "Wie viele Kalenderwochen hat 2027?"
     a: "Das Jahr 2027 hat exakt 52 Kalenderwochen nach ISO-Norm."
@@ -48,7 +47,7 @@ Das Jahr 2027 beginnt am Freitag, den 1. Januar, und endet am Freitag, den 31. D
 
 In Deutschland gibt es 2027 neun bundesweite Feiertage. Hinzu kommen viele weitere, die nur in bestimmten Bundesländern gelten. Für Brandenburg zählen beispielsweise Ostersonntag und Pfingstsonntag zusätzlich als Feiertage, wodurch dort 12 Feiertage erreicht werden. In Bayern, Baden-Württemberg und dem Saarland sind es ebenfalls je 12, in Hamburg, Bremen, Niedersachsen und Schleswig-Holstein aber nur 10.
 
-In Österreich sind 13 bundesweite Feiertage geregelt. Karfreitag ist dort seit 2019 kein allgemeiner Feiertag. In der Schweiz ist am 1. August mit der Bundesfeier nur ein Tag eidgenössisch gesetzlich, alle anderen Feiertage legt jeder Kanton individuell fest.
+In Österreich sind 13 bundesweite Feiertage geregelt. In der Schweiz ist am 1. August mit der Bundesfeier nur ein Tag eidgenössisch gesetzlich, alle anderen Feiertage legt jeder Kanton individuell fest.
 
 Tabelle: Wichtige Feiertage und deren Wochentage 2027 – Deutschland (bundesweit)
 
