@@ -212,7 +212,7 @@ export function arithmeticErrors(line: string): string[] {
 export function checkFacts(body: string, brief: { keyword: string; title: string }): string[] {
   const years = yearsOf(`${brief.keyword} ${brief.title}`);
   const single = years.length === 1 ? years[0] : undefined;
-  const issues: string[] = [];
+  const issues: string[] = [...tableSumErrors(body)];
   const hol = new Map(years.map((y) => [y, deHolidays(y)]));
   const spec = new Map(years.map((y) => [y, specialDays(y)]));
   const allNames = [...new Set([...[...hol.values()].flat().flatMap(namesOf), ...[...spec.values()].flat().flatMap((d) => [d.name, ...d.aliases])])].sort((a, b) => b.length - a.length);
@@ -311,6 +311,38 @@ export function checkFacts(body: string, brief: { keyword: string; title: string
       issues.push(`Platzhalter in Tabelle statt Wert – „${short}“`);
   }
   return [...new Set(issues)];
+}
+
+const NUM_CELL = /^[+−-]?\d{1,3}(?:\.\d{3})+(?:,\d+)?$|^[+−-]?\d+(?:,\d+)?$/;
+/** A "Summe"/"Gesamt" row must equal the sum of the rows above it, column by column (only columns where every
+ *  row holds a plain number, so cells with units or text are never judged). */
+export function tableSumErrors(body: string): string[] {
+  const out: string[] = [];
+  let rows: string[][] = [];
+  const flush = () => {
+    const sumIdx = rows.findIndex((r, i) => i > 1 && /^(summe|gesamt|insgesamt)\b/i.test(r[0] ?? ''));
+    if (sumIdx > 1) {
+      const data = rows.slice(1, sumIdx);
+      for (let c = 1; c < rows[0].length; c++) {
+        const target = rows[sumIdx][c] ?? '';
+        const vals = data.map((r) => (r[c] ?? '').replace(/−/g, '-'));
+        if (!NUM_CELL.test(target) || !vals.every((v) => NUM_CELL.test(v))) continue;
+        const total = vals.reduce((a, v) => a + deNum(v), 0);
+        const dec = (target.split(',')[1] ?? '').length;
+        if (Math.abs(total - deNum(target)) > 0.5 * 10 ** -dec + 1e-9)
+          out.push(`Summe falsch in Spalte „${rows[0][c]}“: die Zeilen ergeben ${total.toFixed(dec).replace('.', ',')}, nicht ${target}`);
+      }
+    }
+    rows = [];
+  };
+  for (const raw of body.split('\n')) {
+    const line = raw.trim();
+    if (!line.startsWith('|')) { flush(); continue; }
+    if (/^\|[\s:|-]+\|$/.test(line)) continue;
+    rows.push(line.split('|').slice(1, -1).map((c) => c.replace(/\*/g, '').trim()));
+  }
+  flush();
+  return out;
 }
 
 /** Keywords pasted in verbatim instead of written naturally ("(brückentage 2027 nrw)", 'urlaub 2027 planen …'). */

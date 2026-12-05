@@ -7,7 +7,7 @@ category: dates
 tool: week
 translationKey: kalender-2027
 date: 2026-11-30
-updated: 2026-12-03
+updated: 2026-12-05
 author: author
 reviewed: true
 faq:
@@ -20,13 +20,13 @@ faq:
   - q: "Wie werden die Feiertage in Österreich und der Schweiz festgelegt?"
     a: "In Österreich gelten 13 bundesweite Feiertage, in der Schweiz bestimmt jeder Kanton außer dem Nationalfeiertag am 1.8. selbst über die Feiertage."
 ---
-Kalender 2027 zählt 365 Tage und exakt 52 Kalenderwochen, das Jahr startet an einem Freitag. Eine interaktive [Kalenderwochen-Übersicht finden Sie im Kalenderwochen-Rechner](/de/kalenderwoche/), dort können Sie für jede Woche die passenden Daten ablesen.
+Kalender 2027 zählt 365 Tage und exakt 52 Kalenderwochen. Das Jahr beginnt an einem Freitag und endet an einem Freitag. Die folgende Übersicht zeigt Kalenderwochen, Feiertage und mögliche Brückentage. Die Kalenderwoche für ein beliebiges Datum finden Sie im [Kalenderwochen-Rechner](/de/kalenderwoche/).
 
 ## Kalender 2027 mit Kalenderwochen
 
 Das Jahr 2027 beginnt am Freitag, den 1. Januar, und endet am Freitag, den 31. Dezember. Die ISO-Wochennummerierung ist in Deutschland, Österreich und der Schweiz üblich: Die erste Kalenderwoche des Jahres enthält immer mindestens vier Tage des neuen Jahres. Daraus ergibt sich für 2027 exakt 52 Kalenderwochen. 
 
-**Beispiel:** Die 13. Kalenderwoche in 2027 beginnt am Montag, den 22. März, und endet am Sonntag, den 28. März. Nutzen Sie unseren [Kalenderwochen-Rechner](/de/kalenderwoche/), um für beliebige Daten die Kalenderwoche schnell zu berechnen.
+**Beispiel:** Die 13. Kalenderwoche in 2027 beginnt am Montag, den 22. März, und endet am Sonntag, den 28. März. Für beliebige Daten lässt sich die Kalenderwoche ebenso schnell bestimmen.
 
 | Monat      | Erster Tag | Anzahl Tage | Tage der Woche (Start–Ende)          |
 |------------|------------|:-----------|---------------------------------------|
@@ -47,9 +47,9 @@ Das Jahr 2027 beginnt am Freitag, den 1. Januar, und endet am Freitag, den 31. D
 
 In Deutschland gibt es 2027 neun bundesweite Feiertage. Hinzu kommen viele weitere, die nur in bestimmten Bundesländern gelten. Für Brandenburg zählen beispielsweise Ostersonntag und Pfingstsonntag zusätzlich als Feiertage, wodurch dort 12 Feiertage erreicht werden. In Bayern, Baden-Württemberg und dem Saarland sind es ebenfalls je 12, in Hamburg, Bremen, Niedersachsen und Schleswig-Holstein aber nur 10.
 
-In Österreich sind 13 bundesweite Feiertage geregelt. In der Schweiz ist am 1. August mit der Bundesfeier nur ein Tag eidgenössisch gesetzlich, alle anderen Feiertage legt jeder Kanton individuell fest.
+In Österreich sind 13 bundesweite Feiertage geregelt. In der Schweiz ist nur der 1. August (Bundesfeier) ein bundesweiter Feiertag; alle anderen legt jeder Kanton individuell fest.
 
-Tabelle: Wichtige Feiertage und deren Wochentage 2027 – Deutschland (bundesweit)
+Die neun bundesweiten Feiertage 2027 mit Wochentag:
 
 | Feiertag                 | Datum      | Wochentag  |
 |--------------------------|------------|------------|
@@ -65,7 +65,7 @@ Tabelle: Wichtige Feiertage und deren Wochentage 2027 – Deutschland (bundeswei
 
 Für Österreich und die Schweiz unterscheiden sich Feiertagsregelungen nach Bundesland beziehungsweise Kanton erheblich. Beispiel: Im Kanton Zürich haben Sie am 1.1., 2.1., 26.3., 29.3., 1.5., 6.5., 17.5., 1.8., 25.12. und 26.12. frei.
 
-## Ferien, Brückentage und lange Wochenenden
+## Brückentage und lange Wochenenden
 
 Gerade in Jahren wie 2027 lohnt sich der Blick auf Brückentage. Da mehrere Feiertage auf ein Wochenende fallen, gibt es weniger lange Wochenenden als in manch anderem Jahr. Dennoch können Arbeitnehmer mit etwas Planung einige freie Zeiträume optimal nutzen.
 
@@ -76,7 +76,7 @@ Im Folgenden sind die wichtigsten freien Zeiträume für eine Fünf-Tage-Woche g
 | Anlass                  | Zeitraum                 | Erforderliche Urlaubstage | Gesamtdauer (Tage) |
 |-------------------------|-------------------------|--------------------------|--------------------|
 | Neujahr                 | 01.01.–03.01.2027       | 0                        | 3                  |
-| Heilige Drei Könige     | 06.01.2027              | 0                        | 1                  |
+| Heilige Drei Könige (BW, BY, ST)| 06.01.2027      | 0                        | 1                  |
 | Internationaler Frauentag (BE, MV)| 06.03.–08.03.2027 | 0                    | 3                  |
 | Karfreitag & Ostermontag| 26.03.–29.03.2027       | 0                        | 4                  |
 | Christi Himmelfahrt     | 06.05.2027              | 0                        | 1                  |
@@ -85,7 +85,7 @@ Im Folgenden sind die wichtigsten freien Zeiträume für eine Fünf-Tage-Woche g
 | Fronleichnam (teilweise)| 27.05.2027              | 0                        | 1                  |
 | Fronleichnam + Brückentag (teilweise)| 27.05.–30.05.2027 | 1                   | 4                  |
 | Weltkindertag (TH)      | 18.09.–20.09.2027       | 0                        | 3                  |
-| Allerheiligen           | 30.10.–01.11.2027       | 0                        | 3                  |
+| Allerheiligen (BW, BY, NW, RP, SL)| 30.10.–01.11.2027 | 0                  | 3                  |
 | Buß- und Bettag (SN)    | 17.11.2027              | 0                        | 1                  |
 
 Besonders attraktiv sind die Lagen um Ostern (26. bis 29. März) und um Christi Himmelfahrt (6. bis 9. Mai mit Brückentag). Andere Feiertage wie Tag der Deutschen Einheit oder Weihnachten fallen auf ein Wochenende und bringen 2027 für Arbeitnehmer keinen zusätzlichen freien Tag.

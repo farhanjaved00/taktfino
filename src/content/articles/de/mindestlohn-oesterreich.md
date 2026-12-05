@@ -1,13 +1,13 @@
 ---
 title: "Mindestlohn Österreich: Kollektivvertrag erklärt"
-description: "So funktioniert der Mindestlohn in Österreich per Kollektivvertrag – inkl. detaillierter Beispielrechnung und Ländervergleich."
+description: "So funktioniert die Lohnuntergrenze in Österreich per Kollektivvertrag – mit Rechenweg für den Stundenlohn und Ländervergleich."
 keyword: "mindestlohn österreich"
 secondary: ["mindestlohn österreich 2026","österreich mindestlohn"]
 category: pay
 tool: wage
 translationKey: mindestlohn-oesterreich
 date: 2026-12-03
-updated: 2026-12-04
+updated: 2026-12-05
 author: author
 reviewed: true
 faq:
@@ -16,72 +16,56 @@ faq:
   - q: "Wer hilft bei Fragen zum Kollektivvertrag?"
     a: "Detaillierte Auskünfte erhalten Sie beim Arbeitgeber, Betriebsrat, bei Gewerkschaft oder Arbeiterkammer."
   - q: "Wie unterscheidet sich die Mindestlohnregelung in Österreich und Deutschland?"
-    a: "In Deutschland gilt ab 2026 ein gesetzlicher Mindestlohn, in Österreich bestimmen allein Kollektivverträge die Lohnuntergrenze."
-  - q: "Wie hoch ist der Mindeststundenlohn typischerweise in Österreich?"
-    a: "Je nach Branche und Vertrag liegen die Mindeststundenlöhne (z. B. 2026) häufig zwischen 11 € und 13 € brutto."
+    a: "In Deutschland gilt ab 2026 ein gesetzlicher Mindestlohn von 13,90 € pro Stunde, ab 2027 von 14,60 €. In Österreich bestimmen allein Kollektivverträge die Lohnuntergrenze."
+  - q: "Wie hoch ist der Mindeststundenlohn in Österreich?"
+    a: "Das lässt sich nicht pauschal beziffern. Die Werte stehen im Kollektivvertrag der jeweiligen Branche und Einstufung. Den passenden Vertrag finden Sie über Arbeitgeber oder Arbeiterkammer."
 ---
-In Österreich existiert kein gesetzlicher Mindestlohn. Die Mindestlöhne werden durch branchenspezifische Kollektivverträge festgelegt, und Sie können den individuellen Wert mit dem [Stundenlohnrechner](/de/stundenlohnrechner/) berechnen.
+In Österreich gibt es keinen gesetzlichen Mindestlohn. Die Lohnuntergrenzen legen branchenspezifische Kollektivverträge fest. Dieser Artikel erklärt, wie diese Verträge funktionieren, wie Sie den Stundenlohn aus einem Monatsgehalt berechnen und wie Österreich im Vergleich zu Deutschland dasteht. Den eigenen Stundenlohn berechnen Sie direkt im [Stundenlohnrechner](/de/stundenlohnrechner/).
 
 ## Kein gesetzlicher Mindestlohn in Österreich
 
-Während in Deutschland ein gesetzlicher Mindestlohn gilt (ab 1. Januar 2026 sind es 13,90 € pro Stunde, ab 1. Januar 2027 sogar 14,60 €), fehlt in Österreich eine einheitliche gesetzliche Regelung. Grundlage für Lohnuntergrenzen sind Verhandlungen zwischen Arbeitgeberverbänden und Gewerkschaften innerhalb einzelner Branchen. Einen branchenübergreifenden gesetzlichen Mindestlohn gibt es nicht. Für Österreich können Löhne abhängig von Branche, Tarifvertrag und Qualifikation variieren. Spezifische Branchen können eigene Vereinbarungen oder gesetzliche Vorgaben haben.
+Anders als in Deutschland gibt es in Österreich keine gesetzliche Lohnuntergrenze für alle Beschäftigten. In Deutschland gilt ein gesetzlicher Mindestlohn: ab 1. Januar 2026 sind es 13,90 € pro Stunde, ab 1. Januar 2027 sind es 14,60 €.
 
-Auch in der Schweiz gibt es keinen landesweiten gesetzlichen Mindestlohn: Einige Kantone und Berufszweige greifen auf kantonale Vorgaben oder Gesamtarbeitsverträge zurück, jedoch ohne eine allgemeine, landesweite Untergrenze.
+Auch in der Schweiz gibt es keinen landesweiten Mindestlohn. Einzelne Kantone wie Genf oder Neuenburg haben eigene Regeln.
 
 ## Die Rolle der Kollektivverträge
 
-Die allermeisten Arbeitsverhältnisse in Österreich fallen unter einen Kollektivvertrag. Diese Verträge regeln nicht nur Mindestlöhne, sondern auch Einstiegsgehälter, Lohnsteigerungen, Arbeitszeitmodelle und vieles mehr. Es gibt zahlreiche Verträge, z. B. für den Einzelhandel, die Metallindustrie oder das Hotel- und Gastgewerbe. Die Lohnhöhe kann dabei je Branche, Beruf, Qualifikation und Berufserfahrung schwanken. Die Werte werden im Rahmen von Tarifverhandlungen regelmäßig neu festgelegt.
+Viele Arbeitsverhältnisse in Österreich fallen unter einen Kollektivvertrag. Er wird zwischen Arbeitgeberverbänden und Gewerkschaften ausgehandelt und gilt jeweils für eine Branche, etwa für den Handel, die Metallindustrie oder das Gastgewerbe. Neben Mindestwerten für Gehälter regelt er je nach Vertrag auch Einstufungen, Arbeitszeit und Zulagen.
 
-Beispiel: Ein Arbeitnehmer im Einzelhandel kann einen anderen Mindestlohn erhalten als jemand in der Metallbranche, wobei die entscheidenden Konditionen im für das jeweilige Arbeitsverhältnis gültigen Kollektivvertrag zu finden sind. Umstände wie Einstufung, Berufsjahre und Qualifikation spielen ebenfalls eine Rolle.
+Welcher Kollektivvertrag gilt, richtet sich nach der Branche des Arbeitgebers. Die konkrete Gehaltsstufe hängt von Beruf, Qualifikation und Berufserfahrung ab. Die Werte werden in Tarifverhandlungen regelmäßig neu festgelegt, deshalb sollten Sie immer die aktuelle Fassung prüfen.
 
-## Beispielrechnung: Brutto-Stundenlohn nach Kollektivvertrag
+## So berechnen Sie den Stundenlohn aus dem Monatsgehalt
 
-Stellen Sie sich vor, Sie arbeiten im Jahr 2026 im Wiener Einzelhandel. Der monatliche Bruttolohn laut Kollektivvertrag beträgt 1.950 € auf Basis von 38,5 Wochenstunden. Im Jahr 2026 gibt es 53 Kalenderwochen, was sich auch auf die Jahresarbeitszeit auswirkt. Folgende Schritte führen zur Berechnung des Stundenlohns:
+Die Umrechnung erfolgt über die durchschnittlichen Monatsstunden. Ein Jahr hat im Schnitt 52 Wochen, verteilt auf 12 Monate. Daraus ergibt sich:
 
-- Wochenarbeitszeit: 38,5 Stunden
-- Anzahl der Kalenderwochen 2026: 53
-- Jährliche Arbeitsstunden: 38,5 × 53 = 2.040,5 Stunden
-- Monatliche durchschnittliche Arbeitszeit: 2.040,5 h / 12 ≈ 170 Stunden
-- Brutto-Stundenlohn: 1.950 € / 170 h ≈ **11,47 € brutto pro Stunde**
+- Monatsstunden = Wochenstunden × 52 ÷ 12
+- Stundenlohn = Bruttomonatsgehalt ÷ Monatsstunden
 
-### Beispielhafte Branchenübersicht
+**Rechenbeispiel** (frei gewählte Zahlen, kein Kollektivvertragswert): Ein Bruttomonatsgehalt von 2.000 € bei 38,5 Wochenstunden.
 
-| Branche          | Monatlicher Bruttolohn¹ | Wochenstunden | Durchschnittlicher Stundenlohn |
-|------------------|------------------------|---------------|-------------------------------|
-| Einzelhandel     | 1.950 €                | 38,5          | 11,47 €                      |
-| Metallindustrie  | 2.200 €                | 38,5          | 12,94 €                      |
-| Hotel/Gastgewerbe| 1.850 €                | 40            | 11,56 €                      |
+- Monatsstunden: 38,5 × 52 ÷ 12 = 166,83 Stunden
+- Stundenlohn: 2.000 ÷ 166,83 ≈ 11,99 € brutto pro Stunde
 
-¹Beispielwerte; tatsächliche Löhne je Vertrag und Einstufung unterschiedlich. Grundlage: 53 Wochen (2026).
+| Eingabe                       | Wert          |
+|-------------------------------|---------------|
+| Bruttomonatsgehalt            | 2.000 €       |
+| Wochenarbeitszeit             | 38,5 Stunden  |
+| Monatsstunden (38,5 × 52 ÷ 12)| 166,83        |
+| Stundenlohn brutto            | 11,99 €       |
 
-## Beispiel mit Kalenderdaten: Wenn Sie 2026 im Einzelhandel mit 38,5 Wochenstunden arbeiten
+Viele Kollektivverträge sehen zusätzlich Sonderzahlungen vor. Diese sind im Monatsgehalt oft nicht enthalten. Wenn Sie den Stundenlohn exakt vergleichen wollen, rechnen Sie sie entsprechend ein. Ihre eigenen Werte geben Sie im [Stundenlohnrechner](/de/stundenlohnrechner/) ein.
 
-Im Jahr 2026 gibt es 365 Tage und beginnt mit einem Donnerstag. Die Wochenstunden werden – wie im Kollektivvertrag vorgesehen – multipliziert mit den 53 Wochen:
+## Vergleich Österreich, Deutschland und Schweiz
 
-| Eingabe              | Wert           |
-|----------------------|---------------|
-| Monatsgehalt         | 1.950 €       |
-| Wochenarbeitszeit    | 38,5 Stunden  |
-| Jahr                 | 2026          |
-| Arbeitswochen        | 53            |
-| Monatsarbeitszeit    | ~170 Stunden  |
-| Ergebnis             | 11,47 €       |
+| Land               | Gesetzliche Lohnuntergrenze          | Regelung                                |
+|--------------------|--------------------------------------|-----------------------------------------|
+| Deutschland 2026   | 13,90 € pro Stunde                   | bundesweit für alle Beschäftigten       |
+| Deutschland 2027   | 14,60 € pro Stunde                   | bundesweit für alle Beschäftigten       |
+| Österreich         | keine                                | Kollektivverträge je Branche            |
+| Schweiz            | kein nationaler Mindestlohn          | einzelne Kantone mit eigenen Regeln     |
 
-Sie können Ihre eigenen Werte in den [Stundenlohnrechner](/de/stundenlohnrechner/) eingeben und so den individuellen Stundenlohn für Ihr Arbeitsverhältnis erhalten.
-
-## Vergleich Österreich, Deutschland und Schweiz 2026/2027
-
-Deutschland schreibt einen bundesweit einheitlichen Mindestlohn vor: 2026 sind dies 13,90 € pro Stunde, ab 2027 steigt die Grenze auf 14,60 € pro Stunde. In Österreich und in der Schweiz gelten solche gesamtstaatlichen Vorschriften nicht.
-
-In Österreich werden Mindeststundenlöhne durch Kollektivverträge auf Branchenebene geregelt und können unter dem offiziellen Mindestlohn in Deutschland liegen. Die Schweiz kennt keine gesamtschweizerische Untergrenze, sodass je nach Kanton, Branche oder Gesamtarbeitsvertrag unterschiedliche Vorgaben existieren.
-
-| Jahr    | Gesetzlicher Mindestlohn Deutschland | Mindestlohn nach Kollektivvertrag Österreich* | Mindestlohn in der Schweiz*           |
-|---------|-------------------------------------|-----------------------------------------------|---------------------------------------|
-| 2026    | 13,90 € pro Stunde                  | branchenspezifisch, z. B. ca. 11–13 €         | je nach Kanton / Vertrag              |
-| 2027    | 14,60 € pro Stunde                  | branchenspezifisch, abhängig vom Vertrag      | je nach Kanton / Vertrag              |
-
-*Beispielwerte – tatsächliche Mindestlöhne richten sich nach Vertrag, Branche und Region.
+Eine einheitliche Zahl für Österreich gibt es deshalb nicht. Die Lohnuntergrenze hängt vom jeweiligen Kollektivvertrag ab.
 
 ## Zusammenfassung
 
-In Österreich gibt es nach wie vor keinen allgemeinen gesetzlichen Mindestlohn. Lohnuntergrenzen entstehen aus Tarifverhandlungen für jede Branche und Berufsgruppe separat und können – wie das Beispiel aus dem Einzelhandel zeigt – bei etwa 11–13 € brutto je Stunde liegen (2026, je nach Vertrag und Einstufung). In Deutschland liegt der verpflichtende Mindestlohn ab 2026 mit 13,90 € darüber, 2027 dann bei 14,60 €. In der Schweiz werden Mindestlöhne ebenfalls branchen- oder kantonsweise geregelt, ohne verbindliche landesweite Vorgabe. Prüfen Sie Ihre persönlichen Werte und vergleichen Sie einfach mit dem [Stundenlohnrechner](/de/stundenlohnrechner/).
+In Österreich gibt es keinen allgemeinen gesetzlichen Mindestlohn. Die Lohnuntergrenze steht im Kollektivvertrag Ihrer Branche. Den Stundenlohn ermitteln Sie aus dem Monatsgehalt: Gehalt ÷ (Wochenstunden × 52 ÷ 12). In Deutschland gilt dagegen ab 2026 eine gesetzliche Untergrenze von 13,90 €, ab 2027 von 14,60 € pro Stunde. Prüfen Sie Ihren Wert mit dem [Stundenlohnrechner](/de/stundenlohnrechner/).

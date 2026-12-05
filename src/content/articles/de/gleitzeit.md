@@ -7,7 +7,7 @@ category: work
 tool: worktime
 translationKey: gleitzeit
 date: 2026-12-04
-updated: 2026-12-04
+updated: 2026-12-05
 author: author
 reviewed: true
 faq:
@@ -16,44 +16,36 @@ faq:
   - q: "Darf ich bei Gleitzeit früher gehen?"
     a: "Sie dürfen im Rahmen der Gleitzeitregelung früher gehen, wenn Sie die vorgeschriebene Kernzeit und die vereinbarten Sollstunden einhalten. Überstunden oder Minusstunden werden auf dem Gleitzeitkonto erfasst."
   - q: "Was passiert mit Gleitzeitstunden bei Kündigung?"
-    a: "Plus- oder Minusstunden auf dem Gleitzeitkonto werden spätestens mit dem Ausscheiden verrechnet. Häufig werden Überstunden ausbezahlt, ein bestehendes Zeitminus kann mit dem letzten Lohn verrechnet werden, wenn das arbeitsvertraglich vereinbart ist."
+    a: "Was mit Plus- und Minusstunden beim Ausscheiden geschieht, hängt vom Arbeitsvertrag, von der Betriebsvereinbarung oder vom Tarifvertrag ab. Klären Sie das am besten vor der Kündigung. Bei Unklarheiten helfen Betriebsrat, Gewerkschaft oder Arbeiterkammer."
 ---
-Gleitzeit ist ein flexibles Arbeitszeitmodell, bei dem Arbeitnehmer die tägliche Arbeitszeit innerhalb eines von der Firma festgelegten Rahmens selbst bestimmen können. Die [Arbeitszeit berechnen Sie schnell mit dem Arbeitszeitrechner](/de/arbeitszeitrechner/) – hilfreich für den Überblick über geleistete Stunden oder Brutto-Lohn auch bei Gleitzeit.
+Gleitzeit ist ein flexibles Arbeitszeitmodell: Beschäftigte bestimmen Beginn und Ende der täglichen Arbeitszeit innerhalb eines vom Unternehmen festgelegten Rahmens selbst. Dieser Artikel erklärt Kernzeit, Gleitzeitkonto und die Pausenregeln, die auch bei Gleitzeit gelten. Wie viele Stunden an einem Tag zusammenkommen, rechnen Sie am schnellsten im [Arbeitszeitrechner](/de/arbeitszeitrechner/) nach.
 
 ## Was ist Gleitzeit
-Unter Gleitzeit versteht man die Möglichkeit, Beginn und Ende der täglichen Arbeitszeit innerhalb bestimmter Grenzen selbst zu wählen, solange die vereinbarte Stundenzahl innerhalb eines Zeitraums (zum Beispiel Woche oder Monat) erreicht wird. Die Gleitzeit Bedeutung liegt darin, private Termine und familiäre Verpflichtungen leichter mit dem Berufsalltag zu vereinbaren. Im Vergleich zur festen Arbeitszeit bietet dieses Modell also mehr Flexibilität und Eigenverantwortung.
+Unter Gleitzeit versteht man die Möglichkeit, Beginn und Ende der täglichen Arbeitszeit innerhalb bestimmter Grenzen selbst zu wählen, solange die vereinbarte Stundenzahl innerhalb eines Zeitraums (zum Beispiel Woche oder Monat) erreicht wird. Der Vorteil: Private Termine und familiäre Verpflichtungen lassen sich leichter mit dem Berufsalltag vereinbaren. Im Vergleich zur festen Arbeitszeit bietet dieses Modell mehr Flexibilität und Eigenverantwortung.
 
-**Gleitzeit Definition:** Gleitzeit bedeutet eine flexible Gestaltung der Arbeitszeit durch die Mitarbeitenden, sofern die Kernarbeitszeiten sowie die wöchentliche oder monatliche Stundenvorgabe eingehalten werden. In Deutschland, Österreich und der Schweiz gibt es keine einheitliche gesetzliche Regelung; die Bedingungen werden meist per Betriebsvereinbarung, Einzelarbeitsvertrag oder Kollektivvertrag (AT/CH) geregelt.
+**Definition:** Gleitzeit bedeutet eine flexible Gestaltung der Arbeitszeit durch die Mitarbeitenden, sofern die Kernarbeitszeiten sowie die wöchentliche oder monatliche Stundenvorgabe eingehalten werden. In Deutschland, Österreich und der Schweiz gibt es keine einheitliche gesetzliche Regelung; die Bedingungen werden meist per Betriebsvereinbarung, Einzelarbeitsvertrag oder Kollektivvertrag (AT) bzw. Gesamtarbeitsvertrag (CH) geregelt.
 
 ### Beispiel für Gleitzeit
-Angenommen, die Wochenarbeitszeit beträgt 40 Stunden. Wenn Ihre Firma als Rahmenarbeitszeit 06:00 bis 20:00 Uhr und eine tägliche Kernzeit 09:00 bis 15:00 Uhr festlegt, können Sie zum Beispiel arbeiten:
+Angenommen, die Wochenarbeitszeit beträgt 40 Stunden. Die Firma legt eine Rahmenarbeitszeit von 06:00 bis 20:00 Uhr und eine Kernzeit von 09:00 bis 15:00 Uhr fest. Jeder Arbeitstag hat 30 Minuten Pause. So kann eine Woche aussehen:
 
-- Montag: 07:30–16:00 (8,5 Stunden Sommer, inkl. Pause)
-- Dienstag: 09:00–17:15 (8 Stunden)
-- Mittwoch: 10:00–18:00 (8 Stunden)
-- Donnerstag: 08:45–15:45 (6,5 Stunden)
-- Freitag: 06:45–13:45 (6 Stunden)
+| Tag        | Arbeitszeit (Spanne) | Pause | Arbeitsstunden |
+|------------|----------------------|-------|----------------|
+| Montag     | 07:30–16:00          | 0,5   | 8,0            |
+| Dienstag   | 08:30–17:00          | 0,5   | 8,0            |
+| Mittwoch   | 09:00–17:30          | 0,5   | 8,0            |
+| Donnerstag | 08:00–16:30          | 0,5   | 8,0            |
+| Freitag    | 06:30–15:00          | 0,5   | 8,0            |
+| **Summe**  |                      |       | **40,0**       |
 
-Damit kommen Sie auf die erforderlichen 40 Stunden pro Woche. Fehlstunden oder Überstunden werden auf dem Gleitzeitkonto aufgezeichnet.
-
-**Tabelle: Beispiel einer Gleitzeit-Woche**
-
-| Tag        | Arbeitszeit     | Gearbeitete Stunden |
-|------------|----------------|---------------------|
-| Montag     | 07:30–16:00    | 8,5                |
-| Dienstag   | 09:00–17:15    | 8,0                |
-| Mittwoch   | 10:00–18:00    | 8,0                |
-| Donnerstag | 08:45–15:45    | 6,5                |
-| Freitag    | 06:45–13:45    | 6,0                |
-| **Summe**  |                | **40,0**           |
+Jede Spanne ist 8,5 Stunden lang; nach der halben Stunde Pause bleiben 8 Stunden Arbeit. Alle Tage liegen innerhalb der Rahmenarbeitszeit und decken die Kernzeit ab. Fehlstunden oder Überstunden werden auf dem Gleitzeitkonto aufgezeichnet.
 
 ## Kernzeit und Rahmenarbeitszeit
 Die Kernzeit ist der Zeitraum am Tag, in dem alle Beschäftigten anwesend sein müssen (zum Beispiel 09:00–15:00 Uhr). Außerhalb der Kernzeit dürfen Sie Ihre Arbeitszeit am Morgen oder Abend flexibel verschieben, solange Sie sich innerhalb der Rahmenarbeitszeit bewegen. Die Arbeitszeit außerhalb der Kern- und Rahmenzeit kann nicht angespart, vorgearbeitet oder nachgeholt werden. Innerhalb der festgelegten Grenzen kann zum Beispiel auch durchgehend gearbeitet oder eine längere Pause eingelegt werden.
 
-Rahmenarbeitszeit ist der früheste Arbeitsbeginn und das späteste Arbeitsende, wie etwa 06:00–20:00 Uhr. Was bedeutet Gleitzeit hier konkret? Sie können flexibel zwischen diesen Zeiten starten und aufhören, solange Sie im Rahmen und während der Kernzeiten anwesend sind.
+Die Rahmenarbeitszeit ist der früheste Arbeitsbeginn und das späteste Arbeitsende, etwa 06:00–20:00 Uhr. Konkret heißt das: Sie können zwischen diesen Zeiten beginnen und aufhören, solange Sie den Rahmen einhalten und während der Kernzeit anwesend sind.
 
 ## Gleitzeitkonto
-Das Gleitzeitkonto dokumentiert Mehr- und Minderstunden im Vergleich zur Soll-Arbeitszeit. Plusstunden (Überstunden) können in Absprache mit dem Arbeitgeber später als Freizeitausgleich genommen werden; wird das Zeitguthaben überzogen, nennt man das ein Zeitminus. Bei Überschreitung bestimmter Grenzen muss nach den meisten Regelungen ein Ausgleich stattfinden. Ob Überstunden ausbezahlt, verfallen oder aufgeladen werden, ist abhängig von der jeweiligen Regelung im Unternehmen oder Tarifvertrag (in Österreich Kollektivvertrag, in der Schweiz Gesamtarbeitsvertrag).
+Das Gleitzeitkonto dokumentiert Mehr- und Minderstunden im Vergleich zur Soll-Arbeitszeit. Plusstunden (Überstunden) können in Absprache mit dem Arbeitgeber später als Freizeitausgleich genommen werden; wird das Zeitguthaben überzogen, spricht man von einem Zeitminus. Viele Betriebe setzen Obergrenzen für Plus- und Minusstunden; bei deren Überschreitung ist meist ein Ausgleich vorgesehen. Ob Überstunden ausbezahlt, verfallen oder aufs nächste Konto übertragen werden, regelt das Unternehmen oder der Tarifvertrag (in Österreich der Kollektivvertrag, in der Schweiz der Gesamtarbeitsvertrag).
 
 ### Beispiel Gleitzeitkonto
 
@@ -64,22 +56,22 @@ Das Gleitzeitkonto dokumentiert Mehr- und Minderstunden im Vergleich zur Soll-Ar
 | KW 51/2026  | 40           | 41                  | +1                        |
 | KW 52/2026  | 40           | 40                  | 0                         |
 
-Das Konto zeigt: Wer mehr als nötig arbeitet, kann später entsprechend weniger arbeiten. Fehlzeiten wegen Krankheit oder Urlaub werden dabei meist rechnerisch ausgeglichen.
+Das Konto zeigt: Wer mehr als nötig arbeitet, kann später entsprechend weniger arbeiten. Ob Krankheits- und Urlaubstage auf dem Konto gutgeschrieben werden, regelt die jeweilige Vereinbarung.
 
 ## Pausen und Höchstarbeitszeit bei Gleitzeit
-Auch bei Gleitzeit gelten Pausenregelungen. In Deutschland beispielsweise schreibt das Arbeitszeitgesetz (§ 4) nach spätestens sechs Stunden Arbeit eine Pause von mindestens 30 Minuten vor. Ab neun Stunden erhöht sich die Pause auf 45 Minuten. Ähnliche Regelungen gibt es in Österreich und der Schweiz, oft mit branchenspezifischen Abweichungen.
+Auch bei Gleitzeit gelten Pausenregelungen. In Deutschland schreibt das Arbeitszeitgesetz (§ 4) nach spätestens sechs Stunden Arbeit eine Pause von mindestens 30 Minuten vor. Bei mehr als neun Stunden Arbeitszeit sind 45 Minuten Pause nötig.
 
-Die tägliche Höchstarbeitszeit beträgt grundsätzlich in Deutschland maximal zehn Stunden, wenn innerhalb von sechs Monaten oder 24 Wochen im Schnitt maximal acht Stunden werktäglich gearbeitet wurden. Die exakte Regelung kann vom Tarif- oder Betriebsvertrag abhängen.
+Grundsätzlich darf in Deutschland höchstens acht Stunden werktäglich gearbeitet werden (§ 3 ArbZG). Die Arbeitszeit darf auf bis zu zehn Stunden verlängert werden, wenn im Ausgleichszeitraum von sechs Kalendermonaten oder 24 Wochen im Schnitt acht Stunden werktäglich nicht überschritten werden. Tarif- oder Betriebsvereinbarungen können hiervon abweichende Regelungen enthalten.
 
 ### Beispiel Pausen
-Arbeiten Sie von 07:30 bis 16:00 Uhr (8,5 Stunden) ohne Unterbrechung, müssen Sie mindestens 30 Minuten Pause machen. Bei einem Arbeitstag von über neun Stunden wäre eine 45-minütige Pause nötig.
+Arbeiten Sie von 07:30 bis 16:00 Uhr (8,5 Stunden) ohne Unterbrechung, müssen Sie mindestens 30 Minuten Pause machen. Bei einem Arbeitstag von mehr als neun Stunden wäre eine 45-minütige Pause nötig.
 
 | Arbeitsdauer              | Gesetzliche Mindestpause |
 |--------------------------|-------------------------|
 | Über 6 bis 9 Stunden     | 30 Minuten              |
 | Über 9 Stunden           | 45 Minuten              |
 
-Österreich und die Schweiz haben ähnliche Pausenvorschriften; genaue Regelungen hängen dort oft vom Kollektivvertrag bzw. Gesamtarbeitsvertrag ab.
+Österreich und die Schweiz haben eigene Pausenvorschriften; genaue Regelungen hängen dort oft vom Kollektivvertrag bzw. Gesamtarbeitsvertrag ab.
 
 ## Fazit
-Gleitzeit bietet im Berufsleben viel Flexibilität, aber auch Eigenverantwortung für die Einhaltung von Regeln zu Stunden, Kernzeit und Pausen. Wie Sie Ihre Gleitzeit optimal nutzen, können Sie individuell berechnen und dokumentieren, zum Beispiel mit dem [Arbeitszeitrechner](/de/arbeitszeitrechner/). Details zur Ausgestaltung erfahren Sie im Betrieb, durch Vereinbarungen oder im Tarifvertrag. In Österreich und der Schweiz gelten zum Teil andere Vertragsgrundlagen.
+Gleitzeit bietet im Berufsleben viel Flexibilität, aber auch Eigenverantwortung für die Einhaltung von Regeln zu Stunden, Kernzeit und Pausen. Wie Sie Ihre Arbeitszeit berechnen und dokumentieren, zeigt zum Beispiel der [Arbeitszeitrechner](/de/arbeitszeitrechner/). Details zur Ausgestaltung erfahren Sie im Betrieb, durch Vereinbarungen oder im Tarifvertrag. In Österreich und der Schweiz gelten zum Teil andere Vertragsgrundlagen.

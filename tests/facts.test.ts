@@ -91,6 +91,15 @@ describe('calendar days (not holidays)', () => {
     expect(checkFacts('Der Muttertag ist 2027 am 16. Mai.', b).join()).toContain('Muttertag');
     expect(checkFacts('Der Muttertag ist 2027 am Sonntag, 9. Mai.', b)).toEqual([]);
   });
+  it('checks that a Summe row adds up the rows above it', () => {
+    const table = (sum: string) => ['| Tag | Arbeitszeit | Gearbeitete Stunden |', '|---|---|---|', '| Montag | 07:30–16:00 | 8,5 |',
+      '| Dienstag | 09:00–17:15 | 8,0 |', '| Mittwoch | 10:00–18:00 | 8,0 |', '| Donnerstag | 08:45–15:45 | 6,5 |', '| Freitag | 06:45–13:45 | 6,0 |',
+      `| **Summe** | | **${sum}** |`].join('\n');
+    expect(checkFacts(table('40,0'), brief).join()).toContain('Summe falsch in Spalte „Gearbeitete Stunden“: die Zeilen ergeben 37,0, nicht 40,0');
+    expect(checkFacts(table('37,0'), brief)).toEqual([]);
+    // a column with units or text is never judged
+    expect(checkFacts(['| Woche | Tage |', '|---|---|', '| A | 3 Tage |', '| B | 2 Tage |', '| Summe | 9 |'].join('\n'), brief)).toEqual([]);
+  });
 });
 
 describe('published German pages pass the fact check', () => {

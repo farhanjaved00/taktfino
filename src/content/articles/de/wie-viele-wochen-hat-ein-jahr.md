@@ -7,7 +7,7 @@ category: dates
 tool: week
 translationKey: wie-viele-wochen-hat-ein-jahr
 date: 2026-11-27
-updated: 2026-11-28
+updated: 2026-12-05
 author: author
 reviewed: true
 faq:
@@ -22,7 +22,7 @@ faq:
 ---
 ## Antwort in Zahlen
 
-Wie viele Wochen hat ein Jahr? Ein Kalenderjahr hat 365 Tage, also 52 Wochen und einen Tag – im Schaltjahr 52 Wochen und zwei Tage. Nach der ISO-Zählung, die in Deutschland, Österreich und der Schweiz gilt, hat ein Jahr deshalb meist 52, manchmal aber 53 Kalenderwochen. Mit dem [Kalenderwochen-Rechner](/de/kalenderwoche/) können Sie die Zahl für jedes Jahr nachsehen.
+Wie viele Wochen hat ein Jahr? Ein Kalenderjahr hat 365 Tage, also 52 Wochen und einen Tag – im Schaltjahr 52 Wochen und zwei Tage. Nach der ISO-Zählung, die in Deutschland, Österreich und der Schweiz gilt, hat ein Jahr deshalb meist 52, manchmal aber 53 Kalenderwochen. Für jedes Jahr können Sie die Zahl im [Kalenderwochen-Rechner](/de/kalenderwoche/) nachsehen.
 
 ## 52 oder 53 Kalenderwochen: Wie funktioniert die Zählung?
 
@@ -42,7 +42,7 @@ Ein Monat besteht nicht aus genau vier Wochen, sondern im Schnitt aus etwa 4,33 
 
 Wer zum Beispiel ein Projekt oder eine Elternzeit über drei Monate plant, kann mit ungefähr 13 Wochen rechnen.
 
-## Tabelle: Kalenderwochen 2026–2030
+## Kalenderwochen 2026 bis 2030
 
 | Jahr | Tage insgesamt | ISO-Kalenderwochen |
 |------|:--------------:|:------------------:|
