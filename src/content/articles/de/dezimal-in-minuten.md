@@ -7,7 +7,7 @@ category: work
 tool: minutes
 translationKey: dezimal-in-minuten
 date: 2026-12-07
-updated: 2026-12-11
+updated: 2026-12-13
 author: author
 reviewed: true
 faq:
@@ -34,7 +34,7 @@ Minuten = Dezimalstunden × 60
 Sie arbeiten am Montag, 7. Dezember 2026 (weil der 1.12. ein Dienstag ist, ist der 7. ein Montag), exakt 7,8 Stunden. Wie viele Minuten sind das?
 > 7,8 × 60 = 468 Minuten
 
-Ein weiteres Beispiel: Am Freitag, 11. Dezember 2026 (Fällt ebenfalls korrekt nach Kalender auf einen Freitag), erfassen Sie 6,2 Stunden:
+Ein weiteres Beispiel: Am Freitag, 11. Dezember 2026, erfassen Sie 6,2 Stunden:
 > 6,2 × 60 = 372 Minuten
 
 **Noch ein Beispiel mit kleinerer Zeiteinheit:**
@@ -99,7 +99,7 @@ Sie erkennen: Auch kleinere Unterschiede beim Dezimalwert führen zu deutlichen 
 
 ## Hinweise zu Software & Lohnabrechnung
 
-Excel und viele Zeiterfassungssysteme machen keinen Unterschied zwischen **Dezimalzeit** (zum Rechnen) und **Zeitangabe** (z. B. 7:30 als Uhrzeit). Geben Sie in Excel „7,30“ ein, sodass als Stunden weiter gerechnet wird, erhalten Sie 7 Stunden und 18 Minuten, nicht 7 Stunden und 30 Minuten. Missverständnisse treten besonders häufig auf, wenn Arbeitszeiten dokumentiert oder abgerechnet werden.
+Tabellenkalkulationen und Zeiterfassungssysteme behandeln **Dezimalzeit** (zum Rechnen) und **Zeitangabe** (z. B. 7:30 als Uhrzeit) oft unterschiedlich. Eine Eingabe wie 7,30 wird als Dezimalzahl gelesen, 7:30 dagegen als Uhrzeit. Prüfen Sie daher bei jeder Auswertung, welches Format Ihre Software erwartet. Missverständnisse treten besonders häufig auf, wenn Arbeitszeiten dokumentiert oder abgerechnet werden.
 
 Arbeiten Sie daher stets mit Angabe des richtigen Formats oder nutzen Sie einen geprüften [Minuten-Umrechner](/de/minuten-in-stunden/) zur Kontrolle.
 

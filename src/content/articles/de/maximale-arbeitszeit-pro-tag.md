@@ -7,26 +7,25 @@ category: work
 tool: worktime
 translationKey: maximale-arbeitszeit-pro-tag
 date: 2026-12-11
-updated: 2026-12-11
+updated: 2026-12-13
 author: author
 reviewed: true
 faq:
   - q: "Wie viele Stunden darf ich pro Tag maximal arbeiten?"
     a: "In Deutschland sind 8 Stunden vorgesehen; mit Ausgleich sind bis zu 10 Stunden pro Tag erlaubt."
   - q: "Darf ich regelmäßig 12 Stunden am Tag arbeiten?"
-    a: "Eine tägliche Arbeitszeit von 12 Stunden ist in Deutschland nur in seltenen Ausnahmefällen und mit entsprechendem Ausgleich zulässig."
+    a: "Nach dem Arbeitszeitgesetz sind mehr als 10 Stunden täglich grundsätzlich nicht zulässig; Ausnahmen, etwa durch Tarifvertrag, verlangen einen entsprechenden Ausgleich."
   - q: "Ab wann gilt der neue Mindestlohn in Deutschland?"
     a: "Der gesetzliche Mindestlohn steigt zum 1. Januar 2027 auf 14,60 € pro Stunde."
   - q: "Gibt es in Österreich oder der Schweiz einen gesetzlichen Mindestlohn?"
     a: "Nein, in Österreich und der Schweiz gibt es keinen landesweiten gesetzlichen Mindestlohn."
 ---
 Die maximale Arbeitszeit pro Tag liegt in Deutschland grundsätzlich bei acht Stunden. Es dürfen bis zu zehn Stunden täglich gearbeitet werden, wenn im Durchschnitt innerhalb von sechs Kalendermonaten oder 24 Wochen acht Stunden pro Werktag nicht überschritten werden. Für Ihre persönliche Berechnung empfiehlt sich der [Arbeitszeitrechner](/de/arbeitszeitrechner/).
-
 ## Höchstarbeitszeit in Deutschland, Österreich und der Schweiz
 
 In Deutschland gibt das Arbeitszeitgesetz (ArbZG) vor, dass Arbeitnehmer werktäglich (Montag bis Samstag) maximal acht Stunden arbeiten dürfen (§ 3 ArbZG). Überschreitungen auf bis zu zehn Stunden pro Tag sind nur zulässig, wenn innerhalb von sechs Monaten oder 24 Wochen ein Ausgleich stattfindet und im Durchschnitt acht Stunden nicht überschritten werden. Mit dieser Regelung sollen Gesundheit und Sicherheit von Beschäftigten gewährleistet bleiben.
 
-Die gesetzlichen Bestimmungen für die maximale tägliche Arbeitszeit in Österreich und der Schweiz sind ähnlich, unterscheiden sich aber im Detail. In Österreich beträgt die normale Tagesarbeitszeit acht Stunden, kann jedoch durch Kollektivverträge oder Betriebsvereinbarungen für bestimmte Branchen auf bis zu zehn oder in Ausnahmefällen zwölf Stunden verlängert werden, wenn ein entsprechender Ausgleich vorgesehen ist. In der Schweiz ist die Obergrenze je nach Branche unterschiedlich; meist gelten neun bis zehn Stunden pro Tag. Gesetzliche oder tarifliche Ausnahmen und regionale Unterschiede sind hier möglich.
+Die gesetzlichen Bestimmungen für die maximale tägliche Arbeitszeit in Österreich und der Schweiz sind ähnlich, unterscheiden sich aber im Detail. In Österreich beträgt die normale Tagesarbeitszeit acht Stunden, kann jedoch durch Kollektivverträge oder Betriebsvereinbarungen für bestimmte Branchen auf bis zu zehn oder in Ausnahmefällen zwölf Stunden verlängert werden, wenn ein entsprechender Ausgleich vorgesehen ist. In der Schweiz hängt die zulässige Tagesarbeitszeit von Branche und Betriebsart ab und ist im Arbeitsgesetz geregelt. Gesetzliche oder tarifliche Ausnahmen und regionale Unterschiede sind hier möglich.
 
 ### Rechenbeispiel: Praktische Anwendung im Dezember 2026
 
@@ -42,7 +41,7 @@ Eine Person arbeitet in Deutschland in der Kalenderwoche 51, also von Montag, 14
 | **Summe**  |              | **50 Stunden**       |
 | **Durchschnitt pro Tag** | | **10 Stunden**      |
 
-In dieser Woche wurden durchgehend 10 Stunden gearbeitet. Um die gesetzlich zulässige durchschnittliche werktägliche Arbeitszeit von maximal 8 Stunden einzuhalten, muss im Ausgleichszeitraum (z. B. 1. Dezember 2026 bis 31. Mai 2027) an anderen Werktagen entsprechend weniger gearbeitet werden. Würde an anderen Tagen beispielsweise an drei Tagen pro Woche nur 6 Stunden gearbeitet, könnte der Ausgleich hergestellt werden:
+In dieser Woche wurden durchgehend 10 Stunden gearbeitet. Um die gesetzlich zulässige durchschnittliche werktägliche Arbeitszeit von maximal 8 Stunden einzuhalten, muss im Ausgleichszeitraum (z. B. 1. Dezember 2026 bis 31. Mai 2027) an anderen Werktagen entsprechend weniger gearbeitet werden. Werden in einer anderen Woche an allen fünf Tagen nur 6 Stunden gearbeitet, ergibt sich über beide Wochen ein Schnitt von 8 Stunden:
 
 | Woche     | Gearbeitete Stunden | Durchschnitt pro Werktag |
 |-----------|---------------------|-------------------------|
@@ -65,15 +64,14 @@ Eine dauerhafte Überschreitung von zehn Stunden täglich ist in Deutschland nic
 |-------------|-----------------------------|----------------------------------------------|
 | Deutschland | 8, mit Ausgleich bis 10     | ArbZG § 3, Ausgleich notwendig               |
 | Österreich  | 8 (verlängerbar, z. B. 10)  | Arbeitszeitgesetz, KV-/Betriebsvereinbarungen|
-| Schweiz     | Häufig 9–10, branchenspezifisch | Arbeitsgesetz, kantonal/tariflich           |
+| Schweiz     | Je nach Branche verschieden     | Arbeitsgesetz, kantonal/tariflich           |
 
 
 Österreich und die Schweiz kennen keinen bundesweit einheitlichen Mindestlohn. In Deutschland gilt nach aktuellem Stand ab 1. Januar 2027 ein gesetzlicher Mindestlohn von 14,60 € pro Stunde. Für Spezialregelungen in Ihrem Arbeitsvertrag oder von Tarifparteien empfiehlt sich ein Blick in die jeweiligen Verträge oder eine Beratung beim Betriebsrat.
 
-Nutzen Sie für Ihre individuellen Berechnungen den [Arbeitszeitrechner](/de/arbeitszeitrechner/). Er eignet sich auch für die Berechnung von Ausgleichszeiträumen oder von Teilzeitmodellen nach deutschen, österreichischen und schweizerischen Rahmenbedingungen.
-
+Nutzen Sie für Ihre individuellen Berechnungen den [Arbeitszeitrechner](/de/arbeitszeitrechner/).
 ## Hinweise für die Praxis
 
-Achten Sie bei längeren Arbeitstagen stets auf Pausenregelungen (mindestens 30 Minuten Pause bei mehr als sechs Stunden Arbeit pro Tag nach deutschem Recht). Auch in Österreich und der Schweiz bestehen Pausenpflichten, deren konkrete Ausgestaltung sich jedoch nach den jeweiligen Gesetzen, Kollektivvertrags- oder Betriebsvereinbarungen richtet. Beachten Sie zudem den Unterschied zwischen Werktagen und Wochenarbeitstagen, da der deutsche Gesetzgeber grundsätzlich von einer Sechstagewoche ausgeht (Montag bis Samstag).
+Achten Sie bei längeren Arbeitstagen stets auf Pausenregelungen (mindestens 30 Minuten Pause bei mehr als sechs Stunden Arbeit pro Tag, 45 Minuten bei mehr als neun Stunden, nach deutschem Recht). Auch in Österreich und der Schweiz bestehen Pausenpflichten, deren konkrete Ausgestaltung sich jedoch nach den jeweiligen Gesetzen, Kollektivvertrags- oder Betriebsvereinbarungen richtet. Beachten Sie zudem den Unterschied zwischen Werktagen und Wochenarbeitstagen, da der deutsche Gesetzgeber grundsätzlich von einer Sechstagewoche ausgeht (Montag bis Samstag).
 
 Wer regelmäßig über die gesetzlichen Grenzen hinaus arbeitet, sollte das Gespräch mit dem Arbeitgeber, Betriebsrat oder einer Beratungsstelle suchen, um Risiken zu klären und arbeitsrechtliche Konsequenzen zu vermeiden.

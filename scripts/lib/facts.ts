@@ -350,7 +350,7 @@ export function keywordStuffing(body: string, keywords: string[]): string[] {
   const issues: string[] = [];
   for (const kw of keywords.filter((k) => k.includes(' '))) {
     const esc = kw.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-    const quoted = new RegExp(`[(„"'‚]\\s*${esc}\\s*[)“"'‘]`).test(body);
+    const quoted = new RegExp(`[(„"'‚]\\s*${esc}\\s*[)“"'‘]`, 'i').test(body);
     // a German noun of the keyword written in lower case although the text capitalises it elsewhere
     const lowerNoun = kw.split(' ').some((w) => /^[a-zäöü]/.test(w) && body.includes(w[0].toUpperCase() + w.slice(1))) && new RegExp(`(^|[^\\wäöü])${esc}([^\\wäöü]|$)`).test(body);
     if (quoted || lowerNoun) issues.push(`Keyword „${kw}“ wörtlich/kleingeschrieben eingebaut – natürlich formulieren`);

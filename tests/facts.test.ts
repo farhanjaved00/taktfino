@@ -60,6 +60,9 @@ describe('second draft (Brückentage 2027)', () => {
   it('flags keyword stuffing', () => {
     expect(keywordStuffing('**NRW (brückentage 2027 nrw):** Die Brückentage …', ['brückentage 2027 nrw'])).toHaveLength(1);
     expect(keywordStuffing('Die Brückentage 2027 in NRW sind …', ['brückentage 2027 nrw'])).toEqual([]);
+    // capitalised in the text but written lower-case in the keyword list, still inside quotes
+    expect(keywordStuffing('Im Alltag heißt es „Urlaub auszahlen bei Kündigung“ dazu.', ['urlaub auszahlen bei kündigung'])).toHaveLength(1);
+    expect(keywordStuffing('Im Alltag spricht man vom Auszahlen des Urlaubs bei Kündigung.', ['urlaub auszahlen bei kündigung'])).toEqual([]);
   });
 });
 
