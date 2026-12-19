@@ -9,6 +9,7 @@
  */
 import { holidaysFor, DE_REGIONS, easterSunday, type HolidayEntry } from '../../src/tools/holiday-rules';
 import { weeksInYear } from '../../src/tools/week';
+import { TAXFREE } from '../../src/tools/surcharge';
 import wage from '../../src/data/minimum-wage.json' with { type: 'json' };
 
 export const LAND: Record<string, string> = {
@@ -208,6 +209,21 @@ export function arithmeticErrors(line: string): string[] {
   return out;
 }
 
+/** Possible Mon–Fri workday counts of a month: one per Land (full holidays only, plus with partial ones),
+ *  optionally the plain Mon–Fri count. */
+function workdayOptions(year: number, month: number, plainOk: boolean): number[] {
+  const days: string[] = [];
+  for (let d = 1; d <= 31; d++) { const dt = new Date(Date.UTC(year, month, d)); if (dt.getUTCMonth() !== month) break; if (dt.getUTCDay() % 6) days.push(dt.toISOString().slice(0, 10)); }
+  const hs = deHolidays(year);
+  const out = Object.keys(LAND).flatMap((r) => [
+    days.filter((d) => !hs.some((h) => h.date === d && h.full.includes(r))).length,
+    days.filter((d) => !hs.some((h) => h.date === d && (h.full.includes(r) || h.partial.some((p) => p.land === r)))).length,
+  ]);
+  return plainOk ? [...out, days.length] : out;
+}
+
+const range = (a: number[]) => (Math.min(...a) === Math.max(...a) ? `${a[0]}` : `${Math.min(...a)}–${Math.max(...a)}`);
+
 /** Returns human-readable problems. Empty = every checkable fact matches the data. */
 export function checkFacts(body: string, brief: { keyword: string; title: string }): string[] {
   const years = yearsOf(`${brief.keyword} ${brief.title}`);
@@ -306,6 +322,23 @@ export function checkFacts(body: string, brief: { keyword: string; title: string
       issues.push('Schweiz: einziger bundesweiter Feiertag ist die Bundesfeier (1. August); andere Feiertage regeln die Kantone');
     // 9. worked examples: "13,90 € × 37,5 Stunden × 4,33 ≈ 2.255,44 €" must actually compute
     for (const bad of arithmeticErrors(line)) issues.push(`Rechenfehler: ${bad} – „${short}“`);
+    // 11. § 3b EStG: 25./26.12. and 1. Mai are tax-free up to 150 %, not 125 % (src/tools/surcharge.ts)
+    if (/125\s?%/.test(line) && !/150\s?%/.test(line) && /(Weihnacht|\b2[56]\.\s?(12\.|Dez)|\b1\.\s?Mai\b|Tag der Arbeit)/.test(isRow ? cells.slice(0, 2).join(' ') : line)
+      && /steuerfrei|§\s?3b/i.test(isRow ? header : line))
+      issues.push(`§ 3b EStG: am 25./26.12. und am 1. Mai sind bis zu ${TAXFREE.special} % steuerfrei, nicht ${TAXFREE.holiday} % – „${short}“`);
+    // 12. workdays of a named month: must match some Land (or plain Mon–Fri when the text says so)
+    const monthRow = isRow ? MONTHS.findIndex((m) => cells[0].replace(/\*/g, '') === m) : -1;
+    const rowYear = isRow && monthRow >= 0 ? (header.match(/\b(20[2-4]\d)\b/) ?? [])[1] ?? single : undefined;
+    if (isRow && monthRow >= 0 && rowYear) header.split('|').slice(1, -1).forEach((h, i) => {
+      if (i === 0 || !/Arbeitstage/i.test(h) || !/^\d{1,2}$/.test(cells[i] ?? '')) return;
+      const n = +cells[i]; const ok = workdayOptions(+rowYear, monthRow, true);
+      if (!ok.includes(n)) issues.push(`${MONTHS[monthRow]} ${rowYear} hat ${range(ok)} Arbeitstage, nicht ${n}`);
+    });
+    if (!isRow) for (const m of line.matchAll(new RegExp(`(${MONTHS.join('|')})\\s+(20[2-4]\\d)\\b[^|]{0,60}?(?<!\\ban\\s)\\b(\\d{1,2})\\s+(?:tatsächliche\\s+)?Arbeitstage(?:n)?\\b(?!\\s*(à|×|x\\s))`, 'g'))) {
+      const mi = MONTHS.indexOf(m[1]); const n = +m[3];
+      const ok = workdayOptions(+m[2], mi, /Montag bis Freitag|Mo\.?\s?[–-]\s?Fr|ohne (Abzug der |Berücksichtigung der )?Feiertage|vor Abzug/.test(line));
+      if (!ok.includes(n)) issues.push(`${m[1]} ${m[2]} hat ${range(ok)} Arbeitstage (je nach Bundesland), nicht ${n} – „${short}“`);
+    }
     // 10. placeholders the model left in a table
     if (isRow && cells.some((c) => /^(nicht angegeben|k\. ?a\.|tbd|todo|n\/a|\?+|x{2,}|\[.*platzhalter.*\])$/i.test(c.replace(/\*/g, '').trim())))
       issues.push(`Platzhalter in Tabelle statt Wert – „${short}“`);

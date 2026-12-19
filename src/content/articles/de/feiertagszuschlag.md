@@ -1,104 +1,71 @@
 ---
 title: "Feiertagszuschlag: Höhe, Anspruch und Steuerfreiheit"
-description: "Alles zum Feiertagszuschlag: Anspruch, Steuerfreiheit und korrekte Berechnung für Deutschland, Österreich, Schweiz."
+description: "Feiertagszuschlag: wann ein Anspruch besteht, welche Sätze nach § 3b EStG steuerfrei sind und Rechenbeispiele für Deutschland."
 keyword: "feiertagszuschlag"
 secondary: ["feiertagszuschlag steuerfrei","feiertagszuschlag gesetzlich","feiertagszuschlag pflicht","gesetzlicher feiertagszuschlag"]
 category: pay
 tool: surcharge
 translationKey: feiertagszuschlag
 date: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-19
 author: author
 reviewer: reviewer
 reviewed: false
 faq:
   - q: "Wie hoch ist der Feiertagszuschlag?"
-    a: "Für Arbeit an gesetzlichen Feiertagen können in Deutschland steuerfreie Zuschläge bis zu 125 % gezahlt werden, am 1. Mai bis zu 150 %. Die genaue Höhe richtet sich nach Vertrag oder Tarif."
+    a: "Die Höhe legt der Arbeits- oder Tarifvertrag fest. Steuerfrei bleiben in Deutschland bis zu 125 % des Grundlohns an gesetzlichen Feiertagen und bis zu 150 % am 1. Mai, am 25. und 26. Dezember sowie an Heiligabend ab 14 Uhr."
   - q: "Ist der Feiertagszuschlag steuerfrei?"
-    a: "In Deutschland können Feiertagszuschläge bis zu den gesetzlichen Grenzen, meist 125 % oder am 1. Mai 150 % des Grundlohns, steuerfrei sein, wenn der Grundlohn maximal 50 € pro Stunde beträgt."
+    a: "Ja, bis zu diesen Grenzen nach § 3b EStG. Dabei zählt höchstens ein Grundlohn von 50 € pro Stunde; wer mehr verdient, erhält den Zuschlag auf die ersten 50 € steuerfrei, der Rest ist steuerpflichtig."
   - q: "Gibt es eine Pflicht auf Feiertagszuschlag?"
-    a: "Eine Pflicht gibt es nur, wenn dies in einem (Tarif-)Vertrag oder in der Betriebsvereinbarung festgelegt ist. Gesetzlich ist der Zuschlag ansonsten nicht vorgesehen."
-  - q: "Gilt Silvester oder Heiligabend als gesetzlicher Feiertag für Zuschläge?"
-    a: "Nein, diese Tage sind keine gesetzlichen Feiertage. Ein Anspruch besteht hier nur, wenn dies arbeitsvertraglich, tariflich oder betrieblich festgelegt ist."
+    a: "Eine Pflicht ergibt sich aus dem Arbeitsvertrag, einem Tarifvertrag oder einer Betriebsvereinbarung. Das Steuerrecht legt nur fest, bis zu welcher Höhe ein gezahlter Zuschlag steuerfrei ist."
+  - q: "Gibt es an Heiligabend und Silvester einen Feiertagszuschlag?"
+    a: "Beide Tage sind keine gesetzlichen Feiertage, ob ein Zuschlag gezahlt wird, regelt der Vertrag. Steuerlich werden sie aber ab 14 Uhr begünstigt: an Heiligabend bis 150 %, an Silvester bis 125 %."
 ---
-Der Feiertagszuschlag ist ein zusätzliches Entgelt, das für geleistete Arbeit an gesetzlichen Feiertagen gezahlt werden kann. In Deutschland ist der Feiertagszuschlag nicht durch ein Gesetz verpflichtend, aber die steuerliche Behandlung ist geregelt – individuelle Berechnungsmöglichkeiten bietet der [Zuschlagsrechner](/de/zuschlagsrechner/).
+Der Feiertagszuschlag ist ein zusätzliches Entgelt für Arbeit an gesetzlichen Feiertagen. Ob er gezahlt wird, regelt der Vertrag; das Steuerrecht legt fest, bis zu welcher Höhe er steuerfrei bleibt. Ihren eigenen Zuschlag rechnen Sie mit dem [Zuschlagsrechner](/de/zuschlagsrechner/) aus.
 
 ## Gibt es einen Anspruch auf Feiertagszuschlag?
-Ein gesetzlicher Anspruch auf einen Feiertagszuschlag besteht in Deutschland grundsätzlich nicht. Dieses zusätzliche Entgelt muss explizit im Arbeitsvertrag, Tarifvertrag oder einer Betriebsvereinbarung geregelt sein. Laut Arbeitszeitgesetz (§ 11 Abs. 3 ArbZG) besteht lediglich ein Anspruch auf einen Ersatzruhetag, wenn an einem Feiertag gearbeitet wird. In Österreich und der Schweiz gibt es ebenfalls keine allgemeine gesetzliche Pflicht zur Zahlung von Feiertagszuschlägen; in bestimmten Branchen oder durch Kollektivverträge können aber abweichende Regelungen bestehen.
+Einen allgemeinen gesetzlichen Anspruch auf einen Feiertagszuschlag gibt es in Deutschland nicht. Ob und in welcher Höhe er gezahlt wird, steht im Arbeitsvertrag, im Tarifvertrag oder in einer Betriebsvereinbarung. Viele Tarifverträge sehen Zuschläge vor, vor allem in Branchen mit regelmäßigem Feiertagsdienst.
 
-| Land         | Verpflichtung zum Feiertagszuschlag | Anmerkung                                                |
-|--------------|-------------------------------------|----------------------------------------------------------|
-| Deutschland  | Nein, außer per Vertrag             | Anspruch auf Ersatzruhetag (gesetzlich)                  |
-| Österreich   | Nein, regional möglich              | Freizeit- oder Lohnersatz in manchen Branchen/Kollektiv  |
-| Schweiz      | Nein, regional möglich              | Tarifvertrag/betriebliche Regelungen möglich             |
-
-Viele Arbeitgeber zahlen trotzdem freiwillige oder tariflich vereinbarte Zuschläge oder Sonderzahlungen, vor allem in Branchen mit regelmäßigem Feiertagsdienst, um die Arbeit an Feiertagen zusätzlich zu honorieren und die Belastung auszugleichen.
+In Österreich und der Schweiz hängen Zuschläge für Feiertagsarbeit ebenfalls stark von Kollektivverträgen, Gesamtarbeitsverträgen und Einzelverträgen ab. Die Regeln dort weichen vom deutschen Recht ab und sind hier nicht im Detail dargestellt.
 
 ## Steuerfreie Feiertagszuschläge in Deutschland
-Für Feiertagszuschläge besteht in Deutschland unter bestimmten Voraussetzungen Steuerfreiheit. Nach § 3b Einkommensteuergesetz (EStG) sind folgende Voraussetzungen maßgeblich:
-- Der zugrunde liegende Stundenlohn darf höchstens 50 Euro betragen.
-- Für Arbeit an gesetzlichen Feiertagen (z. B. Neujahr, 1. Mai, Weihnachten, siehe verbindliche Liste) ist ein Feiertagszuschlag von bis zu 125 % des Grundlohns steuerfrei.
-- Bei bestimmten Feiertagen wie dem 1. Mai kann ein Zuschlag bis zu 150 % steuerfrei bleiben, Details dazu finden Sie im [Zuschlagsrechner](/de/zuschlagsrechner/).
+Nach § 3b Einkommensteuergesetz (EStG) bleiben Zuschläge für Feiertagsarbeit bis zu folgenden Sätzen steuerfrei:
 
-Achtung: Für Österreich und die Schweiz gelten hiervon abweichende steuerliche und arbeitsrechtliche Regelungen, die meist durch Kollektivverträge oder kantonale Vorgaben geregelt sind.
+| Tag | Max. steuerfreier Zuschlag |
+|-----|----------------------------|
+| Gesetzlicher Feiertag (z. B. Neujahr, Ostermontag, Tag der Deutschen Einheit) | 125 % |
+| Silvester (31.12.) ab 14 Uhr | 125 % |
+| Heiligabend (24.12.) ab 14 Uhr | 150 % |
+| 1. und 2. Weihnachtstag (25./26.12.) | 150 % |
+| 1. Mai | 150 % |
 
-### Beispiel-Rechnung: Feiertagsarbeit am 1. Mai 2026
-Angenommen, eine Person erhält einen Stundenlohn von 18 Euro und arbeitet am Freitag, den 1. Mai 2026 (gesetzlicher Feiertag, Tag der Arbeit) für 5 Stunden. Der steuerfreie Zuschlag beträgt bis zu 150 %:
+Für die Berechnung zählt höchstens ein Grundlohn von 50 € pro Stunde. Ein höherer Stundenlohn schließt die Steuerfreiheit also nicht aus: Der Zuschlag auf die ersten 50 € bleibt steuerfrei, der darüber hinausgehende Teil ist steuerpflichtig. Ebenso ist alles steuerpflichtig, was über die genannten Prozentsätze hinaus gezahlt wird. Der Grundlohn selbst bleibt immer steuerpflichtig.
 
-- Grundlohn: 5 × 18 € = 90 €
-- Steuerfreier Zuschlag (150 %): 5 × 18 € × 1,5 = 135 €
-- Auszahlung gesamt: 90 € (Lohn) + 135 € (Zuschlag) = 225 €
+### Beispiel: Arbeit am 1. Mai 2026
+Eine Person mit 18 € Stundenlohn arbeitet am Freitag, 1. Mai 2026, fünf Stunden. Der Arbeitgeber zahlt 150 % Zuschlag:
 
-| Feiertag     | Datum         | Zuschlag steuerfrei | Beispiel Auszahlungsbetrag (5h à 18 €) |
-|--------------|--------------|---------------------|-------------------------------------|
-| Tag der Arbeit| 1.5.2026 (Fr)| Bis zu 150 %        | 225 €                               |
-| Neujahr      | 1.1.2026 (Do)| Bis zu 125 %        | 202,50 €                            |
+- Grundlohn: 5 × 18 € = 90 € (steuerpflichtig)
+- Zuschlag 150 %: 5 × 18 € × 1,5 = 135 € (steuerfrei)
+- Auszahlung brutto: 90 € + 135 € = 225 €
 
-Für alle anderen gesetzlichen Feiertage (Neujahr, Karfreitag, Ostermontag, Christi Himmelfahrt, Pfingstmontag, 1./2. Weihnachtstag) sind Zuschläge bis 125 % steuerfrei möglich. Wird die 50-€-Grenze beim Grundlohn überschritten oder mehr als der erlaubte Prozentsatz gezahlt, ist der übersteigende Anteil steuerpflichtig.
+### Beispiel: Arbeit am 25. Dezember 2026
+Am Freitag, 25. Dezember 2026, arbeitet jemand sechs Stunden bei 15 € Stundenlohn. Auch hier sind bis zu 150 % steuerfrei:
 
-## Weihnachten, Silvester und Heiligabend
-Arbeit an Weihnachten (25.12. und 26.12.) wird in Deutschland häufig besonders vergütet. Am 25.12.2026 (Freitag) ist der 1. Weihnachtstag bundesweit ein gesetzlicher Feiertag.
+| Posten | Rechnung | Betrag |
+|--------|----------|--------|
+| Grundlohn | 6 × 15 € | 90 € |
+| Zuschlag 150 % | 6 × 15 € × 1,5 | 135 € |
+| Auszahlung brutto | 90 € + 135 € | 225 € |
 
-Silvester (31.12.) und Heiligabend (24.12.) sind in Deutschland keine gesetzlichen Feiertage. Ein gesetzlicher Anspruch auf Feiertagszuschlag entfällt an diesen Tagen. In manchen Branchen oder durch Betriebsvereinbarung sind allerdings freiwillige Zuschläge möglich. Die steuerliche Behandlung orientiert sich dann an den vertraglichen Regelungen.
+Zum Vergleich: An Neujahr (Donnerstag, 1. Januar 2026) wären bei 125 % und fünf Stunden à 18 € steuerfrei 112,50 € Zuschlag möglich, zusammen mit dem Grundlohn also 202,50 €.
 
-| Tag                           | Gesetzlicher Feiertag | Max. steuerfreier Zuschlag (DE) |
-|-------------------------------|----------------------|------------------------------|
-| 1. Januar (Neujahr)           | Ja                   | 125%                         |
-| 1. Mai (Tag der Arbeit)       | Ja                   | 150%                         |
-| 25. Dezember (Weihnachten)    | Ja                   | 125%                         |
-| 26. Dezember (2. Weihnachtsfeiertag) | Ja           | 125%                         |
-| 24. Dezember, 31. Dezember    | Nein                 | Möglich, aber freiwillig      |
+## Heiligabend und Silvester
+Der 24. und der 31. Dezember sind keine gesetzlichen Feiertage. Ob es an diesen Tagen einen Zuschlag gibt, entscheidet allein der Vertrag. Steuerlich gilt eine Besonderheit: Für Arbeit ab 14 Uhr bleibt ein Zuschlag an Heiligabend bis 150 % und an Silvester bis 125 % steuerfrei. Für Arbeit vor 14 Uhr gibt es an diesen Tagen keinen steuerfreien Feiertagszuschlag.
 
-## Rechenbeispiel: Feiertagsarbeit am 25. Dezember 2026
-Sie arbeiten am 25.12.2026 (Freitag, bundesweiter Feiertag) sechs Stunden bei einem Stundenlohn von 15 Euro. Das ergibt:
-- Grundlohn: 6 × 15 € = 90 €
-- Steuerfreier Feiertagszuschlag (125 %): 6 × 15 € × 1,25 = 112,50 €
-- Gesamte steuerfreie Auszahlung: 202,50 €
-
-Tabelle zum Fallbeispiel:
-
-| Fallbeispiel              | Wert/Berechnung               | Ergebnis      |
-|---------------------------|-------------------------------|--------------|
-| Arbeitstag                | 25.12.2026 (Freitag)          |              |
-| Gearbeitete Stunden       | 6                             |              |
-| Grundlohn/Stunde          | 15 €                          |              |
-| Steuerfreier Zuschlag     | 6 × 15 € × 1,25               | 112,50 €     |
-| Auszahlung gesamt         | 90 € + 112,50 €               | 202,50 €     |
-
-Zur individuellen Planung nutzen Sie bequem den [Zuschlagsrechner](/de/zuschlagsrechner/).
-
-## Unterschiede Österreich und Schweiz
-In Österreich und der Schweiz besteht keine bundesweite gesetzliche Pflicht zu Feiertagszuschlägen. In Österreich gelten teils kollektive Regelungen (z. B. Ersatzruhe oder Ersatzlohn an Feiertagen), deren Höhe und steuerliche Behandlung sich unterscheiden. In der Schweiz regeln die Kantone und/oder Arbeitgeber über Arbeitsverträge oder Gesamtarbeitsverträge die konkrete Ausgestaltung.
-
-### Überblick (Ländervergleich)
-| Land           | Anspruch auf Feiertagszuschlag      | Steuerfreiheit          | Besondere Hinweise             |
-|----------------|-------------------------------------|------------------------|------------------------------|
-| Deutschland    | Nur bei (Tarif-)Vertrag, Betriebsregel | Bis 125 % bzw. 150 %  | Details s. EStG § 3b; Sonderregeln 24./31.12. freiwillig |
-| Österreich     | Nach Branche/Kollektivvertrag        | Unterschiede je Vertrag| Ersatzruhe möglich; Karfreitag kein Feiertag           |
-| Schweiz        | Nach Kanton/Arbeitsvertrag           | Unterschiede je Kanton | Nur 1.8. bundesweit Feiertag; steuerlich abweichend    |
+Wer zum Beispiel an Heiligabend von 10 bis 16 Uhr arbeitet, kann nur für die zwei Stunden ab 14 Uhr einen steuerfreien Zuschlag erhalten. Welche Stunden in welchen Satz fallen, zeigt der [Zuschlagsrechner](/de/zuschlagsrechner/).
 
 ## Wichtige Hinweise
-- Es existiert kein allgemeiner Rechtsanspruch auf einen Feiertagszuschlag in Deutschland, Österreich oder der Schweiz.
-- Ausschließlich Zuschläge für Arbeit an gesetzlichen Feiertagen in Deutschland können steuerlich begünstigt sein. Die Höhe und Voraussetzungen richten sich nach dem Einkommensteuergesetz.
-- Andere Tage (z. B. Heiligabend oder Silvester) sind keine gesetzlichen Feiertage und unterliegen anderen Regelungen.
-- Für die exakten individuellen Werte empfiehlt sich der Einsatz des [Zuschlagsrechners](/de/zuschlagsrechner/).
+- Einen allgemeinen gesetzlichen Anspruch auf Feiertagszuschlag gibt es nicht; maßgeblich ist der Vertrag.
+- Steuerfrei sind höchstens 125 % bzw. 150 % des Grundlohns, gerechnet auf höchstens 50 € pro Stunde.
+- Fällt ein Feiertag auf einen Sonntag, gilt nur der höhere Feiertagssatz, nicht beide zusammen.
+- Welche Tage gesetzliche Feiertage sind, hängt vom Bundesland ab.

@@ -105,6 +105,27 @@ describe('calendar days (not holidays)', () => {
   });
 });
 
+describe('surcharge rates and monthly workdays (Dec 2026 drafts)', () => {
+  const b = { keyword: 'feiertagszuschlag', title: 'Feiertagszuschlag' };
+  it('flags 125 % for Christmas or 1 May', () => {
+    const bad = ['| Tag | Max. steuerfreier Zuschlag |', '| --- | --- |', '| 25. Dezember (Weihnachten) | 125 % |', '',
+      'Für 1./2. Weihnachtstag sind Zuschläge bis 125 % steuerfrei.'].join('\n');
+    expect(checkFacts(bad, b).filter((i) => i.includes('§ 3b'))).toHaveLength(2);
+    const good = ['| Tag | Max. steuerfreier Zuschlag |', '| --- | --- |', '| 25. Dezember (Weihnachten) | 150 % |', '| Neujahr | 125 % |', '',
+      'Steuerfrei sind 125 % an Feiertagen und 150 % am 1. Mai und an Weihnachten.'].join('\n');
+    expect(checkFacts(good, b)).toEqual([]);
+  });
+  it('checks the workdays of a named month', () => {
+    const bad = ['Im Dezember 2026 sind es insgesamt 23 tatsächliche Arbeitstage.', '',
+      '| Monat | Arbeitstage | Beispieljahr 2026 |', '| --- | --- | --- |', '| Mai | 20 | |'].join('\n');
+    expect(checkFacts(bad, b)).toHaveLength(2);
+    const good = ['Im Dezember 2026 sind es 22 Arbeitstage.', 'Der November 2026 hat 21 Arbeitstage, in Sachsen 20.',
+      'Im Dezember 2026 gibt es von Montag bis Freitag 23 Arbeitstage.', 'Sie arbeiten im Dezember 2026 an 19 Arbeitstagen.', '',
+      '| Monat 2026 | Mo–Fr | Arbeitstage |', '| --- | --- | --- |', '| Mai | 21 | 18 |', '| Juni | 22 | 21 |'].join('\n');
+    expect(checkFacts(good, b)).toEqual([]);
+  });
+});
+
 describe('published German pages pass the fact check', () => {
   for (const type of ['articles', 'regions', 'tools']) {
     const dir = path.join('src/content', type, 'de');
