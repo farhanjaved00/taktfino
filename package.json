@@ -18,7 +18,8 @@
     "keyword-map": "node scripts/keyword-map.mjs",
     "articles:dry": "tsx scripts/generate-articles.mjs --dry-run",
     "draft-locale": "tsx scripts/draft-locale.ts",
-    "next-locale": "tsx scripts/next-locale.ts"
+    "next-locale": "tsx scripts/next-locale.ts",
+    "outreach": "node scripts/outreach.mjs"
   },
   "dependencies": {
     "@astrojs/check": "^0.9.12",
