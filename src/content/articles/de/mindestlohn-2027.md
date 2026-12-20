@@ -7,7 +7,7 @@ category: pay
 tool: wage
 translationKey: minimum-wage
 date: 2026-11-18
-updated: 2026-11-18
+updated: 2026-12-20
 author: author
 reviewed: true
 sources:
@@ -35,6 +35,24 @@ Der gesetzliche Mindestlohn in Deutschland beträgt ab **1. Januar 2027 14,60 �
 | 1. Januar 2027 | 14,60 € | 2.530,67 € |
 
 Monatswerte gerechnet mit 52 Wochen ÷ 12 Monate = 4,33 Wochen pro Monat.
+
+## Monatslohn nach Wochenstunden
+
+So viel muss mindestens auf der Abrechnung stehen (brutto, gerechnet mit 52 Wochen ÷ 12 Monate):
+
+| Wochenstunden | 2026 (13,90 €) | 2027 (14,60 €) |
+| --- | --- | --- |
+| 10 Std. | 602,33 € | 632,67 € |
+| 15 Std. | 903,50 € | 949,00 € |
+| 20 Std. | 1.204,67 € | 1.265,33 € |
+| 25 Std. | 1.505,83 € | 1.581,67 € |
+| 30 Std. | 1.807,00 € | 1.898,00 € |
+| 35 Std. | 2.108,17 € | 2.214,33 € |
+| 38 Std. | 2.288,87 € | 2.404,13 € |
+| 39 Std. | 2.349,10 € | 2.467,40 € |
+| 40 Std. | 2.409,33 € | 2.530,67 € |
+
+Liegt Ihr Gehalt darunter, prüfen Sie mit dem [Stundenlohnrechner](/de/stundenlohnrechner/), ob Zuschläge oder Sonderzahlungen angerechnet werden dürfen.
 
 ## So prüfen Sie Ihren Stundenlohn
 

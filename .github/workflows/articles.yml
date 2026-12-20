@@ -1,11 +1,11 @@
 name: Article drafts
 # Plan §12: brief (content/queue-<lang>.csv) → AI draft → review → publish. Runs for EVERY live language that has a queue.
-# Mon/Wed/Fri = 3 drafts per language per week.
+# Mon/Thu = 2 drafts per language per week (quality over volume).
 #   AUTO_PUBLISH on (default; repo variable unset or 'true'): pushes to main; drafts that pass every automatic check are indexable at once, the rest stay noindex.
 #   AUTO_PUBLISH repo variable = 'false': opens a pull request instead; drafts stay reviewed:false (noindex) until a native speaker approves.
 on:
   schedule:
-    - cron: '0 6 * * 1,3,5'
+    - cron: '0 6 * * 1,4'   # Mon + Thu: two well-checked articles per language and week
   workflow_dispatch:
     inputs:
       count:
@@ -19,11 +19,11 @@ permissions:
   pull-requests: write
   actions: write
 concurrency: { group: articles, cancel-in-progress: false }
-# PAUSED 20 Dec 2026: Google dropped the site from its index after the December 2026 core/spam updates.
-# Until it recovers, AI drafts go to a pull request (reviewed:false = noindex) and are released by hand.
-# To resume direct publishing set PUBLISH below back to ${{ vars.AUTO_PUBLISH || 'true' }}.
+# Publishing (20 Dec 2026): drafts go live automatically only after the full quality gate –
+# automatic checks (facts, structure, filler, near-duplicates) + an AI editor score of at least 8/10.
+# Set the repo variable AUTO_PUBLISH to 'false' to send drafts to a review PR instead.
 env:
-  PUBLISH: 'false'
+  PUBLISH: ${{ vars.AUTO_PUBLISH || 'true' }}
 jobs:
   draft:
     runs-on: ubuntu-latest

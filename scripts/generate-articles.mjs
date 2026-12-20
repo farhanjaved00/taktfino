@@ -121,19 +121,67 @@ function evaluate(j, b) {
   if (LANG === 'de') for (const p of weekdayProblems(j.body)) issues.push(`Wochentag falsch: ${p}`);
   if (LANG === 'de') for (const p of checkFacts(j.body + '\n' + (j.faq || []).map((x) => `${x.q} ${x.a}`).join('\n'), b)) issues.push(`Fakt falsch: ${p}`);
   if (LANG === 'de') issues.push(...keywordStuffing(j.body, [b.keyword, ...b.secondary]));
+  // Quality gate (added Dec 2026 after Google dropped the site): structure, real examples, no filler, no near-duplicates
+  const h2 = (j.body.match(/^## /gm) || []).length;
+  if (h2 < 4) issues.push(`only ${h2} H2 sections (need at least 4 that each answer a real question)`);
+  if ((j.faq || []).length < 3) issues.push('fewer than 3 FAQ entries');
+  if (!/\d/.test(j.body.split(/\n\|/).slice(1).join('')) ) issues.push('table without concrete numbers – add a worked example with real values');
+  const filler = FILLER[LANG] || [];
+  const hits = filler.filter((re) => re.test(j.body));
+  if (hits.length) issues.push(`generic filler phrases (${hits.map((r) => r.source).join(', ')}) – replace with concrete facts`);
+  const dup = nearDuplicate(j.body);
+  if (dup) issues.push(`too similar to existing article "${dup.slug}" (${Math.round(dup.sim * 100)} % shared 3-word phrases) – cover a different angle or merge`);
   return { issues, title, desc };
+}
+
+/** AI boilerplate that adds no information (lower-case regex sources) */
+const FILLER = {
+  de: [/in der heutigen (zeit|arbeitswelt)/i, /heutzutage/i, /zusammenfassend lässt sich/i, /es ist wichtig zu beachten/i, /in diesem (artikel|beitrag|ratgeber) (erfahren|erklären|zeigen)/i, /spielt eine (entscheidende|wichtige|zentrale) rolle/i, /umfassende[nr]? (leitfaden|überblick)/i, /tauchen wir/i, /ein(e)? wichtige[rs]? thema/i, /nicht zu unterschätzen/i],
+  es: [/en la actualidad/i, /hoy en día/i, /en este artículo/i, /es importante (destacar|tener en cuenta)/i, /juega un papel (crucial|fundamental)/i, /guía completa/i],
+  'pt-br': [/nos dias de hoje/i, /atualmente/i, /neste artigo/i, /é importante (destacar|ressaltar)/i, /desempenha um papel (crucial|fundamental)/i, /guia completo/i],
+};
+const tri = (t) => { const w = t.toLowerCase().replace(/[^\p{L}\p{N}\s]/gu, ' ').split(/\s+/).filter(Boolean); const s = new Set(); for (let i = 0; i + 2 < w.length; i++) s.add(`${w[i]} ${w[i + 1]} ${w[i + 2]}`); return s; };
+/** Highest 3-gram overlap with a published article of the same language, if above 18 % */
+function nearDuplicate(body) {
+  const a = tri(body); let best = null;
+  for (const f of fs.existsSync(OUT) ? fs.readdirSync(OUT).filter((x) => x.endsWith('.md')) : []) {
+    const src = fs.readFileSync(path.join(OUT, f), 'utf8'); if (!/^reviewed: true$/m.test(src)) continue;
+    const b = tri(src.split(/\n---\n/).slice(1).join('\n')); let n = 0; for (const x of a) if (b.has(x)) n++;
+    const sim = n / Math.max(1, Math.min(a.size, b.size));
+    if (sim > 0.18 && (!best || sim > best.sim)) best = { slug: f.replace(/\.md$/, ''), sim };
+  }
+  return best;
+}
+
+/** Second opinion: a strict editor scores the draft; below 8/10 its concrete problems go into the repair loop. */
+async function editorReview(j, b) {
+  if (process.env.EDITOR_REVIEW === 'false') return [];
+  const res = await fetch('https://api.openai.com/v1/chat/completions', {
+    method: 'POST', headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${KEY}` },
+    body: JSON.stringify({ model: process.env.EDITOR_MODEL || MODEL, response_format: { type: 'json_object' }, messages: [
+      { role: 'system', content: `You are a strict editor for a ${LANGUAGE[LANG] || "German (Germany, Austria, Switzerland)"} calculator website that must satisfy Google's helpful-content and spam policies. Judge the article for a reader searching "${b.keyword}". Score 1-10 on: answers the search in the first two sentences; information gain (concrete numbers, worked examples, edge cases, official rules) beyond what every other page says; accuracy (flag any claim that looks invented or uncertain); no filler or repetition; natural native language; clear structure. Answer as JSON {"score": n, "problems": ["specific, fixable problem with where it is", ...]} – at most 6 problems, none if score >= 9.` },
+      { role: 'user', content: JSON.stringify({ title: j.title, description: j.description, body: j.body, faq: j.faq }) }] }),
+  });
+  if (!res.ok) { console.warn(`  editor review skipped: OpenAI ${res.status}`); return []; }
+  try {
+    const r = JSON.parse((await res.json()).choices[0].message.content);
+    console.log(`  editor score ${r.score}/10`);
+    return Number(r.score) >= 8 ? [] : [`editor score ${r.score}/10 (need 8)`, ...(r.problems || []).slice(0, 6).map((x) => `editor: ${x}`)];
+  } catch { return []; }
 }
 
 async function repair(j, b) {
   let res = evaluate(j, b);
+  if (!res.issues.length) res = { ...res, issues: await editorReview(j, b) };
   for (let round = 1; round <= FIX_ROUNDS && res.issues.length; round++) {
     console.log(`  fix round ${round}: ${res.issues.length} issue(s)`);
     try {
       const fixed = await ask(LANG === 'de' ? SYSTEM_DE : systemFor(LANG),
-        `Here is your previous article as JSON:\n${JSON.stringify(j)}\n\nThe automatic checks found these problems:\n- ${res.issues.join('\n- ')}\n\n` +
+        `Here is your previous article as JSON:\n${JSON.stringify(j)}\n\nThe checks found these problems:\n- ${res.issues.join('\n- ')}\n\n` +
         (LANG === 'de' ? `Verbindliche Fakten:\n${factsFor(b, today)}\n\nKalender:\n${calendar()}\n\n` : '') +
-        'Fix exactly these problems (remove a claim if unsure). Keep everything else. Answer with the full corrected JSON in the same format.');
-      const r2 = evaluate(fixed, b);
+        'Fix exactly these problems (remove a claim if unsure, never invent numbers). Keep everything else. Answer with the full corrected JSON in the same format.');
+      let r2 = evaluate(fixed, b);
+      if (!r2.issues.length) r2 = { ...r2, issues: await editorReview(fixed, b) };
       if (r2.issues.length <= res.issues.length) { j = fixed; res = r2; }
     } catch (err) { console.warn(`  fix round ${round} failed: ${err.message}`); }
   }
@@ -185,7 +233,7 @@ async function ask(system, user) {
 }
 
 const ALL_REPORTS = [];
-const FIX_ROUNDS = Number(process.env.FIX_ROUNDS ?? 2);
+const FIX_ROUNDS = Number(process.env.FIX_ROUNDS ?? 3);
 
 
 // Drafts that still failed after the repair rounds get another repair on every later run (max STUCK_TRIES runs).

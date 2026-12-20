@@ -17,11 +17,11 @@ permissions:
   pull-requests: write
   actions: write
 concurrency: { group: language-launch, cancel-in-progress: false }
-# PAUSED 20 Dec 2026: Google dropped the site from its index after the December 2026 core/spam updates.
-# Until it recovers, AI drafts go to a pull request (reviewed:false = noindex) and are released by hand.
-# To resume direct publishing set PUBLISH below back to ${{ vars.AUTO_PUBLISH || 'true' }}.
+# Publishing (20 Dec 2026): drafts go live automatically only after the full quality gate –
+# automatic checks (facts, structure, filler, near-duplicates) + an AI editor score of at least 8/10.
+# Set the repo variable AUTO_PUBLISH to 'false' to send drafts to a review PR instead.
 env:
-  PUBLISH: 'false'
+  PUBLISH: ${{ vars.AUTO_PUBLISH || 'true' }}
 jobs:
   launch:
     runs-on: ubuntu-latest

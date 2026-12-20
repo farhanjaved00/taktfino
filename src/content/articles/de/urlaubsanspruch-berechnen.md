@@ -7,7 +7,7 @@ category: work
 tool: workdays
 translationKey: vacation-entitlement
 date: 2026-11-18
-updated: 2026-11-18
+updated: 2026-12-20
 author: author
 reviewed: true
 sources:
@@ -48,6 +48,19 @@ Eine Mitarbeiterin beginnt am 1. Juli, Vertrag: 30 Urlaubstage bei Fünf-Tage-Wo
 - 30 ÷ 12 × 6 volle Monate = **15 Urlaubstage** für das Eintrittsjahr.
 
 Bruchteile von mindestens einem halben Tag werden nach § 5 Abs. 2 BUrlG auf volle Tage aufgerundet.
+
+## Teilurlaub nach Eintrittsmonat
+
+Wer bis zum 30. Juni anfängt, erfüllt die Wartezeit noch im selben Jahr und erhält den vollen Jahresurlaub. Bei Eintritt ab dem 1. Juli gibt es für jeden vollen Monat ein Zwölftel; Bruchteile ab einem halben Tag werden aufgerundet (§ 5 BUrlG).
+
+| Eintritt | Volle Monate | 20 Tage/Jahr | 24 Tage/Jahr | 30 Tage/Jahr |
+| --- | --- | --- | --- | --- |
+| 1. Juli | 6 | 10 Tage | 12 Tage | 15 Tage |
+| 1. August | 5 | 8,33 Tage | 10 Tage | 13 Tage |
+| 1. September | 4 | 7 Tage | 8 Tage | 10 Tage |
+| 1. Oktober | 3 | 5 Tage | 6 Tage | 8 Tage |
+| 1. November | 2 | 3,33 Tage | 4 Tage | 5 Tage |
+| 1. Dezember | 1 | 2 Tage | 2 Tage | 3 Tage |
 
 ## Weitere Fälle
 
