@@ -9,7 +9,8 @@ translationKey: 35-stunden-woche-wieviel-im-monat
 date: 2026-12-14
 updated: 2026-12-19
 author: author
-reviewed: true
+reviewer: reviewer
+reviewed: false
 faq:
   - q: "Wie viele Stunden sind 35 Stunden pro Woche im Monat?"
     a: "Im Durchschnitt ergeben 35 Stunden pro Woche etwa 151,55 Monatsstunden. Die exakte Stundenzahl schwankt geringfügig, je nach Anzahl der Arbeitstage und Feiertage."

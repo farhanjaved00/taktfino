@@ -9,7 +9,8 @@ translationKey: kalender-2027
 date: 2026-11-30
 updated: 2026-12-05
 author: author
-reviewed: true
+reviewer: reviewer
+reviewed: false
 faq:
   - q: "Wie viele Kalenderwochen hat 2027?"
     a: "Das Jahr 2027 hat exakt 52 Kalenderwochen nach ISO-Norm."

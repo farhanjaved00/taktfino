@@ -9,7 +9,8 @@ translationKey: gleitzeit
 date: 2026-12-04
 updated: 2026-12-05
 author: author
-reviewed: true
+reviewer: reviewer
+reviewed: false
 faq:
   - q: "Gilt die Pausenpflicht auch bei Gleitzeit?"
     a: "Ja, die gesetzlichen Pausenregelungen (zum Beispiel mindestens 30 Minuten Pause ab 6 Stunden Arbeit in Deutschland) gelten auch bei Gleitzeit, unabhängig davon, wie flexibel gearbeitet wird."

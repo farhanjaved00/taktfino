@@ -9,7 +9,8 @@ translationKey: mindestlohn-oesterreich
 date: 2026-12-03
 updated: 2026-12-05
 author: author
-reviewed: true
+reviewer: reviewer
+reviewed: false
 faq:
   - q: "Gibt es in Österreich einen gesetzlichen Mindestlohn?"
     a: "Nein, Lohnuntergrenzen entstehen ausschließlich durch branchenspezifische Kollektivverträge, nicht durch ein Gesetz."

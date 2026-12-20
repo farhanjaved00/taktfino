@@ -9,7 +9,8 @@ translationKey: minijob-2027
 date: 2026-11-20
 updated: 2026-11-21
 author: author
-reviewed: true
+reviewer: reviewer
+reviewed: false
 faq:
   - q: "Wie viel darf ich 2027 im Minijob verdienen?"
     a: "2027 liegt die Minijob-Grenze in Deutschland voraussichtlich bei 633 € brutto pro Monat."

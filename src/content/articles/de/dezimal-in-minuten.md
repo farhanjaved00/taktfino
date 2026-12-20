@@ -9,7 +9,8 @@ translationKey: dezimal-in-minuten
 date: 2026-12-07
 updated: 2026-12-13
 author: author
-reviewed: true
+reviewer: reviewer
+reviewed: false
 faq:
   - q: "Wie wandle ich 7,8 Stunden in Minuten um?"
     a: "7,8 Stunden mal 60 ergibt 468 Minuten."

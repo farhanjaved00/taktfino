@@ -29,7 +29,7 @@ export const IMPRINT = {
  * Keeps the editorial policy honest: when true it does not promise a human review of every page.
  * Change both together.
  */
-export const AUTO_PUBLISH = true;
+export const AUTO_PUBLISH = false; // paused 20 Dec 2026 (see .github/workflows/articles.yml)
 
 /** Authors and reviewers (E-E-A-T). Pages reference them by id. */
 export const PEOPLE = {

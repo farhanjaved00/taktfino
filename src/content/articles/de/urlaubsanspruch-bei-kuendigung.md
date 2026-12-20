@@ -9,7 +9,8 @@ translationKey: urlaubsanspruch-bei-kuendigung
 date: 2026-12-09
 updated: 2026-12-13
 author: author
-reviewed: true
+reviewer: reviewer
+reviewed: false
 faq:
   - q: "Wie viel Urlaub steht mir bei Kündigung zu?"
     a: "Scheiden Sie bis zum 30. Juni aus, steht Ihnen für jeden vollen Monat ein Zwölftel des Jahresurlaubs zu. Ab dem 1. Juli besteht meist der volle Jahresurlaub, wenn die sechsmonatige Wartezeit erfüllt ist. Bereits genommene Tage werden abgezogen."

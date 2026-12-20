@@ -9,7 +9,8 @@ translationKey: arbeitszeitkonto
 date: 2026-12-16
 updated: 2026-12-19
 author: author
-reviewed: true
+reviewer: reviewer
+reviewed: false
 faq:
   - q: "Wie viele Minusstunden darf man haben?"
     a: "Wie viele Minusstunden zulässig sind, legen Arbeitsvertrag, Tarifvertrag oder Betriebsvereinbarung fest. Dort steht meist auch, bis wann sie ausgeglichen werden müssen."

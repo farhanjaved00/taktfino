@@ -9,7 +9,8 @@ translationKey: wie-viele-wochen-hat-ein-jahr
 date: 2026-11-27
 updated: 2026-12-05
 author: author
-reviewed: true
+reviewer: reviewer
+reviewed: false
 faq:
   - q: "Hat 2026 53 Kalenderwochen?"
     a: "Ja, 2026 hat nach ISO 8601 53 Kalenderwochen, weil der 1. Januar 2026 ein Donnerstag ist. Die nächsten Jahre mit 53 Kalenderwochen sind 2032 und 2037."

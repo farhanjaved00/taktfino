@@ -19,6 +19,11 @@ permissions:
   pull-requests: write
   actions: write
 concurrency: { group: articles, cancel-in-progress: false }
+# PAUSED 20 Dec 2026: Google dropped the site from its index after the December 2026 core/spam updates.
+# Until it recovers, AI drafts go to a pull request (reviewed:false = noindex) and are released by hand.
+# To resume direct publishing set PUBLISH below back to ${{ vars.AUTO_PUBLISH || 'true' }}.
+env:
+  PUBLISH: 'false'
 jobs:
   draft:
     runs-on: ubuntu-latest
@@ -35,7 +40,7 @@ jobs:
           OPENAI_MODEL: ${{ vars.OPENAI_MODEL || 'gpt-4.1' }}
           ARTICLES_PER_RUN: ${{ github.event.inputs.count || vars.ARTICLES_PER_RUN || '1' }}
           LANG_CODE: ${{ github.event.inputs.lang || 'all' }}
-          AUTO_PUBLISH: ${{ vars.AUTO_PUBLISH || 'true' }}
+          AUTO_PUBLISH: ${{ env.PUBLISH }}
           PR_BODY: ${{ runner.temp }}/pr-body.md
         run: npx tsx scripts/generate-articles.mjs
       - name: Check the site still builds
@@ -43,7 +48,7 @@ jobs:
       - name: Run summary
         run: cat "${{ runner.temp }}/pr-body.md" >> "$GITHUB_STEP_SUMMARY" || true
       - name: Publish directly (AUTO_PUBLISH)
-        if: vars.AUTO_PUBLISH != 'false'
+        if: env.PUBLISH == 'true'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -51,11 +56,11 @@ jobs:
           git diff --cached --quiet && echo "nothing new" && exit 0
           git commit -m "Add AI-drafted guides" && git push
       - name: Ping search engines (bot pushes don't trigger other workflows, so start IndexNow explicitly)
-        if: vars.AUTO_PUBLISH != 'false'
+        if: env.PUBLISH == 'true'
         env: { GH_TOKEN: '${{ github.token }}' }
         run: gh workflow run indexnow.yml --ref main || true
       - name: Open pull request for review
-        if: vars.AUTO_PUBLISH == 'false'
+        if: env.PUBLISH != 'true'
         uses: peter-evans/create-pull-request@v7
         with:
           branch: drafts/${{ github.run_id }}

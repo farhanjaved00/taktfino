@@ -9,7 +9,8 @@ translationKey: maximale-arbeitszeit-pro-tag
 date: 2026-12-11
 updated: 2026-12-13
 author: author
-reviewed: true
+reviewer: reviewer
+reviewed: false
 faq:
   - q: "Wie viele Stunden darf ich pro Tag maximal arbeiten?"
     a: "In Deutschland sind 8 Stunden vorgesehen; mit Ausgleich sind bis zu 10 Stunden pro Tag erlaubt."

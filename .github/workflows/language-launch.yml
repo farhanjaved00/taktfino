@@ -17,6 +17,11 @@ permissions:
   pull-requests: write
   actions: write
 concurrency: { group: language-launch, cancel-in-progress: false }
+# PAUSED 20 Dec 2026: Google dropped the site from its index after the December 2026 core/spam updates.
+# Until it recovers, AI drafts go to a pull request (reviewed:false = noindex) and are released by hand.
+# To resume direct publishing set PUBLISH below back to ${{ vars.AUTO_PUBLISH || 'true' }}.
+env:
+  PUBLISH: 'false'
 jobs:
   launch:
     runs-on: ubuntu-latest
@@ -39,14 +44,14 @@ jobs:
         env:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           OPENAI_MODEL: ${{ vars.OPENAI_MODEL || 'gpt-4.1' }}
-          AUTO_PUBLISH: ${{ vars.AUTO_PUBLISH || 'true' }}
+          AUTO_PUBLISH: ${{ env.PUBLISH }}
           PR_BODY: ${{ runner.temp }}/pr-body.md
         run: npx tsx scripts/draft-locale.ts ${{ steps.pick.outputs.lang }} --live
       - name: Check the site still builds
         if: steps.pick.outputs.lang != ''
         run: npm test && npm run build && node scripts/check-links.mjs
       - name: Publish directly (AUTO_PUBLISH)
-        if: steps.pick.outputs.lang != '' && vars.AUTO_PUBLISH != 'false'
+        if: steps.pick.outputs.lang != '' && env.PUBLISH == 'true'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -55,7 +60,7 @@ jobs:
           gh workflow run indexnow.yml --ref main || true
         env: { GH_TOKEN: '${{ github.token }}' }
       - name: Open pull request for review
-        if: steps.pick.outputs.lang != '' && vars.AUTO_PUBLISH == 'false'
+        if: steps.pick.outputs.lang != '' && env.PUBLISH != 'true'
         uses: peter-evans/create-pull-request@v7
         with:
           branch: locale/${{ steps.pick.outputs.lang }}
