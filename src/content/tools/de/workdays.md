@@ -7,9 +7,12 @@ description: "Arbeitstage-Rechner: Arbeitstage zwischen zwei Daten berechnen –
 h1: "Arbeitstage-Rechner"
 answer: "Die Zahl der Arbeitstage ergibt sich aus allen Tagen eines Zeitraums minus Wochenenden und minus gesetzlichen Feiertagen, die auf einen Arbeitstag fallen. Weil Feiertage je Bundesland verschieden sind, hat zum Beispiel Nordrhein-Westfalen 2027 254 Arbeitstage (Montag bis Freitag), Niedersachsen 256 und Bayern 253."
 related: ["days", "worktime", "overtime", "hours"]
-updated: 2026-11-18
+updated: 2026-12-20
 author: author
 reviewed: true
+sources:
+  - label: "§ 3 BUrlG – Dauer des Urlaubs (Werktage)"
+    url: "https://www.gesetze-im-internet.de/burlg/__3.html"
 faq:
   - q: "Wie viele Arbeitstage hat 2027?"
     a: "Bei einer Fünf-Tage-Woche je nach Bundesland zwischen 253 (Baden-Württemberg, Bayern) und 256 (z. B. Brandenburg, Bremen, Hamburg, Niedersachsen, Schleswig-Holstein). 2027 gibt es 261 Wochentage von Montag bis Freitag."
@@ -59,6 +62,37 @@ Arbeitstage mit Feiertagstabelle und Monatsübersicht für einzelne Bundeslände
 - [Arbeitstage Hessen](/de/arbeitstage-rechner/hessen/)
 
 Kalendertage ohne Feiertagsabzug zwischen zwei Daten berechnet der [Tage-Rechner](/de/tage-rechner/).
+
+## Arbeitstage je Bundesland 2026 bis 2028
+
+Fünf-Tage-Woche (Montag bis Freitag), abzüglich der landesweiten gesetzlichen Feiertage; in Bayern einschließlich Mariä Himmelfahrt wie in den meisten Gemeinden:
+
+| Bundesland | 2026 | 2027 | 2028 |
+| --- | --- | --- | --- |
+| Baden-Württemberg | 252 | 253 | 249 |
+| Bayern | 252 | 253 | 248 |
+| Berlin | 254 | 255 | 251 |
+| Brandenburg | 254 | 256 | 251 |
+| Bremen | 254 | 256 | 251 |
+| Hamburg | 254 | 256 | 251 |
+| Hessen | 253 | 255 | 251 |
+| Mecklenburg-Vorpommern | 254 | 255 | 250 |
+| Niedersachsen | 254 | 256 | 251 |
+| Nordrhein-Westfalen | 253 | 254 | 250 |
+| Rheinland-Pfalz | 253 | 254 | 250 |
+| Saarland | 253 | 254 | 249 |
+| Sachsen | 253 | 255 | 250 |
+| Sachsen-Anhalt | 253 | 255 | 250 |
+| Schleswig-Holstein | 254 | 256 | 251 |
+| Thüringen | 254 | 255 | 250 |
+
+2028 gibt es weniger Arbeitstage, weil mehrere Feiertage auf Wochentage fallen, etwa der Tag der Arbeit (Montag) und der Tag der Deutschen Einheit (Dienstag).
+
+## Arbeitstage oder Werktage?
+
+**Arbeitstage** sind die Tage, an denen Sie tatsächlich arbeiten – bei den meisten Montag bis Freitag. **Werktage** sind nach § 3 Abs. 2 BUrlG alle Kalendertage, die nicht Sonn- oder gesetzliche Feiertage sind; der Samstag zählt also mit. Deshalb beträgt der gesetzliche Mindesturlaub 24 Werktage, was bei einer Fünf-Tage-Woche 20 Arbeitstagen entspricht.
+
+Für Lieferfristen, Behördenfristen oder Urlaubsanträge lohnt sich der genaue Blick, welcher Begriff gemeint ist. Der Rechner zählt standardmäßig Montag bis Freitag; Arbeitstage pro Woche lassen sich anpassen.
 
 ## Wofür man Arbeitstage braucht
 

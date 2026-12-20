@@ -7,7 +7,7 @@ description: "Stundenrechner: Stunden zwischen zwei Uhrzeiten berechnen, Zeiten 
 h1: "Stundenrechner"
 answer: "Mit dem Stundenrechner berechnen Sie die Dauer zwischen zwei Uhrzeiten abzüglich Pause, addieren oder subtrahieren beliebig viele Zeiten und rechnen Stunden:Minuten in Dezimalstunden um. Faustregel: Minuten geteilt durch 60 ergibt den Dezimalanteil – 45 Minuten sind 0,75 Stunden, 7:45 also 7,75 Stunden."
 related: ["worktime", "minutes", "overtime", "wage"]
-updated: 2026-11-18
+updated: 2026-12-20
 author: author
 reviewed: true
 faq:
@@ -46,6 +46,23 @@ Der Stundenrechner hat drei Teile:
 - **Industrieminuten** = Minuten ÷ 60 × 100.
 
 Viele Lohnabrechnungen und Zeiterfassungssysteme arbeiten mit Dezimalstunden, weil man damit direkt mit dem Stundenlohn multiplizieren kann: 7,75 Stunden × 16 € = 124 €.
+
+## Schichten über Mitternacht
+
+| Beginn | Ende | Pause | Arbeitszeit | Dezimal |
+| --- | --- | --- | --- | --- |
+| 22:00 | 06:00 | 30 Min. | 7:30 | 7,50 |
+| 21:00 | 05:30 | 45 Min. | 7:45 | 7,75 |
+| 18:00 | 02:15 | 30 Min. | 7:45 | 7,75 |
+| 23:30 | 07:45 | 45 Min. | 7:30 | 7,50 |
+
+Liegt das Ende vor dem Beginn, rechnet der Stundenrechner automatisch über Mitternacht: Bis 24 Uhr und ab 0 Uhr werden addiert, dann wird die Pause abgezogen.
+
+## Wochensumme und Soll-Stunden
+
+Eine Woche mit 7:30 + 8:15 + 8:00 + 7:45 + 6:30 Stunden ergibt 38:00 Stunden. Bei einem Vertrag über 40 Stunden fehlen 2:00 Stunden, bei 37,5 Stunden sind es 0:30 Überstunden. Plus- und Minusstunden über mehrere Wochen verwaltet der [Überstundenrechner](/de/ueberstundenrechner/).
+
+Zum Abrechnen werden Stunden meist als Dezimalzahl gebraucht: 38:00 Stunden sind 38,00, 38:20 Stunden sind 38,33. Eine Tabelle für jede Minute finden Sie unter [Industrieminuten](/de/arbeitszeit/industrieminuten-tabelle/).
 
 ## Varianten
 

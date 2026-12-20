@@ -7,9 +7,12 @@ description: "Aktuelle Kalenderwoche auf einen Blick, Datum in KW umrechnen und 
 h1: "Kalenderwoche: Welche KW haben wir?"
 answer: "Eine Kalenderwoche (KW) beginnt in Deutschland, Österreich und der Schweiz immer am Montag und endet am Sonntag. KW 1 ist die Woche mit dem ersten Donnerstag des Jahres – deshalb hat 2026 genau 53 Kalenderwochen und 2027 nur 52. Oben sehen Sie die aktuelle KW, darunter alle Wochen mit Datum."
 related: ["days", "workdays", "worktime", "age"]
-updated: 2026-11-18
+updated: 2026-12-20
 author: author
 reviewed: true
+sources:
+  - label: "ISO 8601 – Date and time format"
+    url: "https://www.iso.org/iso-8601-date-and-time-format.html"
 faq:
   - q: "Wann beginnt die Kalenderwoche 1?"
     a: "KW 1 ist die erste Woche, die mindestens vier Tage im neuen Jahr hat – also die Woche mit dem ersten Donnerstag. Der 4. Januar liegt deshalb immer in KW 1. 2027 beginnt KW 1 am Montag, 4. Januar."
@@ -46,6 +49,33 @@ Rund um den Jahreswechsel kann das **KW-Jahr** vom Kalenderjahr abweichen. Geben
 - **KW 1** ist die Woche, in der der erste Donnerstag des Jahres liegt. Gleichbedeutend: die Woche mit dem 4. Januar.
 - Ein Jahr hat **52 oder 53** Kalenderwochen. 53 Wochen hat es, wenn es an einem Donnerstag beginnt – oder als Schaltjahr an einem Mittwoch.
 - Diese Regel gilt in Deutschland, Österreich, der Schweiz und den meisten europäischen Ländern.
+
+## Jahre mit 53 Kalenderwochen
+
+| Jahr | Kalenderwochen | Jahresbeginn |
+| --- | --- | --- |
+| 2024 | 52 | – |
+| 2025 | 52 | – |
+| 2026 | 53 | Donnerstag, 1.1.2026 |
+| 2027 | 52 | – |
+| 2028 | 52 | – |
+| 2032 | 53 | Schaltjahr, Donnerstag, 1.1.2032 |
+
+Ein Jahr hat 53 Kalenderwochen, wenn es mit einem Donnerstag beginnt – oder, in einem Schaltjahr, mit einem Mittwoch. In allen anderen Jahren sind es 52.
+
+## Wann beginnt KW 1?
+
+| Jahr | KW 1 beginnt am |
+| --- | --- |
+| 2026 | Montag, 29.12.2025 |
+| 2027 | Montag, 04.01.2027 |
+| 2028 | Montag, 03.01.2028 |
+
+KW 1 ist immer die Woche mit dem 4. Januar. Deshalb können die ersten Januartage noch zur letzten Woche des Vorjahres gehören – am 1. Januar 2027 ist zum Beispiel noch KW 53 des Jahres 2026.
+
+## Kalenderwochen in anderen Ländern
+
+Deutschland, Österreich und die Schweiz zählen nach ISO 8601 (Woche ab Montag). In den USA und Kanada beginnt die Woche am Sonntag, und KW 1 ist die Woche mit dem 1. Januar – Wochennummern können deshalb um eine Woche abweichen. Bei internationalen Terminen lohnt es sich, zusätzlich das Datum zu nennen.
 
 ## Wofür man Kalenderwochen braucht
 
