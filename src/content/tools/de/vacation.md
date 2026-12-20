@@ -7,10 +7,12 @@ description: "Urlaubsrechner: Urlaubstage berechnen – Anspruch bei Teilzeit, b
 h1: "Urlaubsrechner: Wie viele Urlaubstage stehen mir zu?"
 answer: "Ihr Urlaubsanspruch ergibt sich aus den Urlaubstagen laut Vertrag, umgerechnet auf Ihre Arbeitstage pro Woche: 30 Tage bei Vollzeit sind bei drei Arbeitstagen 18 Tage. Wer nach dem 30. Juni anfängt oder bis 30. Juni ausscheidet, bekommt ein Zwölftel pro vollem Monat. Gesetzlich garantiert sind mindestens 20 Tage bei einer Fünf-Tage-Woche."
 related: ["workdays", "notice", "days", "parental"]
-updated: 2026-11-18
+updated: 2026-12-20
 author: author
 reviewed: true
 sources:
+  - label: "§ 7 BUrlG – Zeitpunkt, Übertragbarkeit und Abgeltung des Urlaubs"
+    url: "https://www.gesetze-im-internet.de/burlg/__7.html"
   - label: "Bundesurlaubsgesetz (BUrlG)"
     url: "https://www.gesetze-im-internet.de/burlg/"
   - label: "§ 208 SGB IX – Zusatzurlaub"
@@ -50,6 +52,22 @@ Der Rechner zeigt Ihren Anspruch, die angewendete Regel, den Anspruch für ein v
 - **Teilurlaub (§ 5 BUrlG):** ein Zwölftel für jeden vollen Monat, wenn Sie im Kalenderjahr die Wartezeit nicht erfüllen (Eintritt nach dem 30. Juni) oder bis zum 30. Juni ausscheiden.
 - **Austritt nach dem 30. Juni:** Der volle gesetzliche Urlaub bleibt erhalten; ob zusätzlicher Vertragsurlaub anteilig gekürzt wird, regelt der Arbeitsvertrag.
 - **Schwerbehinderung:** fünf zusätzliche Arbeitstage bei einer Fünf-Tage-Woche.
+
+## Wann verfällt Urlaub?
+
+Urlaub muss grundsätzlich im laufenden Kalenderjahr genommen werden. Eine Übertragung bis zum 31. März des Folgejahres ist nur aus dringenden betrieblichen oder persönlichen Gründen erlaubt (§ 7 Abs. 3 BUrlG). Nach der Rechtsprechung des Bundesarbeitsgerichts verfällt der Urlaub aber nur, wenn der Arbeitgeber Sie rechtzeitig auf den Resturlaub und den drohenden Verfall hingewiesen hat. Ohne diesen Hinweis bleibt der Anspruch bestehen.
+
+## Urlaub bei Kündigung
+
+Endet das Arbeitsverhältnis, wird Resturlaub zuerst während der Kündigungsfrist genommen. Was nicht mehr genommen werden kann, muss der Arbeitgeber auszahlen (Urlaubsabgeltung, § 7 Abs. 4 BUrlG). Wer in der zweiten Jahreshälfte ausscheidet, behält mindestens den vollen gesetzlichen Urlaub, also 20 Tage bei einer Fünf-Tage-Woche.
+
+## Teilzeit mit wechselnden Arbeitstagen
+
+Arbeiten Sie nicht jede Woche gleich viele Tage, rechnen Sie mit den Arbeitstagen im Jahr:
+
+**Urlaub = Vertragsurlaub × eigene Arbeitstage im Jahr ÷ Arbeitstage bei Vollzeit im Jahr**
+
+Beispiel: 30 Tage Vertragsurlaub, Vollzeit wären 260 Arbeitstage, Sie arbeiten an 156 Tagen im Jahr. 30 × 156 ÷ 260 = **18 Urlaubstage**.
 
 ## Varianten
 

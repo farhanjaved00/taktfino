@@ -7,10 +7,12 @@ description: "Kündigungsfrist berechnen: Wann endet das Arbeitsverhältnis? Fü
 h1: "Kündigungsfrist-Rechner"
 answer: "Die gesetzliche Kündigungsfrist in Deutschland beträgt 4 Wochen zum 15. oder zum Monatsende. Kündigt der Arbeitgeber, verlängert sie sich mit der Betriebszugehörigkeit: ab 2 Jahren auf 1 Monat bis zu 7 Monaten ab 20 Jahren, jeweils zum Monatsende. In der Probezeit gelten 2 Wochen. Entscheidend ist der Tag, an dem die Kündigung zugeht."
 related: ["workdays", "days", "timesheet", "overtime"]
-updated: 2026-11-18
+updated: 2026-12-20
 author: author
 reviewed: true
 sources:
+  - label: "§ 159 SGB III – Ruhen bei Sperrzeit"
+    url: "https://www.gesetze-im-internet.de/sgb_3/__159.html"
   - label: "§ 622 BGB – Kündigungsfristen bei Arbeitsverhältnissen"
     url: "https://www.gesetze-im-internet.de/bgb/__622.html"
   - label: "§ 623 BGB – Schriftform der Kündigung"
@@ -55,6 +57,23 @@ Sie sehen den letzten Tag des Arbeitsverhältnisses, die angewendete Regel, Ihre
 - **Abweichungen:** Tarifverträge können kürzere oder längere Fristen festlegen. Arbeitsverträge dürfen die Frist für den Arbeitgeber verlängern, aber nicht verkürzen – Ausnahmen gibt es für Aushilfen bis zu drei Monaten und Kleinbetriebe mit bis zu 20 Beschäftigten.
 
 Österreich und die Schweiz haben eigene Kündigungsregeln; der Rechner gilt für Arbeitsverhältnisse in Deutschland.
+
+## Wann ist die Kündigung zugegangen?
+
+Die Frist beginnt mit dem **Zugang**, nicht mit dem Datum auf dem Schreiben. Zugegangen ist eine Kündigung, sobald sie so in Ihren Bereich gelangt, dass Sie sie unter normalen Umständen lesen können:
+
+| Übermittlung | Zugang |
+| --- | --- |
+| Persönliche Übergabe | sofort |
+| Einwurf in den Briefkasten | wenn üblicherweise mit der Leerung zu rechnen ist – ein Einwurf am späten Abend gilt meist erst am nächsten Tag |
+| Einwurf-Einschreiben | mit dem Einwurf in den Briefkasten |
+| Übergabe-Einschreiben | erst mit der Abholung, wenn niemand zu Hause war |
+
+Ein Urlaub schiebt den Zugang nicht hinaus: Liegt die Kündigung im Briefkasten, läuft die Frist auch, wenn Sie verreist sind.
+
+## Aufhebungsvertrag statt Kündigung
+
+Bei einem Aufhebungsvertrag einigen sich Arbeitgeber und Arbeitnehmer auf ein Ende – Kündigungsfristen gelten dann nicht. Prüfen Sie vorher die Folgen: Die Agentur für Arbeit kann eine Sperrzeit beim Arbeitslosengeld verhängen, wenn kein wichtiger Grund für die Auflösung vorliegt.
 
 ## Nach der Kündigung
 

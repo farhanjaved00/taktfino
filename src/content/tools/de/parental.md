@@ -7,10 +7,12 @@ description: "Elternzeit-Rechner: Ende der Elternzeit, späteste Anmeldung beim 
 h1: "Elternzeit-Rechner"
 answer: "Jeder Elternteil hat Anspruch auf bis zu drei Jahre Elternzeit pro Kind. Sie muss schriftlich beim Arbeitgeber angemeldet werden: spätestens sieben Wochen vor Beginn, für Zeiten nach dem dritten Geburtstag 13 Wochen vorher. Der Rechner zeigt das Ende der Elternzeit, die Anmeldefrist und ab wann der besondere Kündigungsschutz gilt."
 related: ["maternity", "days", "workdays", "vacation"]
-updated: 2026-11-18
+updated: 2026-12-20
 author: author
 reviewed: true
 sources:
+  - label: "§ 2 BEEG – Höhe des Elterngeldes"
+    url: "https://www.gesetze-im-internet.de/beeg/__2.html"
   - label: "§ 15 BEEG – Anspruch auf Elternzeit"
     url: "https://www.gesetze-im-internet.de/beeg/__15.html"
   - label: "§ 16 BEEG – Inanspruchnahme der Elternzeit"
@@ -50,6 +52,18 @@ Sie sehen das Ende der Elternzeit, bis wann Sie sie spätestens anmelden müssen
 - **Aufteilung:** Jeder Elternteil kann die Elternzeit auf drei Zeitabschnitte verteilen.
 - **Anmeldung:** schriftlich; für die Zeit bis zum dritten Geburtstag sieben Wochen vorher, mit der Erklärung, für welche Zeiten innerhalb von zwei Jahren Elternzeit genommen wird.
 - **Kündigungsschutz:** ab der Anmeldung, frühestens acht Wochen vor Beginn (bei Zeiten nach dem dritten Geburtstag 14 Wochen), bis zum Ende der Elternzeit.
+
+## Wie lange und wie aufgeteilt?
+
+Jeder Elternteil kann bis zu drei Jahre Elternzeit nehmen, bis zum 8. Geburtstag des Kindes. Davon dürfen bis zu 24 Monate zwischen dem 3. und 8. Geburtstag liegen (§ 15 Abs. 2 BEEG). Jeder Elternteil kann seine Elternzeit auf bis zu drei Abschnitte verteilen (§ 16 Abs. 1 BEEG); beide Eltern können gleichzeitig in Elternzeit sein.
+
+## Teilzeit während der Elternzeit
+
+Während der Elternzeit dürfen Sie bis zu 32 Stunden pro Woche im Monatsdurchschnitt arbeiten (§ 15 Abs. 4 BEEG). In Betrieben mit mehr als 15 Beschäftigten besteht unter weiteren Voraussetzungen ein Anspruch auf diese Teilzeit.
+
+## Elternzeit und Elterngeld
+
+Elternzeit ist die Freistellung vom Job, Elterngeld die Geldleistung dafür – beides wird getrennt beantragt: die Elternzeit beim Arbeitgeber, das Elterngeld bei der Elterngeldstelle. Das Basiselterngeld beträgt in der Regel 65 bis 67 % des Nettoeinkommens vor der Geburt, mindestens 300 € und höchstens 1.800 € im Monat (§ 2 BEEG).
 
 ## Varianten
 

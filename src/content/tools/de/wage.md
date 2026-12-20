@@ -7,10 +7,12 @@ description: "Stundenlohnrechner: Monatsgehalt in Stundenlohn umrechnen und umge
 h1: "Stundenlohnrechner: Monatsgehalt ↔ Stundenlohn"
 answer: "Den Stundenlohn berechnen Sie mit der Formel Monatsgehalt ÷ (Wochenstunden × 4,33). Bei 3.000 € brutto und 40 Stunden pro Woche sind das 3.000 ÷ 173,33 = 17,31 € pro Stunde. Der Rechner rechnet in beide Richtungen und prüft den gesetzlichen Mindestlohn: 13,90 € seit 1. Januar 2026, 14,60 € ab 1. Januar 2027."
 related: ["worktime", "overtime", "hours", "workdays"]
-updated: 2026-11-18
+updated: 2026-12-20
 author: author
 reviewed: true
 sources:
+  - label: "§ 8 SGB IV – Geringfügige Beschäftigung"
+    url: "https://www.gesetze-im-internet.de/sgb_4/__8.html"
   - label: "Mindestlohn – Bundesministerium für Arbeit und Soziales"
     url: "https://www.bmas.de/DE/Arbeit/Arbeitsrecht/Mindestlohn/mindestlohn.html"
   - label: "Mindestlohngesetz (MiLoG)"
@@ -52,6 +54,29 @@ Sie sehen zusätzlich das Jahresgehalt bei 12 Monatsgehältern und die durchschn
 - **Jahresgehalt** = Monatsgehalt × 12 (plus eventuelles Urlaubs- oder Weihnachtsgeld)
 
 Manche Arbeitgeber rechnen mit 4,35 Wochen oder mit den tatsächlichen Arbeitstagen eines Monats. Die Unterschiede liegen meist unter einem Prozent.
+
+## Jahresgehalt in Stundenlohn
+
+Bei 40 Stunden pro Woche arbeiten Sie im Jahr 52 × 40 = 2.080 Stunden:
+
+| Jahresgehalt brutto | Pro Monat (12 Gehälter) | Stundenlohn |
+| --- | --- | --- |
+| 30.000 € | 2.500,00 € | 14,42 € |
+| 35.000 € | 2.916,67 € | 16,83 € |
+| 40.000 € | 3.333,33 € | 19,23 € |
+| 45.000 € | 3.750,00 € | 21,63 € |
+| 50.000 € | 4.166,67 € | 24,04 € |
+| 60.000 € | 5.000,00 € | 28,85 € |
+
+Bekommen Sie Urlaubs- oder Weihnachtsgeld, rechnen Sie mit dem Jahresbetrag inklusive dieser Zahlungen – sonst ist der Stundenlohn zu niedrig angesetzt.
+
+## Minijob 2027: Grenze und Stunden
+
+Die Minijob-Grenze ist an den Mindestlohn gekoppelt (§ 8 Abs. 1a SGB IV): Mindestlohn × 130 ÷ 3, aufgerundet auf volle Euro. 2027 sind das 14,60 € × 130 ÷ 3 = 632,67 € und damit **633 € im Monat**. Bei Mindestlohn sind höchstens 633 € ÷ 14,60 € = rund 43 Stunden im Monat möglich, also etwa 10 Stunden pro Woche. Mehr zum Thema im Ratgeber [Minijob 2027](/de/lohn-gehalt/minijob-2027/).
+
+## Brutto und netto
+
+Der Rechner arbeitet mit Bruttobeträgen, weil Mindestlohn und Arbeitsverträge brutto angegeben sind. Wie viel netto bleibt, hängt von Steuerklasse, Kirchensteuer, Krankenkasse und Kinderfreibeträgen ab und lässt sich nicht pauschal sagen.
 
 ## Mindestlohn in Deutschland
 

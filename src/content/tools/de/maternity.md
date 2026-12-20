@@ -7,10 +7,14 @@ description: "Mutterschutz-Rechner: Beginn 6 Wochen vor dem Geburtstermin, Ende 
 h1: "Mutterschutz-Rechner"
 answer: "Der Mutterschutz beginnt sechs Wochen vor dem errechneten Geburtstermin und endet acht Wochen nach der Geburt – bei Frühgeburten, Mehrlingen oder einer Behinderung des Kindes nach zwölf Wochen. Kommt das Kind früher, werden die fehlenden Tage hinten angehängt. Geben Sie den Termin ein und Sie sehen alle Daten auf einen Blick."
 related: ["days", "workdays", "week", "notice"]
-updated: 2026-11-18
+updated: 2026-12-20
 author: author
 reviewed: true
 sources:
+  - label: "§ 17 MuSchG – Kündigungsverbot"
+    url: "https://www.gesetze-im-internet.de/muschg_2018/__17.html"
+  - label: "§ 19 MuSchG – Mutterschaftsgeld"
+    url: "https://www.gesetze-im-internet.de/muschg_2018/__19.html"
   - label: "§ 3 Mutterschutzgesetz – Schutzfristen vor und nach der Entbindung"
     url: "https://www.gesetze-im-internet.de/muschg_2018/__3.html"
 faq:
@@ -45,6 +49,18 @@ faq:
 - **Spätere Geburt:** Die Frist vor der Geburt verlängert sich bis zur Entbindung; die Zeit danach wird nicht gekürzt.
 
 Während des Mutterschutzes erhalten gesetzlich Versicherte Mutterschaftsgeld von der Krankenkasse und einen Zuschuss des Arbeitgebers. Details klären Sie mit Ihrer Krankenkasse.
+
+## Geld während des Mutterschutzes
+
+Gesetzlich Versicherte erhalten während der Schutzfristen **Mutterschaftsgeld** von der Krankenkasse, höchstens 13 € pro Kalendertag (§ 19 MuSchG). Den Unterschied zum durchschnittlichen Nettolohn zahlt der Arbeitgeber als Zuschuss (§ 20 MuSchG). Unterm Strich erhalten Arbeitnehmerinnen damit in der Regel ihr bisheriges Nettogehalt weiter.
+
+## Kündigungsschutz
+
+Vom Beginn der Schwangerschaft bis vier Monate nach der Entbindung ist eine Kündigung durch den Arbeitgeber grundsätzlich unzulässig (§ 17 MuSchG). Nur in besonderen Ausnahmefällen kann die zuständige Behörde eine Kündigung erlauben.
+
+## Arbeiten vor und nach der Geburt
+
+In den sechs Wochen vor dem Termin dürfen Sie arbeiten, wenn Sie das ausdrücklich wünschen; die Erklärung können Sie jederzeit widerrufen. Nach der Geburt gilt ein absolutes Beschäftigungsverbot von acht Wochen (bei Früh- und Mehrlingsgeburten zwölf Wochen), auf das Sie nicht verzichten können (§ 3 MuSchG).
 
 ## Varianten
 

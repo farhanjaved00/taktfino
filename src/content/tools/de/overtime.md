@@ -7,10 +7,12 @@ description: "Überstundenrechner: Überstunden oder Minusstunden aus Soll- und 
 h1: "Überstundenrechner"
 answer: "Überstunden sind die Differenz zwischen tatsächlich gearbeiteter Zeit und vertraglicher Sollarbeitszeit. Bei 40 Stunden Vertrag und 44 gearbeiteten Stunden sind es 4 Überstunden – bei 8 Stunden pro Tag ein halber Tag Zeitausgleich. Ob Überstunden bezahlt oder abgefeiert werden und ob es einen Zuschlag gibt, regelt Ihr Arbeits- oder Tarifvertrag."
 related: ["worktime", "hours", "wage", "workdays"]
-updated: 2026-11-18
+updated: 2026-12-20
 author: author
 reviewed: true
 sources:
+  - label: "§ 3 ArbZG – Arbeitszeit der Arbeitnehmer"
+    url: "https://www.gesetze-im-internet.de/arbzg/__3.html"
   - label: "Arbeitszeitgesetz (ArbZG)"
     url: "https://www.gesetze-im-internet.de/arbzg/"
 faq:
@@ -49,6 +51,29 @@ Der Rechner zeigt Soll, Ist, Überstunden (oder Minusstunden), Tage Zeitausgleic
 - **Auszahlung** = Überstunden × Stundenlohn × (1 + Zuschlag ÷ 100)
 
 Überstundenzuschläge sind – anders als Zuschläge für Nacht-, Sonn- und Feiertagsarbeit nach § 3b EStG – voll steuer- und sozialversicherungspflichtig.
+
+## Wie viele Überstunden sind erlaubt?
+
+Das Arbeitszeitgesetz begrenzt die Arbeitszeit, nicht die Überstunden an sich (§ 3 ArbZG):
+
+| Grenze | Regel |
+| --- | --- |
+| Pro Werktag | höchstens 8 Stunden |
+| Verlängerung | bis 10 Stunden, wenn im Schnitt von 6 Monaten oder 24 Wochen 8 Stunden pro Werktag nicht überschritten werden |
+| Pro Woche | im Durchschnitt höchstens 48 Stunden (6 Werktage × 8 Stunden) |
+| Ruhezeit | mindestens 11 Stunden zwischen zwei Arbeitstagen (§ 5 ArbZG) |
+
+Tarifverträge können abweichen. Für leitende Angestellte gilt das Arbeitszeitgesetz nicht.
+
+## Bezahlung, Zuschlag oder Freizeit?
+
+Einen gesetzlichen Anspruch auf einen Überstundenzuschlag gibt es in Deutschland nicht. Ob Überstunden bezahlt, mit Zuschlag vergütet oder durch Freizeit ausgeglichen werden, regeln Arbeitsvertrag, Tarifvertrag oder Betriebsvereinbarung. Eine Klausel „Überstunden sind mit dem Gehalt abgegolten“ ist nur wirksam, wenn klar ist, wie viele Stunden gemeint sind.
+
+| 3 Überstunden bei 20 € Stundenlohn | Vergütung |
+| --- | --- |
+| ohne Zuschlag | 60,00 € |
+| mit 25 % Zuschlag | 75,00 € |
+| mit 50 % Zuschlag | 90,00 € |
 
 ## Varianten
 

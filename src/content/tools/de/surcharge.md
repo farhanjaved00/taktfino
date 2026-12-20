@@ -7,7 +7,7 @@ description: "Nacht-, Sonntags- und Feiertagszuschläge für Ihre Schichten bere
 h1: "Zuschlagsrechner: Nacht, Sonntag, Feiertag"
 answer: "Zuschläge für Nacht-, Sonntags- und Feiertagsarbeit sind nach § 3b EStG bis zu festen Sätzen steuerfrei: Nacht 25 % (0–4 Uhr bei Beginn vor Mitternacht 40 %), Sonntag 50 %, Feiertag 125 %, Weihnachten und 1. Mai 150 %. Der Rechner zeigt für Ihre Schichten den Zuschlag und welcher Teil davon steuerfrei ist."
 related: ["worktime", "wage", "timesheet", "overtime"]
-updated: 2026-11-18
+updated: 2026-12-20
 author: author
 reviewed: true
 sources:
@@ -46,6 +46,16 @@ Der Rechner teilt jede Schicht minutengenau in Nacht-, Sonntags- und Feiertagsze
 | 24.12. ab 14 Uhr, 25. und 26.12., 1. Mai | 150 % |
 
 Nachtzuschläge können zu Sonntags- oder Feiertagszuschlägen hinzukommen. Fällt ein Feiertag auf einen Sonntag, gilt nur der Feiertagssatz. Steuerfrei ist der Zuschlag nur auf einen Grundlohn von höchstens 50 € pro Stunde.
+
+## Grenzen bei hohem Stundenlohn
+
+Steuerfrei sind die Zuschläge nur, soweit sie auf einen Grundlohn von höchstens 50 € pro Stunde berechnet werden (§ 3b Abs. 2 EStG). In der Sozialversicherung ist die Grenze niedriger: Beitragsfrei sind die Zuschläge nur bis zu einem Grundlohn von 25 € pro Stunde. Liegt Ihr Stundenlohn darüber, ist der übersteigende Teil der Zuschläge beitragspflichtig.
+
+| Grundlohn | 25 % Nachtzuschlag | davon steuerfrei | davon beitragsfrei |
+| --- | --- | --- | --- |
+| 20 € | 5,00 € | 5,00 € | 5,00 € |
+| 30 € | 7,50 € | 7,50 € | 6,25 € |
+| 60 € | 15,00 € | 12,50 € | 6,25 € |
 
 ## Beispiele (Stundenlohn 20 €)
 
