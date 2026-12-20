@@ -20,6 +20,8 @@ concurrency: { group: language-launch, cancel-in-progress: false }
 # Publishing (20 Dec 2026): drafts go live automatically only after the full quality gate –
 # automatic checks (facts, structure, filler, near-duplicates) + an AI editor score of at least 8/10.
 # Set the repo variable AUTO_PUBLISH to 'false' to send drafts to a review PR instead.
+# Kill switch: if the file content/PAUSE_PUBLISHING exists (set by the weekly check when Search Console
+# shows warning signs), drafts also go to a review PR until the file is removed.
 env:
   PUBLISH: ${{ vars.AUTO_PUBLISH || 'true' }}
 jobs:
@@ -27,6 +29,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Kill switch (content/PAUSE_PUBLISHING)
+        run: if [ -f content/PAUSE_PUBLISHING ]; then echo "PUBLISH=false" >> "$GITHUB_ENV"; echo "::warning::Publishing paused: $(head -1 content/PAUSE_PUBLISHING)"; fi
       - uses: actions/setup-node@v4
         with:
           node-version-file: .nvmrc

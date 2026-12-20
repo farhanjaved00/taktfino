@@ -28,5 +28,17 @@ if (fs.existsSync(path.join(root, '_redirects'))) {
     if (exists(src)) { console.log(`REDIRECT SHADOWS PAGE ${src}`); bad++; }
   }
 }
+// every indexable page (in a sitemap) needs at least one link from another page – no orphans
+const incoming = new Map();
+for (const f of files) {
+  const self = '/' + path.relative(root, f).replace(/index\.html$/, '');
+  for (const m of fs.readFileSync(f, 'utf8').matchAll(/href="(\/[^"#?]*)/g)) if (m[1] !== self) incoming.set(m[1], (incoming.get(m[1]) || 0) + 1);
+}
+const smDir = path.join(root, 'sitemaps');
+for (const sm of fs.existsSync(smDir) ? fs.readdirSync(smDir) : []) {
+  for (const m of fs.readFileSync(path.join(smDir, sm), 'utf8').matchAll(/<loc>https?:\/\/[^/]+(\/[^<]*)<\/loc>/g)) {
+    if (!incoming.get(m[1])) { console.log(`ORPHAN (no internal link) ${m[1]}`); bad++; }
+  }
+}
 console.log(`${files.length} pages checked, ${bad} problem(s)`);
 process.exit(bad ? 1 : 0);

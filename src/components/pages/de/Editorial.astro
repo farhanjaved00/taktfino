@@ -7,12 +7,28 @@ import { pagePath } from '../../../config/tool-map';
   <li><b>Recherche:</b> Welche Fragen stellen Menschen wirklich? Wir werten Suchanfragen aus und prüfen, was in den bestehenden Antworten fehlt.</li>
   <li><b>Entwurf:</b> Ein erster Entwurf kann mit Unterstützung einer KI entstehen – direkt auf Deutsch, nach einem genauen Briefing.</li>
   {AUTO_PUBLISH
-    ? <li><b>Automatische Prüfung:</b> Jeder Entwurf durchläuft vor der Veröffentlichung automatische Prüfungen – Länge, Rechenbeispiele mit Tabelle, Link zum passenden Rechner, Wochentage im Kalender und Hinweise auf unbelegte Zahlen oder Studien. Entwürfe mit Auffälligkeiten werden nicht für Suchmaschinen freigegeben. Veröffentlichte Seiten prüfen wir stichprobenartig und korrigieren Fehler, sobald wir sie bemerken.</li>
+    ? <li><b>Automatische Prüfung:</b> Vor dem Schreiben wird festgelegt, was Leserinnen und Leser zu einer Frage wirklich wissen wollen; passt ein Ratgeber nicht zur Suchanfrage, entsteht keiner. Jeder Entwurf wird anschließend gegen die getesteten Daten der Website geprüft (Feiertage, Wochentage, Mindestlohn, Kalenderwochen), braucht offizielle Quellen für jede Rechtsregel, darf keinem bestehenden Ratgeber ähneln und muss eine unabhängige redaktionelle Bewertung bestehen. Was eine Prüfung nicht besteht, wird nicht für Suchmaschinen freigegeben. Veröffentlichte Seiten prüfen wir stichprobenartig und korrigieren Fehler, sobald wir sie bemerken.</li>
     : <li><b>Fachliche Prüfung durch Muttersprachler:</b> {PEOPLE.reviewer.name} prüft Sprache, Rechenbeispiele und Rechtsgrundlagen. Erst danach wird eine Seite veröffentlicht und für Suchmaschinen freigegeben.</li>}
   <li><b>Rechner statt Behauptungen:</b> Die Ergebnisse selbst kommen nie von einer KI, sondern aus der getesteten Rechenlogik der Rechner.</li>
   <li><b>Quellen:</b> Gesetze und Zahlen verlinken wir auf offizielle Quellen wie gesetze-im-internet.de, das Bundesministerium für Arbeit und Soziales oder Destatis.</li>
   <li><b>Aktualisierung:</b> Feiertage und Mindestlohn prüfen wir jedes Jahr im November, die wichtigsten Seiten mindestens alle sechs Monate. Das Datum „Zuletzt aktualisiert“ ändert sich nur, wenn sich der Inhalt tatsächlich geändert hat.</li>
 </ol>
+<h2>Rechenmethoden und Datenquellen</h2>
+<p>Alle Rechner rechnen in Ihrem Browser mit Formeln, die wir mit automatisierten Tests gegen bekannte Fälle prüfen (bei jeder Änderung über 200 Testfälle).</p>
+<div class="table-wrap"><table class="data-table">
+  <thead><tr><th scope="col">Bereich</th><th scope="col">Grundlage</th><th scope="col">Aktualisierung</th></tr></thead>
+  <tbody>
+    <tr><td>Feiertage und Arbeitstage</td><td>Feiertagsgesetze der 16 Länder, Österreich und Kanton Zürich; bewegliche Feiertage aus dem Osterdatum berechnet</td><td>jährlich, Brückentage-Seiten am 2. Januar</td></tr>
+    <tr><td>Schulferien</td><td>Ferienkalender der Kultusministerkonferenz</td><td>sobald die KMK neue Termine veröffentlicht</td></tr>
+    <tr><td>Mindestlohn, Minijob-Grenze</td><td>Mindestlohngesetz, Verordnungen der Bundesregierung, § 8 SGB IV</td><td>jährlich im Januar</td></tr>
+    <tr><td>Pausen, Ruhezeiten, Höchstarbeitszeit</td><td>Arbeitszeitgesetz (§§ 3–5 ArbZG), Österreich AZG, Schweiz ArG</td><td>bei Gesetzesänderungen</td></tr>
+    <tr><td>Kündigungsfristen, Fristen</td><td>§ 622 BGB, §§ 187–193 BGB</td><td>bei Gesetzesänderungen</td></tr>
+    <tr><td>Urlaub, Mutterschutz, Elternzeit</td><td>BUrlG, MuSchG, BEEG</td><td>bei Gesetzesänderungen</td></tr>
+    <tr><td>Zuschläge</td><td>§ 3b EStG</td><td>bei Gesetzesänderungen</td></tr>
+    <tr><td>Kalenderwochen</td><td>ISO 8601</td><td>keine Änderung nötig</td></tr>
+  </tbody>
+</table></div>
+<p>Die Ergebnisse sind Berechnungen und ersetzen keine Rechts- oder Steuerberatung. Abweichende Regeln in Arbeits- oder Tarifverträgen können wir nicht kennen.</p>
 <h2>Unabhängigkeit</h2>
 <p>Werbung beeinflusst unsere Inhalte nicht. Partnerlinks kennzeichnen wir.</p>
 <h2>Fehler melden</h2>
