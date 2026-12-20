@@ -1,7 +1,7 @@
 id,site,channel,to,subject,pitch_section,status,sent,followup_sent,reply,link_url,notes
-zeitarbeit,zeitarbeit.blog,email,info@onyx-consulting.de,"Gastbeitrag-Vorschlag: Pausen und Ruhezeiten bei wechselnden Einsätzen richtig berechnen",1,ready,,,,,
-papammunity,Papammunity,email,hi@papammunity.de,"Gastbeitrag-Idee: Elternzeit planen – Fristen, Aufteilung und Teilzeit für Väter",2,ready,,,,,
-personalwirtschaft,Personalwirtschaft,email,kontakt@personalwirtschaft.de,"Themenvorschlag für die Redaktion: Arbeitstage 2027 je Bundesland – was HR bei Planung und Urlaub beachten sollte",3,ready,,,,,
-hsc,HSC Personal,form,https://www.hsc-personal.de/gastautor,,4,ready,,,,,"keine KI-Texte – Artikel selbst schreiben"
+zeitarbeit,zeitarbeit.blog,email,info@onyx-consulting.de,Gastbeitrag-Vorschlag: Pausen und Ruhezeiten bei wechselnden Einsätzen richtig berechnen,1,sent,2026-12-20,,,,
+papammunity,Papammunity,email,hi@papammunity.de,"Gastbeitrag-Idee: Elternzeit planen – Fristen, Aufteilung und Teilzeit für Väter",2,sent,2026-12-20,,,,
+personalwirtschaft,Personalwirtschaft,email,kontakt@personalwirtschaft.de,Themenvorschlag für die Redaktion: Arbeitstage 2027 je Bundesland – was HR bei Planung und Urlaub beachten sollte,3,sent,2026-12-20,,,,
+hsc,HSC Personal,form,https://www.hsc-personal.de/gastautor,,4,ready,,,,,keine KI-Texte – Artikel selbst schreiben
 hrloesungen,HR-Lösungen.de,form,https://xn--hr-lsungen-hcb.de/gastbeitraege/,,5,ready,,,,,
-arbeitswelt,Arbeitswelt Magazin,form,https://arbeitswelt-magazin.de/gastbeitrag,"Gastbeitrag (kostenlos): Schulferien 2026/27 und Brückentage – Urlaubsplanung für Teams mit Kindern",6,ready,,,,,"nur kostenlos, nicht bezahlt"
+arbeitswelt,Arbeitswelt Magazin,form,https://arbeitswelt-magazin.de/gastbeitrag,Gastbeitrag (kostenlos): Schulferien 2026/27 und Brückentage – Urlaubsplanung für Teams mit Kindern,6,ready,,,,,"nur kostenlos, nicht bezahlt"
