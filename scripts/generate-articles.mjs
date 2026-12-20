@@ -89,10 +89,23 @@ Regeln – alle einhalten:
 7. Erfinde NIE Fakten, Zahlen, Studien, Zitate oder Urteile. Nenne Paragraphen nur, wenn du sicher bist. Wo Regeln je nach Land, Bundesland, Tarifvertrag abweichen, sage das. Keine Rechtsberatung.
 8. Deutsch in natürlicher, sachlicher Sprache (Sie-Form). Österreich/Schweiz erwähnen, wenn relevant.
 9. VERBINDLICHE FAKTEN: Für Feiertage, Daten, Wochentage, Bundesländer, Anzahlen, Mindestlohn und Kalenderwochen verwendest du AUSSCHLIESSLICH die Angaben im Abschnitt „Verbindliche Fakten“. Übernimm Listen von Bundesländern vollständig. Was dort nicht steht, nennst du ohne konkrete Zahl oder lässt es weg. Einen Feiertag, der nicht in allen 16 Ländern gilt, nie als bundesweit bezeichnen.
-10. Mindestens 750 Wörter.
+10. 800–1.300 Wörter, jeder Absatz mit konkretem Nutzen (Zahl, Regel, Beispiel, Ausnahme).
+12. Halte dich an den „Leserplan“: beantworte genau das Bedürfnis, decke jeden Punkt aus „Muss abdecken“ ab und liefere den „Mehrwert“.
+13. Quellen: Gib 1–4 offizielle Quellen an (nur Gesetze/Behörden, z. B. gesetze-im-internet.de, bmas.de, bundesregierung.de, ris.bka.gv.at, fedlex.admin.ch, kmk.org, destatis.de, arbeitsagentur.de, familienportal.de). Jede Zahl oder Regel aus einem Gesetz muss durch eine dieser Quellen gedeckt sein.
 11. Keywords NIE wörtlich in Klammern, Anführungszeichen oder kleingeschrieben einbauen. Schreibe Substantive groß („Brückentage 2027 in NRW“), formuliere natürlich. Keine Zeiträume erfinden: Freie Tage nur aus „Freie Zeiträume“ übernehmen.
-Antworte als JSON: {"title": "SEO-Titel, 40–58 Zeichen, beginnt möglichst mit dem Hauptkeyword (Substantive groß), konkret und ohne Clickbait", "description": "Meta-Beschreibung ≤ 150 Zeichen", "body": "Markdown-Artikel", "faq": [{"q": "...", "a": "..."}] (3–4 Fragen, kurz)}`;
+Antworte als JSON: {"title": "SEO-Titel, 40–58 Zeichen, beginnt möglichst mit dem Hauptkeyword (Substantive groß), konkret und ohne Clickbait", "description": "Meta-Beschreibung ≤ 150 Zeichen", "body": "Markdown-Artikel", "faq": [{"q": "...", "a": "..."}] (3–4 Fragen, kurz), "sources": [{"label": "z. B. § 4 ArbZG – Ruhepausen", "url": "https://www.gesetze-im-internet.de/arbzg/__4.html"}]}`;
 
+/** Official domains accepted as sources (a source must be on one of these or a subdomain) */
+const OFFICIAL = {
+  de: ['gesetze-im-internet.de', 'bmas.de', 'bundesregierung.de', 'bundesfinanzministerium.de', 'bmfsfj.de', 'familienportal.de', 'arbeitsagentur.de', 'destatis.de', 'kmk.org', 'minijob-zentrale.de', 'deutsche-rentenversicherung.de', 'ris.bka.gv.at', 'oesterreich.gv.at', 'usp.gv.at', 'fedlex.admin.ch', 'seco.admin.ch', 'ch.ch', 'zh.ch'],
+  es: ['dof.gob.mx', 'diputados.gob.mx', 'gob.mx', 'imss.gob.mx', 'sat.gob.mx', 'boe.es', 'mites.gob.es', 'seg-social.es'],
+  'pt-br': ['planalto.gov.br', 'gov.br', 'caixa.gov.br', 'tst.jus.br'],
+  nl: ['wetten.overheid.nl', 'rijksoverheid.nl', 'belastingdienst.nl', 'uwv.nl'],
+  fr: ['legifrance.gouv.fr', 'service-public.fr', 'travail-emploi.gouv.fr', 'urssaf.fr'],
+  pl: ['isap.sejm.gov.pl', 'gov.pl', 'zus.pl'],
+  it: ['normattiva.it', 'gazzettaufficiale.it', 'inps.it', 'lavoro.gov.it'],
+  en: ['dol.gov', 'irs.gov', 'gov.uk', 'canada.ca'],
+};
 const LANGUAGE = { es: 'Spanish (Mexico first, understandable in Spain)', 'pt-br': 'Brazilian Portuguese', nl: 'Dutch', fr: 'French', pl: 'Polish', it: 'Italian', en: 'American English' };
 const systemFor = (l) => l === 'de' ? SYSTEM_DE : `You write guides for a free calculator website (work time, hours, dates, pay) for readers in ${LOCALES.find((x) => x.code === l).countries.join(', ')}.
 Follow every rule:
@@ -104,7 +117,10 @@ Follow every rule:
 6. 700–1,200 words. No filler, no repetition.
 7. NEVER invent facts, numbers, studies, quotes or court cases. Name laws/articles only when certain. Where rules differ by country, state or contract, say so. No legal advice.
 8. Natural ${LANGUAGE[l]} as a native writer would use it – not a translation. Use the secondary keywords naturally once each.
-Answer as JSON: {"title": "SEO title, 40–58 characters, starting with the primary keyword where natural, specific, no clickbait", "description": "meta description ≤ 150 characters", "body": "Markdown article", "faq": [{"q": "...", "a": "..."}] (3–4 short questions)}`;
+9. Follow the "Reader plan": meet exactly that need, cover every "Must cover" point and deliver the "Unique value".
+10. Sources: give 1–4 official sources (laws and government sites only, e.g. ${(OFFICIAL[l] || []).slice(0, 5).join(', ')}). Every legal number or rule must be backed by one of them.
+11. 800–1,300 words, every paragraph with concrete value (a number, rule, example or exception).
+Answer as JSON: {"title": "SEO title, 40–58 characters, starting with the primary keyword where natural, specific, no clickbait", "description": "meta description ≤ 150 characters", "body": "Markdown article", "faq": [{"q": "...", "a": "..."}] (3–4 short questions), "sources": [{"label": "...", "url": "https://..."}]}`;
 
 function evaluate(j, b) {
   if (!j.body || !j.description) throw new Error('OpenAI response missing body/description');
@@ -114,7 +130,7 @@ function evaluate(j, b) {
   const title = t0.length > 60 ? (issues.push(`title ${t0.length} chars (max 60) – cut`), t0.slice(0, 60).replace(/\s+\S*$/, '')) : t0;
   const desc = j.description.length > 155 ? (issues.push('description cut (max 155)'), j.description.slice(0, 152) + '…') : j.description;
   const w = j.body.split(/\s+/).filter(Boolean).length;
-  if (w < 700 || w > 1300) issues.push(`length ${w} words (target 700–1,200)`);
+  if (w < 800 || w > 1400) issues.push(`length ${w} words (target 800–1,300)`);
   if (!/\n\|.*\|\n\|\s*:?-{3}/.test('\n' + j.body)) issues.push('no table');
   if (!j.body.split(/\s+/).slice(0, 100).join(' ').includes(b.toolUrl)) issues.push(`calculator link ${b.toolUrl} missing in first 100 words`);
   if (/\b\d{1,3}(,\d+)?\s?%|Studie|laut einer Umfrage|Urteil vom|\bstud(y|ies|io|ie)\b|\bestudio\b|\bpesquisa\b|\benquête\b|\bbadani/i.test(j.body)) issues.push('contains percentages/studies/court cases – verify source or remove');
@@ -129,9 +145,29 @@ function evaluate(j, b) {
   const filler = FILLER[LANG] || [];
   const hits = filler.filter((re) => re.test(j.body));
   if (hits.length) issues.push(`generic filler phrases (${hits.map((r) => r.source).join(', ')}) – replace with concrete facts`);
+  const src = Array.isArray(j.sources) ? j.sources.filter((x) => x && x.url) : [];
+  const bad = src.filter((x) => !isOfficial(x.url));
+  if (bad.length) issues.push(`sources not on an official domain: ${bad.map((x) => x.url).join(', ')} – use only ${(OFFICIAL[LANG] || []).slice(0, 6).join(', ')} …`);
+  if (!src.length && /§|art\.|artículo|artigo|\d+\s?(€|%|euro)|mindestlohn|salario mínimo|salário mínimo/i.test(j.body)) issues.push('legal rules or amounts without an official source – add 1–4 sources');
   const dup = nearDuplicate(j.body);
   if (dup) issues.push(`too similar to existing article "${dup.slug}" (${Math.round(dup.sim * 100)} % shared 3-word phrases) – cover a different angle or merge`);
   return { issues, title, desc };
+}
+
+const isOfficial = (u) => { try { const h = new URL(u).hostname.replace(/^www\./, ''); return (OFFICIAL[LANG] || []).some((d) => h === d || h.endsWith(`.${d}`)); } catch { return false; } };
+/** Every source URL must answer (no invented deep links) */
+async function deadSources(j) {
+  const out = [];
+  for (const x of (Array.isArray(j.sources) ? j.sources : []).slice(0, 4)) {
+    try {
+      const ctl = new AbortController(); const tm = setTimeout(() => ctl.abort(), 10000);
+      let r = await fetch(x.url, { method: 'HEAD', redirect: 'follow', signal: ctl.signal }).catch(() => null);
+      if (!r || r.status >= 400) r = await fetch(x.url, { redirect: 'follow', signal: ctl.signal }).catch(() => null);
+      clearTimeout(tm);
+      if (!r || r.status >= 400) out.push(`source link does not work (${r ? r.status : 'no answer'}): ${x.url} – replace with a working official page or drop it`);
+    } catch { out.push(`source link does not work: ${x.url}`); }
+  }
+  return out;
 }
 
 /** AI boilerplate that adds no information (lower-case regex sources) */
@@ -153,13 +189,15 @@ function nearDuplicate(body) {
   return best;
 }
 
+async function deepChecks(j, b) { const dead = await deadSources(j); return dead.length ? dead : editorReview(j, b); }
+
 /** Second opinion: a strict editor scores the draft; below 8/10 its concrete problems go into the repair loop. */
 async function editorReview(j, b) {
   if (process.env.EDITOR_REVIEW === 'false') return [];
   const res = await fetch('https://api.openai.com/v1/chat/completions', {
     method: 'POST', headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${KEY}` },
     body: JSON.stringify({ model: process.env.EDITOR_MODEL || MODEL, response_format: { type: 'json_object' }, messages: [
-      { role: 'system', content: `You are a strict editor for a ${LANGUAGE[LANG] || "German (Germany, Austria, Switzerland)"} calculator website that must satisfy Google's helpful-content and spam policies. Judge the article for a reader searching "${b.keyword}". Score 1-10 on: answers the search in the first two sentences; information gain (concrete numbers, worked examples, edge cases, official rules) beyond what every other page says; accuracy (flag any claim that looks invented or uncertain); no filler or repetition; natural native language; clear structure. Answer as JSON {"score": n, "problems": ["specific, fixable problem with where it is", ...]} – at most 6 problems, none if score >= 9.` },
+      { role: 'system', content: `You are a strict editor for a ${LANGUAGE[LANG] || "German (Germany, Austria, Switzerland)"} calculator website that must satisfy Google's helpful-content and spam policies. Judge the article for a reader searching "${b.keyword}". ${b.plan ? `The reader plan was: need = ${b.plan.need}; must cover = ${(b.plan.must_cover || []).join(' | ')}; unique value = ${b.plan.unique_value}. Deduct points for every must-cover point that is missing. ` : ''}Score 1-10 on: answers the search in the first two sentences; information gain (concrete numbers, worked examples, edge cases, official rules) beyond what every other page says; accuracy (flag any claim that looks invented or uncertain); no filler or repetition; natural native language; clear structure. Answer as JSON {"score": n, "problems": ["specific, fixable problem with where it is", ...]} – at most 6 problems, none if score >= 9.` },
       { role: 'user', content: JSON.stringify({ title: j.title, description: j.description, body: j.body, faq: j.faq }) }] }),
   });
   if (!res.ok) { console.warn(`  editor review skipped: OpenAI ${res.status}`); return []; }
@@ -172,7 +210,7 @@ async function editorReview(j, b) {
 
 async function repair(j, b) {
   let res = evaluate(j, b);
-  if (!res.issues.length) res = { ...res, issues: await editorReview(j, b) };
+  if (!res.issues.length) res = { ...res, issues: await deepChecks(j, b) };
   for (let round = 1; round <= FIX_ROUNDS && res.issues.length; round++) {
     console.log(`  fix round ${round}: ${res.issues.length} issue(s)`);
     try {
@@ -181,12 +219,27 @@ async function repair(j, b) {
         (LANG === 'de' ? `Verbindliche Fakten:\n${factsFor(b, today)}\n\nKalender:\n${calendar()}\n\n` : '') +
         'Fix exactly these problems (remove a claim if unsure, never invent numbers). Keep everything else. Answer with the full corrected JSON in the same format.');
       let r2 = evaluate(fixed, b);
-      if (!r2.issues.length) r2 = { ...r2, issues: await editorReview(fixed, b) };
+      if (!r2.issues.length) r2 = { ...r2, issues: await deepChecks(fixed, b) };
       if (r2.issues.length <= res.issues.length) { j = fixed; res = r2; }
     } catch (err) { console.warn(`  fix round ${round} failed: ${err.message}`); }
   }
   return { j, res };
 }
+
+/** Step 1: plan for the searcher's intent. Returns null when an article is the wrong format for this query. */
+async function planIntent(b) {
+  const sys = `You plan one article for a free calculator website (${LANG === 'de' ? 'Germany, Austria, Switzerland' : LOCALES.find((x) => x.code === LANG).countries.join(', ')}). Think about the person who types the query into Google. Answer as JSON:
+{"reader": "who searches this and in which situation (1 sentence)", "need": "what exactly they want to know or do", "answer": "the direct answer in max 2 sentences, or what the calculator gives them", "format": "best format, e.g. step-by-step, table by state, comparison, worked examples", "must_cover": ["3–6 sub-questions or cases the reader expects"], "unique_value": "what this page offers that generic pages do not (our calculator, a complete table, a worked example with real numbers, edge cases)", "outline": ["4–7 H2 headings in ${LANGUAGE[LANG] || 'German'}"], "article_fits": true|false, "reason": "if false: why a guide is the wrong answer (e.g. the query wants only a calculator or a live value)"}`;
+  const usr = `Query: ${b.keyword}\nRelated queries: ${b.secondary.join(', ') || '-'}\nOur calculator: ${b.toolUrl}\nSuggested headings: ${b.h2s || '-'}\nQuestions people ask: ${b.questions || '-'}`;
+  const res = await fetch('https://api.openai.com/v1/chat/completions', {
+    method: 'POST', headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${KEY}` },
+    body: JSON.stringify({ model: MODEL, response_format: { type: 'json_object' }, messages: [{ role: 'system', content: sys }, { role: 'user', content: usr }] }),
+  });
+  if (!res.ok) throw new Error(`OpenAI ${res.status}`);
+  const p = JSON.parse((await res.json()).choices[0].message.content);
+  return p.article_fits === false ? { skip: p.reason || 'article does not fit the intent' } : p;
+}
+const planText = (p) => p ? `\n\nLeserplan / Reader plan (binding):\n- Reader: ${p.reader}\n- Need: ${p.need}\n- Direct answer: ${p.answer}\n- Format: ${p.format}\n- Must cover: ${(p.must_cover || []).join(' | ')}\n- Unique value: ${p.unique_value}\n- Outline (H2): ${(p.outline || []).join(' | ')}` : '';
 
 async function draft(b) {
   if (LANG !== 'de') {
@@ -200,7 +253,7 @@ Calculator link: ${b.toolUrl}
 Today: ${today.toISOString().slice(0, 10)}
 
 Calendar:
-${calendar()}`;
+${calendar()}${planText(b.plan)}`;
     return ask(systemFor(LANG), user);
   }
   const user = `Hauptkeyword: ${b.keyword}
@@ -216,7 +269,7 @@ Kalender:
 ${calendar()}
 
 Verbindliche Fakten (aus den getesteten Daten der Website – nur diese verwenden):
-${factsFor(b, today)}`;
+${factsFor(b, today)}${planText(b.plan)}`;
   return ask(SYSTEM_DE, user);
 }
 
@@ -268,15 +321,25 @@ async function retryStuck(report) {
 
 function writeArticle(j, res, b, slug, date, publish) {
   const faq = (j.faq || []).slice(0, 4);
+  const srcs = (Array.isArray(j.sources) ? j.sources : []).filter((x) => x && x.url && isOfficial(x.url)).slice(0, 4);
   const fm = [
     '---', `title: ${JSON.stringify(res.title)}`, `description: ${JSON.stringify(res.desc)}`, `keyword: ${JSON.stringify(b.keyword)}`, `secondary: ${JSON.stringify(b.secondary)}`,
     `category: ${b.category}`, `tool: ${b.tool}`, `translationKey: ${slug}`, `date: ${date}`, `updated: ${iso(today)}`,
     // Without a human review nobody is named as reviewer (E-E-A-T honesty).
     'author: author', ...(publish ? [] : ['reviewer: reviewer']), `reviewed: ${publish}`,
     ...(faq.length ? ['faq:', ...faq.flatMap((x) => [`  - q: ${JSON.stringify(x.q)}`, `    a: ${JSON.stringify(x.a)}`])] : []),
+    ...(srcs.length ? ['sources:', ...srcs.flatMap((x) => [`  - label: ${JSON.stringify(String(x.label || x.url))}`, `    url: ${JSON.stringify(x.url)}`])] : []),
     '---', '',
   ].join('\n');
   fs.writeFileSync(path.join(OUT, `${slug}.md`), fm + j.body.trim() + '\n');
+}
+
+/** Articles on the same calculator published in the last 30 days (topic-cluster limit) */
+function recentForTool(tool) {
+  if (!fs.existsSync(DONE)) return 0;
+  const rows = parseCSV(fs.readFileSync(DONE, 'utf8')); const h = rows.shift() || [];
+  const ti = h.indexOf('tool'), pi = h.indexOf('published'), cutoff = iso(new Date(today.getTime() - 30 * 864e5));
+  return rows.filter((r) => r[ti] === tool && (r[pi] || '') >= cutoff && !(r[h.indexOf('slug')] || '').startsWith('skipped:')).length;
 }
 
 async function runLang() {
@@ -298,8 +361,12 @@ async function runLang() {
     if (!ts || !cs) { console.warn(`skip (tool/category not available in ${LANG}): ${b.title}`); continue; }
     b.toolUrl = `/${LANG}/${ts}/`;
     if (existing.has(slug)) { console.warn(`skip (exists): ${slug}`); used.push({ r, slug }); continue; }
+    if (recentForTool(b.tool) >= 2) { console.warn(`later (2 articles on "${b.tool}" in the last 30 days): ${b.keyword}`); continue; }
     console.log(`${DRY ? '[dry] ' : ''}draft: ${b.title || `[${b.keyword}]`} → /${LANG}/${cs}/${slug}/`);
     if (DRY) { used.push({ r, slug }); continue; }
+    const plan = await planIntent(b);
+    if (plan.skip) { console.warn(`skip (intent): ${b.keyword} – ${plan.skip}`); report.push({ title: b.keyword, slug, w: 0, issues: [`skipped: ${plan.skip}`], publish: false, url: '-' }); used.push({ r, slug: `skipped:${slug}` }); continue; }
+    b.plan = plan;
     const j0 = await draft(b);
     const { j, res } = await repair(j0, b);
     const { issues, title, desc } = res;
