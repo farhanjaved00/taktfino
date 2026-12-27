@@ -30,7 +30,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Kill switch (content/PAUSE_PUBLISHING)
-        run: if [ -f content/PAUSE_PUBLISHING ]; then echo "PUBLISH=false" >> "$GITHUB_ENV"; echo "::warning::Publishing paused: $(head -1 content/PAUSE_PUBLISHING)"; fi
+        run: |
+          if [ -f content/PAUSE_PUBLISHING ]; then echo "PUBLISH=false" >> "$GITHUB_ENV"; echo "::warning::Publishing paused: $(head -1 content/PAUSE_PUBLISHING)"; fi
       - uses: actions/setup-node@v4
         with:
           node-version-file: .nvmrc
