@@ -61,13 +61,13 @@ Das Arbeitszeitgesetz begrenzt die Arbeitszeit, nicht die Überstunden an sich (
 | Pro Werktag | höchstens 8 Stunden |
 | Verlängerung | bis 10 Stunden, wenn im Schnitt von 6 Monaten oder 24 Wochen 8 Stunden pro Werktag nicht überschritten werden |
 | Pro Woche | im Durchschnitt höchstens 48 Stunden (6 Werktage × 8 Stunden) |
-| Ruhezeit | mindestens 11 Stunden zwischen zwei Arbeitstagen (§ 5 ArbZG) |
+| [Ruhezeit](/de/arbeitszeit/ruhezeit/) | mindestens 11 Stunden zwischen zwei Arbeitstagen (§ 5 ArbZG) |
 
 Tarifverträge können abweichen. Für leitende Angestellte gilt das Arbeitszeitgesetz nicht.
 
 ## Bezahlung, Zuschlag oder Freizeit?
 
-Einen gesetzlichen Anspruch auf einen Überstundenzuschlag gibt es in Deutschland nicht. Ob Überstunden bezahlt, mit Zuschlag vergütet oder durch Freizeit ausgeglichen werden, regeln Arbeitsvertrag, Tarifvertrag oder Betriebsvereinbarung. Eine Klausel „Überstunden sind mit dem Gehalt abgegolten“ ist nur wirksam, wenn klar ist, wie viele Stunden gemeint sind.
+Einen gesetzlichen Anspruch auf einen Überstundenzuschlag gibt es in Deutschland nicht. Ob Überstunden bezahlt, mit Zuschlag vergütet oder durch Freizeit ausgeglichen werden, regeln Arbeitsvertrag, Tarifvertrag oder Betriebsvereinbarung. Eine Klausel „Überstunden sind mit dem Gehalt abgegolten“ ist nur wirksam, wenn klar ist, wie viele Stunden gemeint sind. Anspruch, Steuern und Verfall erklärt der Ratgeber [Überstunden auszahlen](/de/arbeitszeit/ueberstunden-regeln/).
 
 | 3 Überstunden bei 20 € Stundenlohn | Vergütung |
 | --- | --- |
